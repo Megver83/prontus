@@ -1,0 +1,1 @@
+var ProntusConf = {"psw-min-length":8,"front-protocol":"http","cpan-host":"localhost","psw-max-length":32,"public-host":"localhost"}

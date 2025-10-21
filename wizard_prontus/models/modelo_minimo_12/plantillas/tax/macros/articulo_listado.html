@@ -1,0 +1,15 @@
+<div class="articulo">
+    %%if(fotofija_port_80x80)%%
+    <img src="%%fotofija_port_80x80%%" alt="%%_txt_titular.raw.html%%" title="%%_txt_titular.raw.html%%" class="imgizq"/>
+    %%/if%%
+    <span class="fecha">%%_fechapshrt%% %%_horap%%</span>
+    <h3><a href="%%_fileurl%%">%%_txt_titular.raw%%</a></h3>
+    %%if(bajada_corta)%%
+    <p>%%bajada_corta%%</p>
+    %%/if%%
+     %%nif(bajada_corta)%%
+    %%if(_txt_bajada)%%
+    %%_txt_bajada(200)%%
+    %%/if%%
+    %%/nif%%
+</div>

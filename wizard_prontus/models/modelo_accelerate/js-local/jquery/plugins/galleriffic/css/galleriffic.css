@@ -1,0 +1,5 @@
+#gallery .loader {width:500px; height:500px; background-image: url('img/loader.gif'); background-repeat: no-repeat;background-position: center;}
+#gallery .thumbs .caption {display:none;}
+.caption img {border:1px solid #ccc; width:380px;height:280px; margin:2px 0px; padding:10px;}
+.divMulti {display:none;}
+.thumbs .caption {display:none;}

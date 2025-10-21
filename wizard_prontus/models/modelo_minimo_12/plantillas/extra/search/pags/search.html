@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link href="/%%_prontus_id%%/css/estilos.css" rel="stylesheet" type="text/css">
+         <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts_port.html" -->
+        <title>Resultados de b&uacute;squeda - %%new_site_name%%</title>
+    </head>
+    <body>
+        <div id="container">
+            <div class="header-container">
+                <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+            </div> <!--/header-container-->
+            <div class="content">
+                <div class="columna0">
+                    <h3>Usted busc&oacute; por: %%search_texto%%</h3>
+                    <span>%%msg%%</span>
+                      <!--resloop-->
+                      <div class="articulo">
+                          <h3><a href="%%lnk%%"><span class="num">%%num%%.</span> %%tit%%</a></h3>
+                          <p>%%res%%</p>
+                      </div>
+                    <!--/resloop-->
+                    <!--pags-->
+                    <div class="paginas">Ver m&aacute;s en: %%pags%%</div>
+                    <!--/pags-->
+                </div>
+                <div class="columna3">
+                </div> <!--/columna3-->
+            </div><!--/content-->
+            <div class="footer-container">
+                <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+            </div> <!--/footer-container-->
+        </div> <!--/container-->
+    </body>
+</html>

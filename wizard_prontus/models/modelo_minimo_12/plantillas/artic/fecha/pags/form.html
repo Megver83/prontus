@@ -1,0 +1,205 @@
+<!doctype html>
+<html>
+    <head>
+        <title>%%_txt_titular.raw%% - %%new_site_name%%</title>
+        <meta charset="utf-8">
+    <script src="/prontus/front/js-local/validator.min.js"></script>
+</head>
+<body>
+
+    %%if(txt_titular_largo)%%
+    %%txt_titular_largo%%
+    %%/if%%
+
+    %%if(txt_titular_portada)%%
+    %%txt_titular_portada%%
+    %%/if%%
+
+    %%if(_txt_bajada)%%
+    %%_txt_bajada%%
+    %%/if%%
+
+    %%if(bajada_corta)%%
+    <p>%%bajada_corta%%</p>
+    %%/if%%
+
+    %%if(invitacion_coment)%%
+    <p>%%invitacion_coment%%</p>
+    %%/if%%
+
+    <p>Los campos (*) son obligatorios</p>
+    %%if(nombre_contacto)%%
+    <p>%%nombre_contacto%% %%if(telefono_contacto)%%- %%telefono_contacto%%%%/if%% %%if(email_contacto)%%- %%email_contacto%%%%/if%%</p>
+    %%/if%%
+    <form id="formProntusConsulta" action="/cgi-bin/prontus_form.cgi" method="post" enctype="multipart/form-data" class="form-horizontal" role="form">
+        <input type="hidden" name="_ts" value="%%_ts%%">
+        <input type="hidden" name="_file" value="%%_file%%">
+        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+        <div class="row">
+            <div class="form-group">
+                <label for="nombres" class="col-sm-12 col-md-4 col-lg-4 control-label">Nombres
+                    %%if(chk_form_required_nombre)%%
+                    <span>*</span>:
+                    %%/if%%
+                </label>
+                <div class="col-sm-12 col-md-8 col-lg-6">
+                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Nombres">
+                </div>
+            </div>
+        </div>
+        <!--row-->
+            <div class="row">
+                <div class="form-group">
+                    <label for="apellido_paterno" class="col-sm-12 col-md-4 col-lg-4 control-label">Apellido Paterno
+                        %%if(chk_form_required_apellido_paterno)%%
+                        <span>*</span>:
+                        %%/if%%
+                    </label>
+                    <div class="col-sm-12 col-md-8 col-lg-6">
+                        <input type="text" class="form-control" id="apellido_paterno" name="apellido_paterno" placeholder="Apellido Paterno">
+                    </div>
+                </div>
+            </div>
+        <!--row-->
+        <div class="row">
+            <div class="form-group">
+                <label for="apellido_materno" class="col-sm-12 col-md-4 col-lg-4 control-label">Apellido Materno
+                %%if(chk_form_required_apellido_materno)%%
+                <span>*</span>:
+                %%/if%%
+                </label>
+                <div class="col-sm-12 col-md-8 col-lg-6">
+                    <input type="text" class="form-control" id="apellido_materno" name="apellido_materno" placeholder="Apellido materno">
+                    </div>
+                </div>
+        </div>
+        <!--row-->
+        <div class="row">
+            <div class="form-group">
+                <label for="telefono" class="col-sm-12 col-md-4 col-lg-4 control-label">Teléfono
+                %%if(chk_form_required_telefono)%%
+                <span>*</span>:
+                %%/if%%
+                </label>
+                <div class="col-sm-12 col-md-8 col-lg-6">
+                    <input type="text" class="form-control" id="telefono" name="telefono" placeholder="9 876 543 21">
+                    </div>
+                </div>
+        </div>
+        <!--row-->
+        <div class="row">
+            <div class="form-group">
+                <label for="email" class="col-sm-12 col-md-4 col-lg-4 control-label">Email
+                %%if(chk_form_required_email)%%
+                <span>*</span>:
+                %%/if%%
+                </label>
+                <div class="col-sm-12 col-md-8 col-lg-6">
+                    <input type="text" class="form-control" id="email" name="email" placeholder="Email">
+                    </div>
+                </div>
+            </div>
+        <!--row-->
+        <div class="row">
+        <div class="form-group">
+            <label for="consulta" class="col-sm-12 col-md-4 col-lg-4 control-label">Consulta
+            %%if(chk_form_required_consulta)%%
+            <span>*</span>:
+            %%/if%%
+            </label>
+            <div class="col-sm-12 col-md-8 col-lg-6">
+                <textarea class="form-control" rows="5" id="consulta" name="consulta"placeholder="Escríbanos su consulta" style="min-height: 100px;"></textarea>
+                </div>
+            </div>
+        </div>
+        <!--row-->
+        <div class="row">
+                <div class="form-group">
+                    <label for="consulta" class="col-sm-12 col-md-4 col-lg-4 control-label">Archivo
+                        <span>*</span>:
+                    </label>
+                    <div class="col-sm-12 col-md-8 col-lg-6">
+                        <input type="file" name="archivo" class="form-control">
+                    </div>
+                </div>
+            </div>
+        <div class="row">
+            <div class="form-group">
+            <div>
+                <label for="telefono" class="col-sm-10 col-md-4 col-lg-4 control-label">Código de validación
+                %%if(chk_form_captcha_enable)%%
+                <span>*</span>:
+                %%/if%%
+                </label>
+            </div>
+            <div class="col-sm-4 col-md-4 col-lg-3">
+                <img src="/cgi-bin/prontus_captcha.cgi?_type=form" width="80" height="35" style="border:1px solid #bbbbbb;" alt=""/></td>
+            </div>
+            <div class="col-sm-4 col-md-4 col-lg-3">
+                <input type="text" name="_captcha_form" class="form-control"  placeholder="Ingrese el código de validación"/>
+            </div>
+            </div>
+        </div>
+        <!--row-->
+
+    <!--fin informacion y postulaciones-->
+    <div class="row">
+    <div class="col-sm-12 col-md-12 col-lg-12">
+        <button type="submit"  href="#" class="wp-boton-volver" onclick="enviaFormConsulta();">Enviar Formulario</button>
+        <a class="boton" href="#">Volver</a>
+    </div>
+    </div>
+    </form>
+    <div class="separa"></div>
+
+
+    <script>
+    var validatorConsulta = new Validador('formProntusConsulta','one','#FDF8C1');
+    %%if(chk_form_required_nombre)%%
+        validatorConsulta.addconstraint('nombre','obligatorio','','El campo Nombres es obligatorio.');
+        validatorConsulta.addconstraint('nombre','texto','','El campo Nombres contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_required_apellido_paterno)%%
+        validatorConsulta.addconstraint('apellido_paterno','obligatorio','','El campo Apellido Paterno es obligatorio.');
+        validatorConsulta.addconstraint('apellido_paterno','texto','','El campo Apellido Paterno contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_required_apellido_materno)%%
+        validatorConsulta.addconstraint('apellido_materno','obligatorio','','El campo Apellido Materno es obligatorio.');
+        validatorConsulta.addconstraint('apellido_materno','texto','','El campo Apellido Materno contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_required_telefono)%%
+        validatorConsulta.addconstraint('telefono','obligatorio','','El campo Teléfono es obligatorio.');
+        validatorConsulta.addconstraint('telefono','regex',new RegExp(/^[0-9\-\(\) ]+$/),'El campo Teléfono contiene caracteres no permitidos.');
+    %%/if%%
+
+
+    %%if(chk_form_required_email)%%
+        validatorConsulta.addconstraint('email','obligatorio','','El campo Correo Electrónico es obligatorio.');
+        validatorConsulta.addconstraint('email','email','','El campo Correo Electrónico no es válido.');
+    %%/if%%
+
+
+    %%if(chk_form_required_consulta)%%
+        validatorConsulta.addconstraint('consulta','obligatorio','','El campo Consulta es obligatorio.');
+        validatorConsulta.addconstraint('consulta','texto','','El campo Consulta contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_captcha_enable)%%
+        validatorConsulta.addconstraint('_captcha_form','obligatorio','','El campo Código de Validación es obligatorio.');
+    %%/if%%
+
+    function enviaFormConsulta() {
+        var formObject = document.getElementById('formProntusConsulta');
+        if (validatorConsulta.validar()) {
+            if (confirm('¿Está seguro que desea enviar los datos?')) {
+                formObject.submit();
+            }
+        }
+        return false;
+    }
+    </script>
+</body>
+</html>

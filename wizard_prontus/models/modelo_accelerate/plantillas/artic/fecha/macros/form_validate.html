@@ -1,0 +1,103 @@
+<script>
+var validator = new Validador('formProntus','one','#FDF8C1');
+%%if(chk_form_required_nombres)%%
+    validator.addconstraint('nombres','obligatorio','','El campo %%if(nombres_contacto)%%%%nombres_contacto%%%%/if%%%%nif(nombres_contacto)%%Nombres%%/nif%% es obligatorio.');
+%%/if%%
+    validator.addconstraint('nombres', 'regex',new RegExp(/^[a-zA-ZñÑáéíóúäëïöüÁÉÍÓÚÄËÏÖÜ\' ]+$/),'El campo %%if(nombres_contacto)%%%%nombres_contacto%%%%/if%%%%nif(nombres_contacto)%%Nombres%%/nif%% contiene caracteres no permitidos. Ingrese sólo letras, espacio y/o apóstrofe.');
+
+%%if(chk_form_required_apellidos)%%
+    validator.addconstraint('apellidos','obligatorio','','El campo %%if(apellidos_contacto)%%%%apellidos_contacto%%%%/if%%%%nif(apellidos_contacto)%%Apellidos%%/nif%% es obligatorio.');
+%%/if%%
+    validator.addconstraint('apellidos', 'regex',new RegExp(/^[a-zA-ZñÑáéíóúäëïöüÁÉÍÓÚÄËÏÖÜ\' ]+$/),'El campo %%if(apellidos_contacto)%%%%apellidos_contacto%%%%/if%%%%nif(apellidos_contacto)%%Apellidos%%/nif%% contiene caracteres no permitidos. Ingrese sólo letras, espacio y/o apóstrofe.');
+
+%%if(chk_form_required_email)%%
+    validator.addconstraint('email','obligatorio','','El campo %%if(email_contacto)%%%%email_contacto%%%%/if%%%%nif(email_contacto)%%correo electrónico%%/nif%% es obligatorio.');
+%%/if%%
+    validator.addconstraint('email','email','','El campo %%if(email_contacto)%%%%email_contacto%%%%/if%%%%nif(email_contacto)%%Correo electrónico%%/nif%% no es válido.');
+
+%%if(chk_form_required_telefono)%%
+    validator.addconstraint('telefono','obligatorio','','El campo %%if(telefono_contacto)%%%%telefono_contacto%%%%/if%%%%nif(telefono_contacto)%%Teléfono%%/nif%% es obligatorio.');
+%%/if%%
+    validator.addconstraint('telefono','regex',new RegExp(/^[0-9\-\(\)\+ ]+$/),'El campo %%if(telefono_contacto)%%%%telefono_contacto%%%%/if%%%%nif(telefono_contacto)%%Teléfono%%/nif%% contiene caracteres no permitidos. Ingrese sólo números, -, +, () y espacios');
+
+%%if(chk_form_required_direccion)%%
+    validator.addconstraint('direccion','obligatorio','','El campo %%if(direccion_contacto)%%%%direccion_contacto%%%%/if%%%%nif(direccion_contacto)%%Dirección%%/nif%% es obligatorio.');
+%%/if%%
+
+%%if(chk_form_required_motivo)%%
+    validator.addconstraint('motivo','obligatorio','','El campo %%if(motivo_contacto)%%%%motivo_contacto%%%%/if%%%%nif(motivo_contacto)%%Motivo del contacto%%/nif%% es obligatorio.');
+%%/if%%
+
+%%if(chk_form_required_comentarios)%%
+    validator.addconstraint('comentarios','obligatorio','','El campo %%if(comentario_contacto)%%%%comentario_contacto%%%%/if%%%%nif(comentario_contacto)%%Comentario%%/nif%% es obligatorio.');
+%%/if%%
+
+
+%%if(chk_required_nombre1)%%
+    validator.addconstraint('%%if(valor1)%%%%valor1%%%%/if%%%%nif(valor1)%%%%nombre1%%%%/nif%%','obligatorio','','El campo %%nombre1%% es obligatorio.');
+%%/if%%
+
+%%if(chk_required_nombre2)%%
+    validator.addconstraint('%%if(valor2)%%%%valor2%%%%/if%%%%nif(valor2)%%%%nombre2%%%%/nif%%','obligatorio','','El campo %%nombre2%% es obligatorio.');
+%%/if%%
+
+%%if(chk_required_nombre3)%%
+    validator.addconstraint('%%if(valor3)%%%%valor3%%%%/if%%%%nif(valor3)%%%%nombre3%%%%/nif%%','obligatorio','','El campo %%nombre3%% es obligatorio.');
+%%/if%%
+
+%%if(chk_required_nombre4)%%
+    validator.addconstraint('%%if(valor4)%%%%valor4%%%%/if%%%%nif(valor4)%%%%nombre4%%%%/nif%%','obligatorio','','El campo %%nombre4%% es obligatorio.');
+%%/if%%
+
+%%if(chk_required_nombre5)%%
+    validator.addconstraint('%%if(valor5)%%%%valor5%%%%/if%%%%nif(valor5)%%%%nombre5%%%%/nif%%','obligatorio','','El campo %%nombre5%% es obligatorio.');
+%%/if%%
+
+%%if(chk_required_combobox1_1)%%
+    validator.addconstraint('%%if(valor_combobox1_1)%%%%valor_combobox1_1%%%%/if%%%%nif(valor_combobox1_1)%%%%combobox1_1%%%%/nif%%','obligatorio','','Debe seleccionar una opción para el campo %%combobox1_1%%');
+%%/if%%
+
+%%if(chk_required_combobox2_1)%%
+    validator.addconstraint('%%if(valor_combobox2_1)%%%%valor_combobox2_1%%%%/if%%%%nif(valor_combobox2_1)%%%%combobox2_1%%%%/nif%%','obligatorio','','Debe seleccionar una opción para el campo %%combobox2_1%%');
+%%/if%%
+
+%%if(chk_required_combobox3_1)%%
+    validator.addconstraint('%%if(valor_combobox3_1)%%%%valor_combobox3_1%%%%/if%%%%nif(valor_combobox3_1)%%%%combobox3_1%%%%/nif%%','obligatorio','','Debe seleccionar una opción para el campo %%combobox3_1%%');
+%%/if%%
+
+%%if(chk_required_campo_texto1_1)%%
+    validator.addconstraint('%%campo_texto1_1%%','obligatorio','','El campo %%campo_texto1_1%% es obligatorio.');
+%%/if%%
+
+%%if(chk_required_campo_texto2_1)%%
+    validator.addconstraint('%%campo_texto2_1%%','obligatorio','','El campo %%campo_texto2_1%% es obligatorio.');
+%%/if%%
+
+%%if(chk_form_required_intro_archivo)%%
+    validator.addconstraint('adjunto','obligatorio','','El campo %%intro_archivo%% es obligatorio.');
+%%/if%%
+
+function enviaForm() {
+    var formObject = document.getElementById('formProntus');
+
+    if(!$('#formProntus')[0].checkValidity()) {
+        $('#formProntus')[0].reportValidity();
+        return false;
+    };
+
+    %%if(chk_captcha)%%
+    if(grecaptcha.getResponse() == '') {
+        alert("Por favor, complete la validación");
+        return false;
+    };
+    %%/if%%
+
+    if (validator.validar()) {
+        if (confirm('¿Está seguro que desea enviar los datos?')) {
+            formObject.submit();
+        };
+    };
+    return false;
+};
+
+</script>

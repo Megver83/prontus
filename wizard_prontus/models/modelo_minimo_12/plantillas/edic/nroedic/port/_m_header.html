@@ -1,0 +1,28 @@
+<div id="header">
+    <div class="arriba"><div class="fecha"><span id="horaFecha"></span> | Actualizado a las <span id="horaHora"> hrs.</span></div></div>
+    <div class="centro">
+        <a class="logo" href="/%%_prontus_id%%/site/edic/base/port/inicio.html">
+            <img src="/%%_prontus_id%%/imag/logo.png" alt="Modelo Mínimo Prontus 12" title="Modelo Mínimo Prontus 12">
+        </a>
+        <div class="cont-buscador">
+            <div class="buscador">
+                <form action="/cgi-bin/prontus_search.cgi" method="GET">
+                    <input type="hidden" name="search_prontus" value="%%_prontus_id%%">
+                    <input type="hidden" name="search_tmp" value="search.html">
+                    <input type="text" name="search_texto" value="" placeholder="Buscar...">
+                    <input type="submit" value="enviar" style="display: none;">
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="abajo">
+        <ul class="menu">
+            %%loop1(Menú)%%
+            <li>
+                %%if(link)%%<a href="%%link%%" target="%%cmb_target%%">%%/if%%%%_txt_titular.raw%%%%if(link)%%</a>%%/if%%
+            </li>
+            %%/loop%%
+        </ul>
+    </div>
+</div>
+<!--/header-->

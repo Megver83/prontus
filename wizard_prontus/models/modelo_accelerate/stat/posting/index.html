@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Altavoz - Posting de Contenidos</title>
+    <script>
+        $(document).ready(function () {
+            var fecha = new Date();
+            $('[name="_FECHAP"]').val(fecha.getFullYear() + '' + (((fecha.getMonth() + 1) < 10) ?
+                '0' + (fecha.getMonth() + 1) : (fecha.getMonth() + 1)) + '' + ((fecha.getDate() < 10) ?
+                '0' +
+                fecha.getDate() : fecha.getDate()));
+        })
+    </script>
+</head>
+
+<body>
+    <div>
+        <table cellspacing="0" cellpadding="0">
+            <tr>
+                <td valign="top">
+                    <div>
+                        <!-- Formulario de Subida -->
+                        <form method="post" action="/cgi-bin/prontus_art_posting.cgi" enctype="multipart/form-data" name="form">
+                            <input type="hidden" name="_IDF" value="postingform">
+                            <input type="hidden" name="_NP" value="%%new_prontus_id%%">
+                            <input type="hidden" name="tnoticia" value="1">
+                            <input name="_FECHAP" type="hidden" value="">
+                            <table cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td>
+                                        <h2>Posting de Contenidos</h2>
+                                        <table cellspacing="0" cellpadding="0">
+                                            <tr>
+                                                <td>
+                                                    <strong>
+                                                        ¿Quiere enviarnos una noticia o un artículo escrito por ud.? Llene este formulario y su información será revisada por nuestros
+                                                        administradores del sitio.
+                                                    </strong>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <table>
+                                            <tr>
+                                                <td colspan="2"> </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Título:</td>
+                                                <td>
+                                                    <input type="text" name="_txt_titular" size="50">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Descripción:</td>
+                                                <td>
+                                                    <textarea name="_txt_bajada" cols="40" rows="2" wrap="VIRTUAL"></textarea>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td> </td>
+                                                <td>
+                                                    <table width="30%" cellspacing="3" cellpadding="3">
+                                                        <tr>
+                                                            <td>
+                                                                <img src="/cgi-bin/prontus_captcha.cgi?_type=posting&_nocache=1" width="80" height="35" alt="código
+de verificación" style="vertical-align:middle;">
+                                                                <input type="text" name="_CAPTCHA" maxlength="4" class="field" style="width:100px;">
+                                                                <input type="submit" value="Enviar">
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                        <!-- /Formulario de Subida -->
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

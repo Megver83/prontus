@@ -1,0 +1,82 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <link href="/%%_prontus_id%%/css/estilos.css" rel="stylesheet" type="text/css">
+        <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts_port.html" -->
+        <title>%%new_site_name%%</title>
+        <?php $SECCION1 = "%%_seccion1%%"; ?>
+        <?php $SECCION2 = "%%_seccion2%%"; ?>
+        <?php $SECCION3 = "%%_seccion3%%"; ?>
+        <?php $TEMA1 = "%%_tema1%%"; ?>
+        <?php $TEMA2 = "%%_tema2%%"; ?>
+        <?php $TEMA3 = "%%_tema3%%"; ?>
+        <?php $SUBTEMA1 = "%%_subtema1%%"; ?>
+        <?php $SUBTEMA2 = "%%_subtema2%%"; ?>
+        <?php $SUBTEMA3 = "%%_subtema3%%"; ?>
+
+        <?php $NOMSECCION1 = "%%_nom_seccion1%%"; ?>
+        <?php $NOMSECCION2 = "%%_nom_seccion2%%"; ?>
+        <?php $NOMSECCION3 = "%%_nom_seccion3%%"; ?>
+        <?php $NOMTEMA1 = "%%_nom_tema1%%"; ?>
+        <?php $NOMTEMA2 = "%%_nom_tema2%%"; ?>
+        <?php $NOMTEMA3 = "%%_nom_tema3%%"; ?>
+        <?php $NOMSUBTEMA1 = "%%_nom_subtema1%%"; ?>
+        <?php $NOMSUBTEMA2 = "%%_nom_subtema2%%"; ?>
+        <?php $NOMSUBTEMA3 = "%%_nom_subtema3%%"; ?>
+
+        <?php if ($SECCION1 == "1") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/pais.xml"; ?>
+        <?php }; ?>
+        <?php if ($SECCION1 == "2") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/mundo.xml"; ?>
+        <?php }; ?>
+        <?php if ($SECCION1 == "3") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/entretencion.xml"; ?>
+        <?php }; ?>
+        <?php if ($SECCION1 == "4") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/deportes.xml"; ?>
+        <?php }; ?>
+        <?php if ($SECCION1 == "5") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/negocios.xml"; ?>
+        <?php }; ?>
+        <?php if ($SECCION1 == "6") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/opinion.xml"; ?>
+        <?php }; ?>
+        <?php if ($SECCION1 == "7") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/tendencias.xml"; ?>
+        <?php }; ?>
+        <?php if ($SECCION1 == "8") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/educacion.xml"; ?>
+        <?php }; ?>
+        <?php if ($SECCION1 == "9") { ?>
+        <?php $linkrss = "/%%_prontus_id%%/site/list/port/coolnewstv.xml"; ?>
+        <?php }; ?>
+    </head>
+    <body>
+        <div id="container">
+            <div class="header-container">
+                <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+            </div> <!--/header-container-->
+            <div class="content">
+                <div class="columna0">
+                    <div class="breadcrumb">%%if(_secc_tema_stema_nom)%% %%_secc_tema_stema_nom(&raquo;)%% %%/if%%</div>
+                    %%macro(noticias_de.html)%%
+                    %%_msg%%
+                    %%loop%%
+                    <div class="listado">
+                    %%macro(articulo_listado.html)%%
+                    </div>
+                    %%/loop%%
+                    <div class="paginas">Ver más en: | %%_html_nros_pag%% |</div>
+                    %%/_msg%%
+                </div>
+                <div class="columna3">
+                </div> <!--/columna3-->
+            </div><!--/content-->
+            <div class="footer-container">
+                <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+            </div> <!--/footer-container-->
+        </div> <!--/container-->
+    </body>
+</html>

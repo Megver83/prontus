@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9">
+    <link rel="stylesheet" href="css/ie.css">
+<![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+    <head>
+        %%macro(head_tags.html)%%
+        <!--#include file="/%%_prontus_id%%/css/_includedcss.html" -->
+    </head>
+    <body class="home blog">
+        <!--HEADER-->
+            <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+        <!--/HEADER-->
+        <div id="content">
+            <div class="wrap">
+                <div id="main">
+                    <div class="stream">
+                        %%macro(home_slider.html)%%
+                        <div class="banners-home clearfix">
+                        %%loop2(Destacados, fid_banner|fid_link, 2)%%
+                            %%if(_fid eq fid_link)%%
+                            <div class="bannercont">
+                                <a href="%%link%%" target="%%cmb_target%%">
+                                    <img src="/%%_prontus_id%%/imag/banner-caso.jpg" width="320" height="100">
+                                    <span class="bantitu">%%texto_link%%</span>
+                                    <span class="banbaj">%%_txt_titular.raw%%</span>
+                                </a>
+                            </div>
+                            %%/if%%
+                            %%if(_fid eq fid_banner)%%
+                            <div class="bannercont">
+                                <a href="%%link%%" target="%%cmb_target%%">
+                                    %%if(fotofija_320_100)%%
+                                        <img src="%%fotofija_320_100%%" alt="%%txt_alt_fotos.xml%%" width="320" height="100">
+                                    %%/if%%
+                                    %%nif(fotofija_320_100)%%
+                                        <img src="/%%_prontus_id%%/imag/banner-caso.jpg" width="320" height="100">
+                                    %%/nif%%
+                                    <span class="bantitu">%%_txt_bajada.raw%%</span>
+                                    <span class="banbaj">%%_txt_titular.raw%%</span>
+                                </a>
+                            </div>
+                            %%/if%%
+                        %%/loop%%
+                        </div>
+                        <h5 class="titulo-seccion">Noticias</h5>
+                        %%loop3(Noticias, fid_general)%%
+                            %%if(_fid eq fid_general)%%
+                                <div class="post tarjeta">
+                                    <div class="pic">
+                                        <a href="%%_fileurl%%">
+                                            %%if(fotofija_320_210)%%
+                                                <img width="320" height="210" src="%%fotofija_320_210%%" alt="%%txt_alt_fotos.xml%%">
+                                            %%/if%%
+                                        </a>
+                                    </div>
+                                    <div class="texto">
+                                        <span class="meta">%%_fechaplong%%</span>
+                                        <h4 class="title"><a href="%%_fileurl%%">%%_txt_titular.raw%%</a></h4>
+                                    </div>
+                                    <div class="clearfix"></div>
+                                </div>
+                            %%/if%%
+                        %%/loop%%
+                        %%loop4(Acceso Noticias, fid_link)%%
+                            <a href="%%link%%" class="boton">%%_txt_titular.raw%% <strong>%%texto_link%%</strong></a>
+                        %%/loop%%
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+                <!--Sidebar-->
+                    <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_sidebar.html" -->
+                <!--/Sidebar-->
+            </div>
+        </div>
+        <!--FOOTER-->
+        <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+        <!--/FOOTER-->
+        <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts.html" -->
+    </body>
+</html>

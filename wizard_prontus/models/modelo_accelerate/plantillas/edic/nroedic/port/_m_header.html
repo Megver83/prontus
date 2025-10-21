@@ -1,0 +1,60 @@
+<header id="masthead" class="site-header clearfix">
+<div id="header-text-nav-container" class="clearfix">
+    <div class="inner-wrap">
+        <div id="header-text-nav-wrap" class="clearfix">
+            <div id="header-left-section">
+            <div id="header-text" class="">
+                %%loop2(Logo Header)%%
+                    <a href="/%%_prontus_id%%/"><img alt="%%_txt_bajada.raw%%" src="%%fotofija_port_260x100%%"/></a>
+                %%/loop%%
+            </div>
+            </div>
+            <div id="header-right-section">
+            <div id="header-right-sidebar" class="clearfix">
+                <aside id="search-3" class="widget widget_search">
+                    <form id="buscador_form" action="/cgi-bin/prontus_search.cgi" class="search-form searchform clearfix" method="get">
+                        <input type="hidden" name="search_prontus" value="%%_prontus_id%%">
+                        <input type="hidden" name="search_tmp" value="search.html">
+                        <input type="hidden" name="search_idx" value="%%_prontus_id%%">
+                        <input type="hidden" name="search_modo" value="and">
+                        <input type="hidden" name="search_orden" value="CRO">
+                        <input type="hidden" name="search_resxpag" value="10">
+                        <input type="hidden" name="search_maxpags" value="20"/>
+                        <input type="hidden" name="search_form" value="yes">
+                        <input type="text" placeholder="Ingrese Busqueda" class="s field" name="search_texto" id="buscador_texto">
+                        <input type="submit" value="Buscar" id="search-submit" name="submit" class="submit">
+                    </form>
+                    <!-- .searchform -->
+                </aside>
+            </div>
+            </div>
+        </div>
+    </div>
+    <!-- .inner-wrap -->
+    <nav id="site-navigation" class="main-navigation inner-wrap clearfix" role="navigation">
+        <h3 class="menu-toggle">Menu</h3>
+        <div class="menu-primary-container">
+            <ul id="menu-primary" class="menu">
+            %%loop1(Menu)%%
+                %%if(_fid ~ fid_link)%%
+                    <li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home">
+                        <a href="%%link%%">%%_txt_titular.raw%%</a>
+                        %%if(link1)%%
+                            <ul class="sub-menu">
+                                %%_loop_artic(1,10)%%
+                                    %%if(text##i##)%%
+                                        <li class="menu-item menu-item-type-post_type menu-item-object-page">
+                                            <a href="%%link##i##%%">%%text##i##%%</a>
+                                        </li>
+                                    %%/if%%
+                                %%/_loop_artic%%
+                            </ul>
+                        %%/if%%
+                    </li>
+                %%/if%%
+            %%/loop%%
+            </ul>
+        </div>
+    </nav>
+</div>
+</header>

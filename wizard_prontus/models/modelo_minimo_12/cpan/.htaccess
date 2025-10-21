@@ -1,0 +1,3 @@
+<FilesMatch "\.(cfg)$">
+Deny from all
+</FilesMatch>

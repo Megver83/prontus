@@ -1,0 +1,2 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240304135856]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_regen_real.pl coreantofagasta 1>/dev/null 2>/dev/null &

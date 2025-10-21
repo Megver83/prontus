@@ -1,0 +1,43 @@
+%%if(_fid eq fid_noticia)%%
+    %%if(fotofija_port_130x150)%%
+        %%macro(articulo_tipo2_ar1.html)%%
+    %%/if%%
+
+    %%nif(fotofija_port_130x150)%%
+    %%if(fotofija_port_220x133)%%
+        %%macro(articulo_tipo3_ar1.html)%%
+    %%/if%%
+    %%/nif%%
+
+    %%nif(fotofija_port_130x150)%%
+    %%nif(fotofija_port_220x133)%%
+        %%macro(articulo_tipo2_ar1.html)%%
+    %%/nif%%
+    %%/nif%%
+%%/if%%
+
+%%if(_fid eq fid_foto)%%
+    %%if(fotofija_port_130x150)%%
+        %%macro(articulo_tipo2_ar1.html)%%
+    %%/if%%
+
+    %%nif(fotofija_port_130x150)%%
+    %%if(fotofija_port_220x133)%%
+        %%macro(articulo_tipo3_ar1.html)%%
+    %%/if%%
+    %%/nif%%
+
+    %%nif(fotofija_port_130x150)%%
+    %%nif(fotofija_port_220x133)%%
+        %%macro(articulo_tipo2_ar1.html)%%
+    %%/nif%%
+    %%/nif%%
+%%/if%%
+
+%%if(_fid eq fid_link)%%
+    %%macro(link_ar1.html)%%
+%%/if%%
+
+%%if(_fid eq fid_rotulo)%%
+    %%macro(rotulo.html)%%
+%%/if%%

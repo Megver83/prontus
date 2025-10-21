@@ -1,0 +1,31 @@
+<!-- #header-text-nav-container -->
+<section id="featured-slider">
+   <div class="slider-cycle inner-wrap">
+      <div class="slider-rotate">
+         %%loop1(Slider)%%
+            %%if(_fid eq fid_link)%%
+               <div class="slides displaynone">
+                  <figure>
+                     %%if(fotofija_port_1100x460)%%
+                        <img alt="%%_txt_titular.raw%%" src="%%fotofija_port_1100x460%%">
+                     %%/if%%
+                  </figure>
+                  <div class="entry-container">
+                     <div class="slider-title-head">
+                        <h3 class="entry-title">
+                           <a href="%%link%%" title="%%_txt_titular.raw%%">%%_txt_titular.raw%%</a>
+                        </h3>
+                     </div>
+                     <div class="entry-content">
+                        <p>%%_txt_bajada.raw%%</p>
+                     </div>
+                  </div>
+               </div>
+               %%/if%%
+         %%/loop%%
+         <nav id="controllers" class="clearfix"></nav>
+      </div>
+      <a class="slide-next" href="#"><i class="fa fa-angle-right"></i></a>
+      <a class="slide-prev" href="#"><i class="fa fa-angle-left"></i></a>
+   </div>
+</section>

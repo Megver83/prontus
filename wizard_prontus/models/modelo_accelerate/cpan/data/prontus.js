@@ -1,0 +1,1 @@
+var ProntusConf = {"player-embed-audio":"/prontus/front/player/audio.html","cpan-protocol":"http","player-embed-video":"/prontus/front/player/video.html","front-protocol":"http","psw-min-length":8,"public-host":"192.168.5.10","cpan-host":"localhost","psw-max-length":32}

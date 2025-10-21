@@ -1,0 +1,15 @@
+<div id="breadcrumbs">
+    <ul>
+        <li><a href="/">Inicio</a></li>
+        %%if(_nom_seccion1)%%
+            <li> &nbsp;/&nbsp; <a href="/%%_prontus_id%%/site/tax/port/all/taxport_%%_seccion1%%___1.html">%%_nom_seccion1%%</a></li>
+            %%if(_nom_tema1)%%
+            <li> &nbsp;/&nbsp; <a href="/%%_prontus_id%%/site/tax/port/all/taxport_%%_seccion1%%_%%_tema1%%__1.html">%%_nom_tema1%%</a></li>
+            %%/if%%
+            %%if(_nom_subtema1)%%
+            <li> &nbsp;/&nbsp; <a href="/%%_prontus_id%%/site/tax/port/all/taxport_%%_seccion1%%_%%_tema1%%_%%_subtema1%%_1.html">%%_nom_subtema1%%</a></li>
+            %%/if%%
+        %%/if%%
+        <div class="clearfix"></div>
+    </ul>
+</div>

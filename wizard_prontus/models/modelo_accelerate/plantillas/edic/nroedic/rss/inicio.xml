@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Inicio - %%_prontus_id%%</title>
+        <link>%%_frontend_protocol%%%%_server_name%%/%%_prontus_id%%/site/edic/base/rss/inicio.xml</link>
+        <description>RSS Portada Inicio</description>
+        <language>es-ES</language>
+%%loop1%% %%if(_fid eq fid_general)%%
+        <item>
+          <pubdate>%%_utcp%%</pubdate>
+          <title>%%_txt_titular.raw.html%%</title>
+          <link>%%_frontend_protocol%%%%_server_name%%%%_fileurl%%</link>
+          <guid>%%_frontend_protocol%%%%_server_name%%%%_fileurl%%</guid>
+          <description>%%_txt_bajada.raw.xml%%</description>
+        </item>
+%%/if%% %%/loop%%
+    </channel>
+</rss>

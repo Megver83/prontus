@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    %%macro(_head.html)%%
+    <script>
+        // Espacio para personalizar o agregar JS custom al cargar o guardar datos
+        $(document).ready(function () {
+            $('#_mainFidForm').prontusSubmit(function() {
+                /* Ejemplo: realizar validaciones de JS al enviar: */
+                 /*
+                var notValidData = 1;
+                if (notValidData) {
+                    Fid.setGUIProcesando(false); // oculta reloj y habilita botonera
+                    return false;                // aborta submit del formulario
+                };
+              */
+            });
+        });
+    </script>
+</head>
+%%macro(_open_body.html)%%
+    %%menu%%
+        %%item(Cabecera, body1)%%%%/item%%
+        %%item(Fotos, body2)%%%%/item%%
+    %%/menu%%
+
+    <div class="main-fid" id="fid">
+        %%macro(_titulo_principal.html)%%
+        <div class="content">
+            %%macro(_publicacion_directa.html)%%
+            <div class="panel-group">
+                %%panel(Cabecera, body1, link_cabecera.html)%%
+                %%panel(Fotos, body2, comun_fotos_portada.html)%%
+            </div>
+        </div>
+    </div>
+%%macro(_close_body.html)%%
+</html>

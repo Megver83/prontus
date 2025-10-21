@@ -1,0 +1,45 @@
+<!-- Meta tags comunes-->
+<title>%%if(seo_titulo)%%%%seo_titulo%%%%/if%%%%nif(seo_titulo)%%%%_txt_titular.raw.html%%%%/nif%% - %%new_site_name%%</title>
+<meta name="ROBOTS" content="INDEX, FOLLOW" >
+<meta charset="utf-8">
+<!-- Fin Meta tags comunes-->
+
+<!-- Útiles -->
+<link rel="canonical" href="%%_frontend_protocol%%%%_server_name%%%%_fileurl%%">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="%%if(seo_descripcion)%%%%seo_descripcion%%%%/if%%%%nif(seo_descripcion)%%%%_txt_bajada.raw.html%%%%/nif%%">
+<meta name="author" content="Minrel">
+<!-- Fin utiles-->
+
+<!--#set var="fixed_url" value="%%_fixed_url%%" -->
+<!--#if expr="$fixed_url = /.+/" -->
+<meta http-equiv="refresh" content="0;url=%%_fixed_url%%">
+<!--#endif -->
+
+<!-- Iconos -->
+<link rel="icon" href="/%%_prontus_id%%/imag/favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="/%%_prontus_id%%/img/v1/logos/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/%%_prontus_id%%/img/v1/logos/apple-touch-icon-76x76.png" sizes="76x76">
+<link rel="apple-touch-icon" href="/%%_prontus_id%%/img/v1/logos/apple-touch-icon-120x120.png" sizes="120x120">
+<link rel="apple-touch-icon" href="/%%_prontus_id%%/img/v1/logos/apple-touch-icon-152x152.png" sizes="152x152">
+<!--Fin Iconos -->
+
+<!-- Meta tags Twitter-->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:site" content="%%_prontus_id%%">
+<meta property="twitter:title" content="%%if(seo_titulo)%%%%seo_titulo%%%%/if%%%%nif(seo_titulo)%%%%_txt_titular.raw.html%%%%/nif%%">
+<meta property="twitter:description" content="%%if(seo_descripcion)%%%%seo_descripcion%%%%/if%%%%nif(seo_descripcion)%%%%_txt_bajada.raw.html%%%%/nif%%">
+<meta property="twitter:image" content="%%_frontend_protocol%%%%_server_name%%%%if(fotofija_redes_seo_1200x630)%%%%fotofija_redes_seo_1200x630%%%%/if%%%%nif(fotofija_redes_seo_1200x630)%%/%%_prontus_id%%/imag/default/default_1200x630.png %%/nif%%">
+<meta property="twitter:url" content="%%_frontend_protocol%%%%_server_name%%%%_fileurl%%">
+<!-- Fin Meta tags Twitter-->
+
+<!-- Meta tags FB  -->
+<meta property="og:title" content="%%if(seo_titulo)%%%%seo_titulo%%%%/if%%%%nif(seo_titulo)%%%%_txt_titular.raw.html%%%%/nif%%">
+<meta property="og:site_name" content="%%_prontus_id%%">
+<meta property="og:description" content="%%if(seo_descripcion)%%%%seo_descripcion%%%%/if%%%%nif(seo_descripcion)%%%%_txt_bajada.raw.html%%%%/nif%%">
+<meta property="og:type" content="article">
+<meta property="og:url" content="%%_frontend_protocol%%%%_server_name%%%%_fileurl%%">
+<meta property="og:image" content="%%_frontend_protocol%%%%_server_name%%%%if(fotofija_redes_seo_1200x630)%%%%fotofija_redes_seo_1200x630%%%%/if%%%%nif(fotofija_redes_seo_1200x630)%%/%%_prontus_id%%/imag/default/default_1200x630.png %%/nif%%">
+<!-- Fin Meta tags FB  -->
+<!-- Fin metatags-->

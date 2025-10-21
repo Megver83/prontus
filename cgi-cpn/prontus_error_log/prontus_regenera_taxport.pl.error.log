@@ -1,0 +1,5 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/cgi-cpn/prontus_taxport_conf.cfg]
+lib_tax;/home/desarrollo3/public_html/cgi-cpn/lib_tax.pm;791
+TAXPORT_MAX_MASTERS [3]
+TAXPORT_MAX_WORKERS [4]

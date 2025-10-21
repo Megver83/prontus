@@ -1,0 +1,70 @@
+@charset "UTF-8";
+/* comunes */
+
+/*vtxt*/
+.CUERPO .amarillo    {color:#F8DA07;} /* texto amarillo */
+.CUERPO .azul        {color:#003366;} /* texto azul     */
+.CUERPO .celeste     {color:#0389A7;} /* texto celeste  */
+.CUERPO .rojo        {color:#cc0000;} /* texto rojo     */
+.CUERPO .naranjo     {color:#ff6600;} /* texto naranjo  */
+.CUERPO .verde       {color:#339900;} /* texto verde    */
+.CUERPO .gris        {color:#5C5C5C;} /* texto gris     */
+.CUERPO .subtit      {margin:0 0 5px 0 !important; padding:0; font-size:18px; color:#0F4A7F; font-weight:normal; text-align:left; border-bottom:1px #cccccc solid;}
+.CUERPO .subtit1     {margin:0 0 5px 0 !important; padding:0; font-size:18px; color:#0F4A7F; font-weight:normal; text-align:left; border-bottom:1px #cccccc solid;}
+.CUERPO .subtit2     {margin:0 0 5px 0 !important; padding:0; font-size:16px; color:#0F8ADF; font-weight:normal; text-align:left; border-bottom:1px #cccccc solid;}
+/*/vtxt*/
+
+
+/*vtxt_table*/
+/*/vtxt_table*/
+
+/*vtxt_tr*/
+/*/vtxt_tr*/
+
+/*vtxt_td*/
+/*/vtxt_td*/
+
+/*----------------- .contenido -----------------*/
+.CUERPO {font-size:16px; font-weight:inherit; color:#333333; margin:0 7px 20px 0; line-height:24px;}
+.CUERPO p {font-size:16px; font-weight:inherit; color:#333333; margin:0 7px 20px 0; line-height:24px;}
+
+#cuerpo-articulo .cleft #articulo .col1 .contenido .CUERPO p { text-align:justify !important }
+
+
+#articulo .col1 > header > h3 {font-size:31px; color:#024d99; font-weight:bold;}
+#articulo .col1 > header > div {font-size:19px; color:#808080; margin:30px 0 15px 0;}
+#articulo .col1 > header .pre-footer {width:100%; clear:both; height:25px;}
+#articulo .col1 > header .pre-footer span {color:#333333; font-size:12px; float:left; display:block; padding-top:5px;}
+#articulo .col1 > header .pre-footer span strong a {color:#333333; font-size:12px; /*float:left; display:block; padding-top:5px;*/}
+
+#articulo table.marcoFoto { font-size:10px; padding:5px;border: 1px #cccccc solid; float:left; margin-right:6px }
+#articulo table.marcoFoto .piefoto { line-height:13px; padding-top:5px }
+
+.linkSubtit {float:right;}
+.linkSubtit a {font-size:12px; color:#1C54A6;}
+.subtit1 {width:100%; margin:0 0 5px 0 !important;}
+.subtit1 a, .subtit1 b {font-size:14px; color:#0F4A7F; font-weight:bold;}
+.subtit2 {width:100%; margin:0 0 5px 50px !important; font-size:12px; color:#0F8ADF;}
+.subtit2 a, .subtit2 b {font-size:12px; color:#0F8ADF; font-weight:bold;}
+
+
+.subtit a{font-size:12px;font-weight:bold;color:#000}
+.subtitulos a:hover{color:#ff6600}
+.subtitulos a{margin:0 5px 0 0;font-size:11px;color:#000;font-weight:bold}
+
+
+
+/* Archivos Adjuntos en Articulo */
+.archivos_adjuntos { background: none repeat scroll 0 0 #F7F7F7; border: 1px solid #E6E6E6; overflow: hidden; width: 100%; margin-top:10px }
+.archivos_adjuntos h3 { color: #486785; font-size: 18px; font-weight: bold; margin: 10px 10px 10px 10px; }
+.archivos_adjuntos ul { color: #0066A4; font-size: 11px; margin: 0 10px 10px 10px; }
+.archivos_adjuntos li { /*display:inline;*/ margin: 0 10px 0px 0px; }
+.archivos_adjuntos a { color: #486785; font-size:13px;  }
+
+
+/** Listas en VTXT **/
+#cuerpo-articulo .CUERPO ul li {  list-style: square inside !important; }
+#cuerpo-articulo .CUERPO ol li { list-style: decimal inside !important; }
+
+/*#cuerpo-articulo .CUERPO ul { list-style-position:inside !important;  list-style: square inside !important; }*/
+

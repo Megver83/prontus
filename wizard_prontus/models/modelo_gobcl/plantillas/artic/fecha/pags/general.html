@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9">
+    <link rel="stylesheet" href="css/ie.css">
+<![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+    <head>
+        %%macro(head_tags.html)%%
+        <!--#include file="/%%_prontus_id%%/css/_includedcss.html" -->
+    </head>
+    <body class="single single-post postid-1310 single-format-standard">
+        <!--HEADER-->
+            <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+        <!--/HEADER-->
+        <div id="content">
+            <div class="wrap">
+                %%macro(comun_migas.html)%%
+                <div id="main">
+                    <div class="post">
+                        %%if(fotofija_660_440)%%
+                            <div class="pic">
+                                <img width="660" height="441" src="%%fotofija_660_440%%" alt="%%txt_alt_fotos.xml%%" sizes="(max-width: 660px) 100vw, 660px"/>
+                            </div>
+                        %%/if%%
+                        <div class="clearfix"></div>
+                        %%nif(chk_rrss)%%
+                            %%macro(macro_sociales.html)%%
+                        %%/nif%%
+                        %%macro(comun_herramientas.html)%%
+
+                        <div class="clearfix"></div>
+                        <div class="texto">
+                            %%nif(chk_fecha_publicacion)%%
+                                <span class="meta">%%_fechaplong%%</span>
+                            %%/nif%%
+
+                            <h3 class="title">%%_txt_titular.raw%%</h3>
+
+                            <p>%%epigrafe%%</p>
+
+                            <h4>%%_txt_bajada.raw%%</h4>
+
+                            <div class="contenido">
+                                %%vtxt_cuerpo%%
+                            </div>
+                            <!--Video-->
+                            %%if(multimedia_video1)%%
+                                <div class="contenido">
+                                    <div class="media">
+                                        <iframe width="640" height="360" src="/prontus/front/player/video.html?&src=%%multimedia_video1%%" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                </div>
+                            %%/if%%
+                            %%if(multimedia_audio1)%%
+                                <div class="box-descargas">
+                                    <h4 class="adjuntos">Audio</h4>
+                                    <iframe width="640" height="60" src="/prontus/front/player/audio.html?&src=%%multimedia_audio1%%" frameborder="0" allowfullscreen></iframe>
+                                </div>
+                            %%/if%%
+                            <!--/Video-->
+                            <!-- Validación de archivos adjuntos-->
+                                <!--#set var="COUNTER" value="0" -->
+                                %%_loop_artic(1,10)%%
+                                    %%if(asocfile_##i##)%%
+                                        <!--#set var="COUNTER" value="1" -->
+                                    %%/if%%
+                                %%/_loop_artic%%
+                            <!--/Validación de archivos adjuntos-->
+                            <!--#if expr="$COUNTER = 1" -->
+                            <div class="box-descargas">
+                                <h4 class="adjuntos">Adjuntos</h4>
+                                <ul>
+                                    %%_loop_artic(1,10)%%
+                                        %%if(asocfile_##i##)%%
+                                            <li class="file">
+                                                <a target="_blank" href="%%asocfile_##i##%%">
+                                                    %%if(rdo_document_type##i##)%%
+                                                    <img alt="icono %%rdo_document_type##i##%% adjunto" src="/%%_prontus_id%%/imag/icon/%%rdo_document_type##i##%%.png" />
+                                                    %%/if%%
+                                                    %%nif(rdo_document_type##i##)%%
+                                                    <img alt="icono archivo adjunto" src="/%%_prontus_id%%/imag/v1/icon/txt.png" />
+                                                    %%/nif%%
+                                                %%text_doc##i##%%</a>
+                                            </li>
+                                        %%/if%%
+                                    %%/_loop_artic%%
+                                </ul>
+                            </div>
+                            <!--#endif -->
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+                <!--Sidebar-->
+                    <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_sidebar.html" -->
+                <!--/Sidebar-->
+            </div>
+        </div>
+        <!--FOOTER-->
+        <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+        <!--/FOOTER-->
+        <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts.html" -->
+    </body>
+</html>

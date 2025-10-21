@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Imprimir - Prontus Modelo Gobierno de Chile</title>
+    <meta charset="utf-8">
+    <style type="text/css">
+      body{background-color:#FFFFFF;}
+      </style>
+    </head>
+    <body onload="window.moveTo(0,0);window.resizeTo((screen.availWidth/2),screen.availHeight);window.print();">
+%%_txt_titular%%
+%%_txt_bajada%%
+%%vtxt_cuerpo%%
+      <p>
+        %%if(fotofija_art)%% foto: %%fotofija_art%% %%/if%%
+        <a href="#" onclick="javascript:window.close()">[Cerrar]</a>
+      </p>
+    </body>
+</html>

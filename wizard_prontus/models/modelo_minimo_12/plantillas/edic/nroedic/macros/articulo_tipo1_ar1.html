@@ -1,0 +1,14 @@
+<div class="articulo tipo1">
+    %%macro(articulo_fotos_ar1.html)%%
+    <h1>
+        <a href="%%_fileurl%%">%%if(txt_titular_largo)%% %%titular_largo%% %%/if%% %%nif(txt_titular_largo)%% %%_txt_titular.raw%% %%/nif%%</a>
+    </h1>
+    %%if(bajada_corta)%%
+    <p>%%bajada_corta%%</p>
+    %%/if%%
+     %%nif(bajada_corta)%%
+    %%if(_txt_bajada)%%
+    %%_txt_bajada(200)%%
+    %%/if%%
+    %%/nif%%
+</div> <!--/articulo-->

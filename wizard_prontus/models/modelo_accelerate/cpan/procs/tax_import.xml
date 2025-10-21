@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<taxdata>
+<seccion id='2'>
+<nom>Mundo</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='1'>
+<nom>Países</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>2</posmapa>
+<tema id='1'>
+<nom>Gobierno</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</tema>
+</seccion>
+<seccion id='3'>
+<nom>Entretención</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>3</posmapa>
+</seccion>
+<seccion id='4'>
+<nom>Deportes</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>4</posmapa>
+</seccion>
+<seccion id='5'>
+<nom>Negocios</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>5</posmapa>
+</seccion>
+<seccion id='6'>
+<nom>Opinión</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>6</posmapa>
+</seccion>
+<seccion id='7'>
+<nom>Tendencias</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>7</posmapa>
+</seccion>
+<seccion id='8'>
+<nom>Educación</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>8</posmapa>
+</seccion>
+<seccion id='9'>
+<nom>CoolNews TV</nom>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>9</posmapa>
+</seccion>
+</taxdata>

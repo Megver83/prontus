@@ -1,0 +1,113 @@
+<footer id="colophon" class="clearfix">
+    <div class="footer-widgets-wrapper">
+        <div class="inner-wrap">
+            <div class="footer-widgets-area clearfix">
+                %%loop5(Logo)%%
+                    <div class="tg-one-fourth">
+                    <aside id="recent-posts-4" class="widget widget_recent_entries">
+                        <img alt="%%_txt_titular.raw%%" src="%%fotofija_port_100x90%%">
+                    </aside>
+                    </div>
+                %%/loop%%
+            <!-- Validación de Contenidos-->
+                <!--#set var="COUNTER" value="0" -->
+                %%loop2(Oficinas)%%
+                    %%if(_loopcounter = 1)%%
+                        <!--#set var="COUNTER" value="1" -->
+                    %%/if%%
+                %%/loop%%
+            <!--/Validación de Contenidos-->
+            <!--#if expr="$COUNTER = 1" -->
+                <div class="tg-one-fourth">
+                <aside id="categories-3" class="widget">
+                    <h3 class="widget-title"><span>Oficinas</span></h3>
+                    <ul>
+                        %%loop1(Oficinas)%%
+                            %%if(_fid ~ fid_link)%%
+                            %%if(_loopcounter < 3)%%
+                                <li class="cat-item cat-item-4"><a target="_blank" href="%%link%%" >%%_txt_titular.raw%% | %%_txt_bajada.raw%%</a></li>
+                            %%/if%%
+                            %%/if%%
+                        %%/loop%%
+                    </ul>
+                </aside>
+                </div>
+                <!--#endif -->
+            <!-- Validación de Contenidos-->
+                <!--#set var="COUNTER" value="0" -->
+                %%loop2(Soporte)%%
+                    %%if(_loopcounter = 1)%%
+                        <!--#set var="COUNTER" value="1" -->
+                    %%/if%%
+                %%/loop%%
+            <!--/Validación de Contenidos-->
+            <!--#if expr="$COUNTER = 1" -->
+                <div class="tg-one-fourth">
+                    <aside id="text-3" class="widget">
+                    <h3 class="widget-title"><span>Soporte</span></h3>
+                    <div class="textwidget">
+                        <ul>
+                            %%loop2(Soporte)%%
+                            %%if(_fid ~ fid_rotulo)%%
+                                %%if(_loopcounter < 3)%%
+                                    <li>%%_txt_titular.raw%%</li>
+                                %%/if%%
+                            %%/if%%
+                            %%/loop%%
+                        </ul>
+                    </div>
+                </aside>
+                </div>
+                <!--#endif -->
+            <!-- Validación de Contenidos-->
+                <!--#set var="COUNTER" value="0" -->
+                %%loop2(Siguenos)%%
+                    %%if(_loopcounter = 1)%%
+                        <!--#set var="COUNTER" value="1" -->
+                    %%/if%%
+                %%/loop%%
+            <!--/Validación de Contenidos-->
+            <!--#if expr="$COUNTER = 1" -->
+                <div class="tg-one-fourth tg-one-fourth-last">
+                <aside id="categories-3" class="widget">
+                    <h3 class="widget-title"><span>Síguenos</span></h3>
+                    %%loop3(Siguenos)%%
+                        %%if(_fid ~ fid_link)%%
+                            %%if(_loopcounter < 3)%%
+                            <a target="_blank" href="%%link%%" ><img src="%%fotofija_port_60x60%%"></a>
+                            %%/if%%
+                        %%/if%%
+                    %%/loop%%
+                </aside>
+                </div>
+                <!--#endif -->
+
+            </div>
+        </div>
+    </div>
+    <!-- Validación de Contenidos-->
+        <!--#set var="COUNTER" value="0" -->
+        %%loop2(Siguenos)%%
+            %%if(_loopcounter = 1)%%
+                <!--#set var="COUNTER" value="1" -->
+            %%/if%%
+        %%/loop%%
+    <!--/Validación de Contenidos-->
+    <!--#if expr="$COUNTER = 1" -->
+    <div class="footer-socket-wrapper clearfix">
+        <div class="inner-wrap">
+            <div class="footer-socket-area">
+                <div class="copyright">
+                %%loop4(Copyright)%%
+                    %%if(_fid ~ fid_rotulo)%%
+                        %%if(_loopcounter = 1)%%
+                            %%_txt_titular.raw%%
+                        %%/if%%
+                    %%/if%%
+                %%/loop%%
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--#endif -->
+</footer>

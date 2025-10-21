@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9">
+    <link rel="stylesheet" href="css/ie.css">
+<![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+    <head>
+        <!--#include file="/%%_prontus_id%%/css/_includedcss.html" -->
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+        <meta name="keywords" content="%%_prontus_id%%">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <meta name="generator" content="%%_prontus_id%%" >
+        %%if(_nom_seccion1)%%
+            <title>%%_prontus_id%% - %%_nom_seccion1%%</title>
+            %%if(_nom_tema1)%%
+                <title>%%_prontus_id%% - %%_nom_tema1%%</title>
+            %%/if%%
+            %%if(_nom_subtema1)%%
+                <title>%%_prontus_id%% - %%_nom_subtema1%%</title>
+            %%/if%%
+        %%/if%%
+    </head>
+    <body class="page page-id-14 page-template page-template-page-saladeprensa page-template-page-saladeprensa-php">
+        <!--HEADER-->
+            <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+        <!--/HEADER-->
+        <div id="content">
+            <div class="wrap">
+                %%macro(comun_migas.html)%%
+                <div id="main">
+                    <div class="stream">
+                        %%loop%%
+                            %%if(_fid eq fid_general)%%
+                                <div class="post tarjeta">
+                                    <div class="pic">
+                                        <a href="%%_fileurl%%">
+                                            %%if(fotofija_320_210)%%
+                                                <img width="320" height="210" src="%%fotofija_320_210%%" alt="%%txt_alt_fotos.raw.xml%%"/>
+                                            %%/if%%
+                                        </a>
+                                    </div>
+                                    <div class="texto">
+                                        <span class="meta">%%_fechaplong%%</span>
+                                        <h4 class="title"><a href="%%_fileurl%%">%%_txt_titular.raw%%</a></h4>
+                                    </div>
+                                    <div class="clearfix"></div>
+                                </div>
+                            %%/if%%
+                        %%/loop%%
+                    </div>
+                    %%if(_html_nros_pag)%%
+                        <div class="breadcrumbs">
+                            <p>Páginas:</p>
+                            <ul class="pagination numbers" style="color: #0f69b4;font-size: 16px; text-align: center;">
+                                %%_html_nros_pag%%
+                            </ul>
+                        </div>
+                    %%/if%%
+                </div>
+                <!--Sidebar-->
+                    <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_sidebar.html" -->
+                <!--/Sidebar-->
+            </div>
+        </div>
+        <!--FOOTER-->
+        <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+        <!--/FOOTER-->
+        <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts.html" -->
+    </body>
+</html>

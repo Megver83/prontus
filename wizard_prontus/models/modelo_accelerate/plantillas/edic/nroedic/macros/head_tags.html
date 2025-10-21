@@ -1,0 +1,70 @@
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+%%loop100(SEO,fid_rotulo,1)%%
+%%if(_fid eq fid_rotulo)%%
+%%if(_loopcounter = 1)%%
+    %%if(txt_metatitular)%%<title>%%metatitular%% - %%_prontus_id%%</title>%%/if%%
+    %%nif(txt_metatitular)%%<title>%%_txt_titular.raw.html%% - %%_prontus_id%%</title>%%/nif%%
+    %%if(txt_metadescription)%%<meta name="description" content="%%metadescription.xml%%">%%/if%%
+    %%nif(txt_metadescription)%%<meta name="description" content="%%_txt_bajada.raw.html%%">%%/nif%%
+    %%if(_alta = 1)%%<meta name="robots" content="index, follow">%%/if%%
+    %%if(link_canonical)%%<link rel="canonical" href="%%_frontend_protocol%%%%_server_name%%%%link_canonical%%">%%/if%%
+
+    <!-- Meta tags FB  -->
+    %%if(txt_socialtitular)%%<meta property="og:title" content="%%socialtitular.xml%% - %%_prontus_id%%">%%/if%%
+    %%nif(txt_socialtitular)%%
+        %%if(txt_metatitular)%%<meta property="og:title" content="%%metatitular.xml%% - %%_prontus_id%%">%%/if%%
+        %%nif(txt_metatitular)%%<meta property="og:title" content="%%_txt_titular.raw.html%% - %%_prontus_id%%">%%/nif%%
+    %%/nif%%
+    %%if(txt_socialdescription)%%<meta property="og:description" content="%%socialdescription.xml%%">%%/if%%
+    %%nif(txt_metadescription)%%
+        %%if(txt_metadescription)%%<meta property="og:description" content="%%metadescription.xml%%">%%/if%%
+        %%nif(txt_metadescription)%%<meta property="og:description" content="%%_txt_bajada.raw.html%%">%%/nif%%
+    %%/nif%%
+    <meta property="og:type" content="website">
+    %%if(link_canonical)%%<meta property="og:url" content="%%_frontend_protocol%%%%_server_name%%%%link_canonical%%" >%%/if%%
+
+    %%if(fotofija_redes_seo_650X380)%%
+    <meta property="og:image" content="%%_frontend_protocol%%%%_server_name%%%%fotofija_redes_seo_650X380%%">
+    <meta property="og:image:width" content="%%_wfotofija_port800%%">
+    <meta property="og:image:height" content="%%_hfotofija_port800%%">
+    %%/if%%
+    %%nif(fotofija_redes_seo_650X380)%%
+    <meta property="og:image" content="%%_frontend_protocol%%%%_server_name%%/%%_prontus_id%%/imag/v1/default/foto_800x600.jpg">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="600">
+    %%/nif%%
+    <meta property="og:site_name" content="%%_prontus_id%%" >
+    <!-- fin meta tags fb  -->
+
+    <!-- meta tags twitter-->
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:site" content="@%%_prontus_id%%" >
+    %%if(txt_socialtitular)%%<meta property="twitter:title" content="%%socialtitular.xml%% - %%_prontus_id%%">%%/if%%
+    %%nif(txt_socialtitular)%%
+        %%if(txt_metatitular)%%<meta property="twitter:title" content="%%metatitular.xml%% - %%_prontus_id%%">%%/if%%
+        %%nif(txt_metatitular)%%<meta property="twitter:title" content="%%_txt_titular.raw.html%% - %%_prontus_id%%">%%/nif%%
+    %%/nif%%
+    %%if(txt_socialdescription)%%<meta property="twitter:description" content="%%socialdescription.xml%%">%%/if%%
+    %%nif(txt_socialdescription)%%
+        %%if(txt_metadescription)%%<meta property="twitter:description" content="%%metadescription.xml%%">%%/if%%
+    %%/nif%%
+
+    %%if(fotofija_redes_seo_650X380)%%
+    <meta property="twitter:image" content="%%_frontend_protocol%%%%_server_name%%%%fotofija_redes_seo_650X380%%">
+    %%/if%%
+    %%nif(fotofija_redes_seo_650X380)%%
+    <meta property="twitter:image" content="%%_frontend_protocol%%%%_server_name%%/%%_prontus_id%%/imag/v1/default/foto_800x600.jpg/>
+    %%/nif%%
+
+    %%if(link_canonical)%%<meta property="twitter:url" content="%%_frontend_protocol%%%%_server_name%%%%link_canonical%%">%%/if%%
+    <!-- Fin Meta tags twitter-->
+%%/if%%
+%%/if%%
+%%/loop%%
+<!-- utiles -->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="description" content="%%_prontus_id%%">
+<meta name="keywords" content="%%_prontus_id%%">
+<meta name="author" content="%%_prontus_id%%">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="generator" content="Prontus CMS" >

@@ -1,0 +1,127 @@
+<!--#include file="/modelo_accelerate/site/edic/base/port/_m_header.html" -->
+<script src='/modelo_accelerate/js-local/validador/validator.js'></script>
+<script src='https://www.google.com/recaptcha/api.js?hl=es'></script>
+<div id="main" class="clearfix">
+   <div class="inner-wrap clearfix">
+      <div id="primary">
+         <div id="content" class="clearfix">
+            <article id="post-154" class="post-154 page type-page status-publish hentry">
+               <header class="entry-header">
+                  <h1 class="entry-title">Contacto</h1>
+               </header>
+               <div class="entry-content clearfix">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                  <div class="everest-forms">
+                     <div class="evf-container  default" id="evf-260">
+                        <form id="formProntus" name="formProntus" action="/cgi-bin/prontus_form.cgi" method="post" enctype="multipart/form-data">
+                           <input type="hidden" name="_TS" value="20180824175932" />
+                           <input type="hidden" name="_FILE" value="/modelo_accelerate/site/artic/20180824/pags/20180824175932.html" />
+                           <input type="hidden" name="_PRONTUS_ID" value="modelo_accelerate" />
+                           <div class="evf-field-container">
+                              <input type="hidden" id="_wpnonce" name="_wpnonce" value="df44175621" /><input type="hidden" name="_wp_http_referer" value="/accelerate/contact/" />
+                              <div class="evf-frontend-row" data-row="row_1">
+                                 <div class="evf-frontend-grid evf-grid-1" data-grid="grid_1">
+
+                                    
+                                    <div id="evf-260-field_name-container" class="evf-field evf-field-text form-row validate-required" data-field-id="0">
+                                       <label class="evf-field-label" for="evf-260-field_name">Nombres <abbr class="required" title="Required">*</abbr>:</label>
+                                       <input type="text" id="nombres" class="input-text" name="nombres">
+                                    </div>
+                                    
+
+                                    
+                                    <div id="evf-260-field_email-container" class="evf-field evf-field-email form-row validate-required validate-email" data-field-id="0">
+                                       <label class="evf-field-label" for="evf-260-field_email">Correo <abbr class="required" title="Required">*</abbr>:</label>
+                                       <input name="email" id="email" class="form-control input-text" type="text"  >
+                                    </div>
+                                    
+
+                                    
+                                    <div id="evf-260-field_subject-container" class="evf-field evf-field-text form-row validate-required" data-field-id="0">
+                                       <label class="evf-field-label" for="evf-260-field_subject">Asunto <abbr class="required" title="Required">*</abbr>:</label>
+                                       <input type="text" id="asunto" class="input-text" name="asunto">
+                                    </div>
+                                    
+
+                                    <div id="evf-260-field_message-container" class="evf-field evf-field-textarea form-row" data-field-id="0">
+                                       <label class="evf-field-label" for="evf-260-field_message">Message</label>
+                                       <textarea id="evf-260-field_message" class="input-text" name="everest_forms[form_fields][message]" ></textarea>
+                                    </div>
+
+                                    
+                                    <div class="item-capcha">
+                                        <label class="col-xs-12 col-sm-4 col-md-4 col-lg-4 control-label">Ingrese el cÃ³digo de validaciÃ³n:</label>
+                                        <div class="variable aleft col-xs-12 col-sm-8 col-md-8 col-lg-8">
+                                            <div class="g-recaptcha" data-sitekey="6Lc4pmwUAAAAAAtkDEk4Q5RpUzJ1H_lTubZRwmTU"></div>
+                                            <div class="separa"></div>
+                                        </div>
+                                    </div>
+                                    
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="evf-submit-container" ><input type="hidden" name="everest_forms[id]" value="260">
+                              <button type="button" class="evf-submit " onclick="enviaForm();">Enviar</button>
+                           </div>
+                        </form>
+                     </div>
+                  </div>
+               </div>
+            </article>
+         </div>
+         <!-- #content -->
+      </div>
+      <!-- #primary -->
+      <div id="secondary">
+         <aside id="text-5" class="widget widget_text">
+            <h3 class="widget-title"><span>Ubicación Geográfica</span></h3>
+            <div class="textwidget"><iframe id="google-maps" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6690.892635376882!2d-71.55828189624138!3d-33.01837007624109!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8e15cd0123a9b30a!2sAltaVoz!5e0!3m2!1ses!2scl!4v1535145421673"></iframe></div>
+         </aside>
+      </div>
+   </div>
+   <!-- .inner-wrap -->
+</div>
+
+<script type="text/javascript">
+        $( document ).ready(function() {
+            var maxHeight = $('.entry-content').height();
+            $('#google-maps').height(maxHeight);
+            $('#google-maps').css("height", maxHeight);
+        });
+
+      var validator = new Validador('formProntus','one','#FDF8C1');
+
+      
+      validator.addconstraint('nombres','obligatorio','','El campo Nombre es obligatorio.');
+      validator.addconstraint('nombres','texto','','El campo Nombre contiene caracteres no permitidos.');
+      
+
+      
+      validator.addconstraint('email','obligatorio','','El campo correo electrÃ³nico es obligatorio.');
+      validator.addconstraint('email','email','','El campo correo electrÃ³nico no es vÃ¡lido.');
+      
+
+
+      
+      validator.addconstraint('asunto','obligatorio','','El campo asunto es obligatorio.');
+      validator.addconstraint('asunto','texto','','El campo asunto contiene caracteres no permitidos.');
+      
+
+      
+        validator.addconstraint('_CAPTCHA_FORM','obligatorio','','El campo CÃ³digo de validaciÃ³n es obligatorio.');
+      
+
+      function enviaForm() {
+        var formObject = document.getElementById('formProntus');
+        if (validator.validar()) {
+           if(grecaptcha.getResponse() == '') {alert('Por Favor Valide Captcha'); return false;} 
+          if (confirm('¿Está seguro que desea enviar los datos?')) {
+            formObject.submit();
+          };
+        };
+        return false;
+      };
+</script>
+
+<!-- #main -->
+<!--#include file="/modelo_accelerate/site/edic/base/port/_m_footer.html" -->

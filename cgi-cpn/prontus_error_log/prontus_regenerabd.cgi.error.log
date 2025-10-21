@@ -1,0 +1,4 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240304123546]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_regenerabd_real.pl coreantofagasta 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240304163829]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_regenerabd_real.pl coreantofagasta 1>/dev/null 2>/dev/null &

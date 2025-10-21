@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Reporte de instalación | Asistente de instalación Prontus</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- css -->
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/fontawesome/css/all.min.css" >
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/ui/css/jquery-ui.custom.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/prontus.css">
+    <link type="text/css" rel="stylesheet" href="/wizard_prontus/core/css/wizard.css">
+
+    <!-- javascript -->
+    <script src="/prontus/cpan/js-local/jquery/jquery.min.js"></script>
+    <script src="/prontus/cpan/js-local/bootstrap/bootstrap.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/ui/jquery-ui.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.js"></script>
+    <script src="/prontus/cpan/js-local/common/helper.js"></script>
+    <script src="/wizard_prontus/core/js/validator.js"></script>
+    <script src="/wizard_prontus/core/js/Wizard.class.js"></script>
+</head>
+<body class="full-height-width nextblue monlight pt10 wizard">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-offset-3 col-sm-17 col-md-offset-4 col-md-16 col-lg-offset-6 col-lg-12">
+                <div class="text-center">
+                    <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="Logo Prontus CMS" title="Prontus CMS">
+                </div>
+                <div class="panel bordergray2 shadow noradius bodysite">
+                    <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius"><strong>Reporte de instalación</div>
+                    <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                        <h1>Reporte de instalación</h1>
+                        <h3>¡Felicitaciones!</h3>
+                        <p>Has finalizado exitosamente la instalación de tu sitio Prontus.</p>
+                        <p>Puedes comenzar a utilizarlo de inmediato:</p>
+                        <ul>
+                            <li><a href="%%lnk_sitio%%">Visualizar sitio generado</a></li>
+                            <li><a href="%%lnk_cpan%%">Panel de Control</a> (usuario: admin | contraseña: prontus)</li>
+                        </ul>
+                        <p>Si lo prefieres, puedes examinar los directorios y archivos generados en la instalación haciendo click sobre cada elemento del árbol desplegado abajo.</p>
+                        <p>Si lo deseas, puedes modificar tu sitio Prontus para agregar nuevas prestaciones o ajustarlo a tus necesidades. Para ello consulta el <a href="https://develop.prontus.cl/">Manual de Desarrollo Prontus</a>.</p>
+                        <h3>Árbol de directorios instalados</h3>
+                        <div class="panel panel-default">
+                            <div class="panel-heading">
+                                Directorio actual: %%dir_actual%%
+                            </div>
+                            <div class="panel-body">
+                                <ul class="list-unstyled">
+                                    <!--ATRAS--><a href="wizard_reporte.cgi?DIR=%%dir_sup%%&TOPE=%%tope%%" title="Directorio superior">...</a><!--/ATRAS-->
+                                    <!--LOOP-->
+                                    <li><img src="/wizard_prontus/core/imag/reporte_%%icono%%.png" width="16" height="16"  border="0" alt="icono"> <a href="wizard_reporte.cgi?DIR=%%dir%%&TOPE=%%tope%%">%%nomdir%%</a></li>
+                                    <!--/LOOP-->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- /.panel -->
+            </div>
+        </div>
+    </div><!-- /.container-fluid -->
+</body>
+</html>

@@ -1,0 +1,35 @@
+<br>
+%%if(chk_nombres)%%
+    <div class="evf-field form-row">
+        <label for="nombre" class="evf-field-label">%%if(nombres_contacto)%%%%nombres_contacto%%%%/if%%%%nif(nombres_contacto)%%Nombres%%/nif%% %%if(chk_form_required_nombres)%%<span class="required">*</span>%%/if%% :</label>        
+            <input type="text" class="form-control" name="nombres" id="nombres" placeholder="" %%if(chk_form_required_nombres)%%required%%/if%%>
+    </div>
+%%/if%%
+
+%%if(chk_apellidos)%%
+    <div class="evf-field form-row">
+        <label for="email" class="evf-field-label">%%if(apellidos_contacto)%%%%apellidos_contacto%%%%/if%%%%nif(apellidos_contacto)%%Apellidos%%/nif%% %%if(chk_form_required_apellidos)%%<span class="required">*</span>%%/if%% :</label>        
+            <input type="text" class="form-control" name="apellidos" id="apellidos" placeholder="" %%if(chk_form_required_apellidos)%%required%%/if%%>
+    </div>
+%%/if%%
+
+%%if(chk_email)%%
+    <div class="evf-field form-row">
+        <label for="email" class="evf-field-label">%%if(email_contacto)%%%%email_contacto%%%%/if%%%%nif(email_contacto)%%Email%%/nif%% %%if(chk_form_required_email)%%<span class="required">*</span>%%/if%% :</label>        
+            <input type="text" class="form-control" name="email" id="email" placeholder="" %%if(chk_form_required_email)%%required%%/if%%>
+    </div>
+%%/if%%
+
+%%if(chk_telefono)%%
+    <div class="evf-field form-row">
+        <label for="telefono" class="evf-field-label">%%if(telefono_contacto)%%%%telefono_contacto%%%%/if%%%%nif(telefono_contacto)%%Teléfono%%/nif%% %%if(chk_form_required_telefono)%%<span class="required">*</span>%%/if%% :</label>        
+            <input type="text" class="form-control" name="telefono" id="telefono" placeholder="" %%if(chk_form_required_telefono)%%required%%/if%%>
+    </div>
+%%/if%%
+
+%%if(chk_comentarios)%%
+    <div class="evf-field form-row">
+        <label for="comentarios" class="evf-field-label">%%if(comentario_contacto)%%%%comentario_contacto%%%%/if%%%%nif(comentario_contacto)%%Comentario%%/nif%% %%if(chk_form_required_comentarios)%%<span class="required">*</span>%%/if%% :</label>        
+            <textarea class="form-control" name="comentarios" id="comentarios" rows="3" %%if(chk_form_required_comentarios)%%required%%/if%%></textarea>
+    </div>
+%%/if%%

@@ -1,0 +1,46 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[-1/0/0] if_last_in_tax[0]
+[20240124190651]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+rmdir: Can't opendir [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/mam/20240124185510] [No such file or directory] 
+Delete [20240124185510][fid_link]
+[20240124190651]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 202401 >/dev/null 2>&1 &
+[20240124190651] /home/desarrollo3/public_html/cgi-cpn/es/prontus_indexar_elasticsearch.pl coreantofagasta cli 20240124185510 DELETE
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[-1/0/0] if_last_in_tax[0]
+[20240124190654]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+rmdir: Can't opendir [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/mam/20240124184931] [No such file or directory] 
+Delete [20240124184931][fid_link]
+[20240124190654]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 202401 >/dev/null 2>&1 &
+[20240124190654] /home/desarrollo3/public_html/cgi-cpn/es/prontus_indexar_elasticsearch.pl coreantofagasta cli 20240124184931 DELETE
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[-1/0/0] if_last_in_tax[0]
+[20240124190656]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+rmdir: Can't opendir [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/mam/20240124184704] [No such file or directory] 
+Delete [20240124184704][fid_link]
+[20240124190656]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 202401 >/dev/null 2>&1 &
+[20240124190656] /home/desarrollo3/public_html/cgi-cpn/es/prontus_indexar_elasticsearch.pl coreantofagasta cli 20240124184704 DELETE
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[1/0/0] if_last_in_tax[0]
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+[20240126164227] /usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_noticia/1/0/0 >/dev/null 2>&1 &
+[20240126164227] /usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_noticia/1/0/0 >/dev/null 2>&1 &
+rmdir: Can't opendir [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/mam/20240126164215] [No such file or directory] 
+Delete [20240126164215][fid_noticia]
+[20240126164227]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 202401 >/dev/null 2>&1 &
+[20240126164227] /home/desarrollo3/public_html/cgi-cpn/es/prontus_indexar_elasticsearch.pl coreantofagasta cli 20240126164215 DELETE
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[1/0/0] if_last_in_tax[0]
+[20240213214252] /usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_noticia/1/0/0 >/dev/null 2>&1 &
+[20240213214252] /usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_noticia/1/0/0 >/dev/null 2>&1 &
+rmdir: Can't opendir [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/mam/20240124134801] [No such file or directory] 
+Delete [20240124134801][fid_noticia]
+[20240213214252]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 202401 >/dev/null 2>&1 &
+[20240213214252] /home/desarrollo3/public_html/cgi-cpn/es/prontus_indexar_elasticsearch.pl coreantofagasta cli 20240124134801 DELETE
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[-1/0/0] if_last_in_tax[0]
+[20240213223019]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_noticia/// >/dev/null 2>&1 &
+rmdir: Can't opendir [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/mam/20240124130742] [No such file or directory] 
+Delete [20240124130742][fid_noticia]
+[20240213223019]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 202401 >/dev/null 2>&1 &
+[20240213223019] /home/desarrollo3/public_html/cgi-cpn/es/prontus_indexar_elasticsearch.pl coreantofagasta cli 20240124130742 DELETE

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+   <head>
+    %%macro(head_tags.html)%%
+    <link rel="stylesheet" id="accelerate_style-css"  href="/%%_prontus_id%%/css/everest-forms.css?ver=1.2.4" type="text/css" media="all" />
+    <link rel="stylesheet" id="accelerate_style-css2"  href="/%%_prontus_id%%/css/style.css?ver=1" type="text/css" media="all" />
+    <link rel="stylesheet" id="accelerate-fontawesome-css"  href="/%%_prontus_id%%/css/font-awesome.css?ver=4.7.0" type="text/css" media="all"/>
+
+    <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts_art.html" -->
+    <script>
+        //Elimina los las etiquetas span del texto, así evitamos mostrar estilos no deseados
+        $( document ).ready(function() {
+            $('.entry-content').find('span').contents().unwrap();
+            var contentHeight = $('.post-featured-image').width();
+            $('#janus_video').width(contentHeight)
+            $('#janus_video').css('min-height', '360px');
+        });
+    </script>
+   </head>
+   <body data-rsssl=1 class="home everest-forms-no-js better-responsive-menu">
+
+    <div id="page" class="hfeed site">
+
+        <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+
+        <div id="main" class="clearfix">
+            <div class="inner-wrap clearfix">
+                <div id="primary">
+                    <div id="content" class="clearfix">
+
+                        <article id="post-119" class="post-119 post type-post status-publish format-standard has-post-thumbnail hentry category-music tag-guitar tag-piano">
+                            <h1 class="entry-title">
+                                %%_txt_titular.raw%%
+                            </h1>
+                        <div class="entry-meta">
+                            %%if(_autor)%%
+                                <span class="byline">
+                                    <span class="author vcard">
+                                    <i class="fa fa-user"></i>
+                                    <a class="url fn n" href="#" title="TG-Demo Team">%%_autor%%</a>
+                                    </span>
+                                </span>
+                            %%/if%%
+                            %%macro(comun_migas.html)%%
+                            <span class="posted-on">
+                                <a href="#" title="5:07 pm" rel="bookmark">
+                                    <i class="fa fa-calendar-o"></i>
+                                    <time class="entry-date published">%%_fechaplong%%</time>
+                                </a>
+                            </span>
+                            %%if(_tagnames)%%
+                                <span class="tag-links">
+                                    <i class="fa fa-tags"></i>
+                                    <a href="#" rel="tag">%%_tagnames%%</a>
+                                </span>
+                            %%/if%%
+                        </div>
+                        %%if(multimedia_video1)%%
+                            <figure class="post-featured-image">
+                                <iframe id="janus_video" src="/prontus/front/player/video.html?&src=%%multimedia_video1%%" frameborder="0" allowfullscreen></iframe>
+                            </figure>
+                        %%/if%%
+                        %%nif(multimedia_video1)%%
+                            %%if(fotofija_port_720x300)%%
+                                <figure class="post-featured-image">
+                                    <img src="%%fotofija_port_720x300%%" class="attachment-featured-blog-large size-featured-blog-large wp-post-image">
+                                </figure>
+                            %%/if%%
+                            %%nif(fotofija_port_720x300)%%
+                                <figure class="post-featured-image">
+                                    <img src="/%%_prontus_id%%/imag/image_404.png" class="attachment-featured-blog-large size-featured-blog-large wp-post-image">
+                                </figure>
+                            %%/nif%%
+                        %%/nif%%
+                        <div class="herramientas">
+                            <br>
+                            %%macro(macro_sociales.html)%%
+                            %%macro(comun_herramientas.html)%%
+                        </div>
+                        <div class="entry-content clearfix">
+                            %%vtxt_cuerpo%%
+                        </div>
+                        <div class="herramientas">
+                            <a class="top" href="#"></a>
+                            <a class="back" href="" onclick="window.history.back()">Volver</a>
+                        </div>
+                        </article>
+                        %%macro(comun_relacionados.html)%%
+
+                    </div>
+                </div>
+
+                <div id="secondary">
+                    <aside id="categories-4" class="widget widget_categories">
+                        <h3 class="widget-title"><span>Categorías</span></h3>
+                        <ul>
+                        <!--#include file="/%%_prontus_id%%/site/extra/mapa/pags/secciones.html" -->
+                        </ul>
+                    </aside>
+                </div>
+
+            </div>
+        </div>
+            <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+      </div>
+ </body>
+</html>

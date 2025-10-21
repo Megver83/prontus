@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Mapa del Sitio - %%_prontus_id%%</title>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <div>MAPA DEL SITIO</div>
+    <div >
+      %%loop_seccion%%
+      <?php
+      $fixed_url='%%_fixed_url%%';
+      $url=($fixed_url != '')?$fixed_url:"/%%_prontus_id%%/site/tax/port/all/taxport_%%_seccion1%%___1.html";
+      ?>
+      <ul>
+        <li><a href="<?php echo $url;?>">%%_nom%%</a></li>
+      </ul>
+      %%/loop_seccion%%
+      %%loop_tema%%
+      <?php
+      $fixed_url='%%_fixed_url%%';
+      $url=($fixed_url != '')?$fixed_url:"/%%_prontus_id%%/site/tax/port/all/taxport_%%_seccion1%%_%%_tema1%%__1.html";
+      ?>
+      <ul>
+        <li><a href="<?php echo $url;?>">%%_nom%%</a></li>
+      </ul>
+      %%/loop_tema%%
+      %%loop_subtema%%
+      <?php
+      $fixed_url='%%_fixed_url%%';
+      $url=($fixed_url != '')?$fixed_url:"/%%_prontus_id%%/site/tax/port/all/taxport_%%_seccion1%%_%%_tema1%%_%%_subtema1%%_1.html";
+      ?>
+      <ul>
+        <li><a href="<?php echo $url;?>">%%_nom%%</a></li>
+      </ul>
+      %%/loop_subtema%%
+    </div>
+  </body>
+</html>

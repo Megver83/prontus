@@ -1,0 +1,75 @@
+<div class="clearfix"></div>
+    <div id="prefooter">
+    <div class="wrap"></div>
+</div>
+
+<footer>
+    <div class="redes-mosaico">
+        <div class="wrap">
+            %%loop1(Redes Sociales, fid_rotulo|fid_link)%%
+                %%if(_fid eq fid_rotulo)%%
+                    <h4><strong>%%_txt_titular.raw%%</strong> %%_txt_bajada.raw%%</h4>
+                %%/if%%
+            %%/loop%%
+            <ul>
+                %%loop1(Redes Sociales)%%
+                    %%if(_fid eq fid_link)%%
+                        <li class="%%_txt_titular.raw%%">
+                            <a class="clearfix" href="%%link%%" target="%%cmb_target%%">
+                                <span class="icono"></span>
+                                <div class="texto">
+                                    <span class="red">%%_txt_titular.raw%%</span>
+                                    <span class="usuario">%%texto_link%%</span>
+                                </div>
+                            </a>
+                        </li>
+                    %%/if%%
+                %%/loop%%
+            </ul>
+            <div class="clearfix"></div>
+        </div>
+    </div>
+    <div class="menu-footer">
+        <div class="wrap">
+            <div class="columna">
+                %%loop2(Logo, fid_banner)%%
+                    %%if(_fid eq fid_banner)%%
+                        %%if(fotofija_200_180)%%
+                            <a href="%%link%%" class="logo">
+                                <img src="%%fotofija_200_180%%">
+                            </a>
+                        %%/if%%
+                    %%/if%%
+                %%/loop%%
+            </div>
+            <div class="columna">
+                %%loop3(Secciones,fid_link)%%
+                    %%if(_loopcounter < 3)%%
+                        <div class="lista">
+                            %%if(_fid eq fid_link)%%
+                                <h5><a target="%%cmb_target%%" href="%%link%%">%%texto_link%%</a></h5>
+                                <ul>
+                                    %%_loop_artic(1,10)%%
+                                        %%if(link##i##)%%
+                                            <li><a target="%%cmb_target##i##%%" href="%%link##i##%%">%%text##i##%%</a></li>
+                                        %%/if%%
+                                    %%/_loop_artic%%
+                                </ul>
+                            %%/if%%
+                        </div>
+                    %%/if%%
+                %%/loop%%
+            </div>
+            <div class="clearfix"></div>
+        </div>
+    </div>
+    <div class="bottom">
+        <div class="wrap">
+            %%loop4(Copyright, fid_rotulo)%%
+                %%if(_fid eq fid_rotulo)%%
+                    <span>%%_txt_bajada.raw%%</span>
+                %%/if%%
+            %%/loop%%
+        </div>
+    </div>
+</footer>

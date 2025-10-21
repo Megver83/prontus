@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    %%macro(_head.html)%%
+</head>
+%%macro(_open_body.html)%%
+    %%menu%%
+        %%item(Cabecera, body1)%%%%/item%%
+        %%item(Seo, body2)%%%%/item%%
+    %%/menu%%
+    <div class="main-fid" id="fid">
+        %%macro(_titulo_principal.html)%%
+        <div class="content">
+            %%macro(_publicacion_directa.html)%%
+            <div class="panel-group">
+                %%panel(Cabecera, body1, rotulo_cabecera.html)%%
+                %%panel(Seo, body2, rotulo_seo.html)%%
+            </div>
+        </div>
+    </div>
+%%macro(_close_body.html)%%
+</html>

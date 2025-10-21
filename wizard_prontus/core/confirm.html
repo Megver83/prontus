@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Paso 3 | Asistente de instalación Prontus</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- css -->
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/fontawesome/css/all.min.css" >
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/ui/css/jquery-ui.custom.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/prontus.css">
+    <link type="text/css" rel="stylesheet" href="/wizard_prontus/core/css/wizard.css">
+
+    <!-- javascript -->
+    <script src="/prontus/cpan/js-local/jquery/jquery.min.js"></script>
+    <script src="/prontus/cpan/js-local/bootstrap/bootstrap.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/ui/jquery-ui.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.js"></script>
+    <script src="/prontus/cpan/js-local/common/helper.js"></script>
+    <script src="/wizard_prontus/core/js/validator.js"></script>
+    <script src="/wizard_prontus/core/js/Wizard.class.js"></script>
+</head>
+<body class="full-height-width nextblue monlight pt10 wizard">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-offset-3 col-sm-17 col-md-offset-4 col-md-16 col-lg-offset-6 col-lg-12">
+                <div class="text-center">
+                    <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="Logo Prontus CMS" title="Prontus CMS">
+                </div>
+                <div class="panel bordergray2 shadow noradius bodysite">
+                    <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius"><strong>Asistente de instalación Prontus</strong>: Paso 3 de 3</div>
+                    <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                        <h1>Asistente de instalación Prontus: Paso 3</h1>
+                        <form name="form1" id="form1" method="post" action="wizard_deploy.cgi">
+                            <h3>Confirmar configuración</h3>
+                            <p>Antes de crear el Administrador de Contenidos Prontus, revisa el siguiente detalle, de acuerdo a las opciones seleccionadas en los pasos anteriores.</p>
+
+                            <h4>Datos básicos</h4>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Identificador de la instancia Prontus</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%prontus_id%%</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Nombre del sitio Prontus</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%new_title_site_name%%</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Extensión páginas</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%prontus_extension%%</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Modelo seleccionado</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%model_nom%%</div>
+                            </div>
+                            <h4>Base de datos MySQL/MariaDB</h4>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Servidor</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%server_bd%%</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Nombre</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%nom_bd%%</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Usuario</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%user_bd%%</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Contraseña</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%pwd_bd%%</div>
+                            </div>
+                            <h4>Cuenta para creación de base de datos (optativo)</h4>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Usuario</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%superuser_bd%%</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Contraseña</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%superpwd_bd%%</div>
+                            </div>
+                            <h4>Servidor para envío de correo (SMTP)</h4>
+                            <div class="row">
+                                <div class="col-xs-12 pad-top-bot10 bordergray2"><strong>Dirección IP o nombre del servidor</strong></div>
+                                <div class="col-xs-12 pad-top-bot10 bordergray2">%%server_smtp%%</div>
+                            </div>
+
+                            <div class="pad-top-bot5">
+                                <img src="/wizard_prontus/models/%%model_nom%%/%%model_nom%%-big.png" class="img-thumbnail" alt="Modelo %%model_nom%%">
+                            </div>
+
+                            <div class="pull-left">
+                                <a href="#" title="Cancelar" class="btn btn-danger" id="btnCancelar"><span class="glyphicon glyphicon-remove"></span> Cancelar</a>
+                            </div>
+                            <div class="pull-right">
+                                <a href="#" title="Siguiente" class="btn btn-primary" id="btnAnteriorPaso2"><span class="glyphicon glyphicon-chevron-left"></span> Anterior</a>
+                                <a href="#" title="Siguiente" class="btn btn-primary" id="btnGenerarSitio">Finalizar instalación</a>
+                            </div>
+
+                            <input type="hidden" name="action" value="Siguiente" />
+                        </form>
+                    </div>
+                </div><!-- /.panel -->
+            </div>
+        </div>
+    </div><!-- /.container-fluid -->
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            Wizard.init('paso2');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    %%macro(_head.html)%%
+</head>
+%%macro(_open_body.html)%%
+    %%menu%%
+        %%item(Cabecera, body1)%%%%/item%%
+        %%item(Cuerpo, body2)%%%%/item%%
+        %%item(Mensajes, body2)%%%%/item%%
+        %%item(Formulario Datos, body3)%%%%/item%%
+        %%item(Campos Combobox, body4)%%%%/item%%
+    %%/menu%%
+    <div class="main-fid" id="fid">
+        %%macro(_titulo_principal.html)%%
+        <div class="content">
+            %%macro(_publicacion_directa.html)%%
+            <div class="panel-group">
+                %%panel(Cabecera, body1, formulario_cabecera.html)%%
+                %%panel(Cuerpo, body2, _vtxt.html)%%
+                %%panel(Mensajes, body2, _prontus_form_mensajes.html)%%
+                %%panel(Formulario Datos, body3, formulario_datos.html)%%
+                %%panel(Campos Combobox, body4, formulario_contenedor.html)%%
+            </div>
+        </div>
+    </div>
+%%macro(_close_body.html)%%
+</html>

@@ -1,0 +1,14 @@
+<div class="articulo">
+    %%if(fotofija_port_130x150)%%
+        <img src="%%fotofija_port_130x150%%" alt="%%_txt_titular.raw.html%%" title="%%_txt_titular.raw.html%%" class="imgder">
+    %%/if%%
+    <h3><a href="%%_fileurl%%">%%_txt_titular.raw%%</a></h3>
+    %%if(bajada_corta)%%
+        <p>%%bajada_corta%%</p>
+    %%/if%%
+     %%nif(bajada_corta)%%
+        %%if(_txt_bajada)%%
+            %%_txt_bajada%%
+        %%/if%%
+    %%/nif%%
+</div> <!--/articulo-->

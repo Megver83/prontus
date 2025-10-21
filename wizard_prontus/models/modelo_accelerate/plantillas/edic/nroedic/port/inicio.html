@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+   <head>
+      %%macro(head_tags.html)%%
+      <link rel="stylesheet" id="accelerate_style-css"  href="/%%_prontus_id%%/css/everest-forms.css?ver=1.2.4" type="text/css" media="all">
+      <link rel="stylesheet" id="accelerate_style-css2"  href="/%%_prontus_id%%/css/style.css?ver=1" type="text/css" media="all">
+      <link rel="stylesheet" id="accelerate-fontawesome-css"  href="/%%_prontus_id%%/css/font-awesome.css?ver=4.7.0" type="text/css" media="all">
+
+      <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts_port.html" -->
+   </head>
+   <body data-rsssl=1 class="home everest-forms-no-js better-responsive-menu">
+
+    <div id="page" class="hfeed site">
+
+        <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+
+        %%macro(home_slider.html)%%
+
+        <div id="main" class="clearfix">
+            <div class="inner-wrap clearfix">
+                <div id="content" class="clearfix">
+                    <section id="accelerate_image_service_widget-2" class="widget widget_image_service_block clearfix">
+                        %%loop2(Secciones)%%
+                            %%if(_fid ~ fid_general)%%
+                                %%if(_loopcounter < 3)%%
+                                    <!-- <div class="tg-one-third tg-one-third-last"> -->
+                                    <div class="tg-one-third">
+                                        <a title="%%_fileurl%%" href="%%_fileurl%%">
+                                        <div class="service-image">
+                                            %%if(fotofija_port_720x300)%%
+                                                <img width="600" height="330" src="%%fotofija_port_720x300%%" class="attachment-featured-service size-featured-service wp-post-image" alt="%%_fileurl%%">
+                                            %%/if%%
+                                            %%nif(fotofija_port_720x300)%%
+                                                <img width="600" height="330" src="/%%_prontus_id%%/imag/image_404.png" class="attachment-featured-service size-featured-service wp-post-image" alt="%%_fileurl%%">
+                                            %%/nif%%
+                                        </div>
+                                        </a>
+                                        <h2 class="entry-title"><a title="%%_fileurl%%" href="%%_fileurl%%">%%_txt_titular.raw%%</a></h2>
+                                        <p>%%_txt_bajada.raw%%</p>
+                                    </div>
+                                %%/if%%
+                                %%if(_loopcounter = 3)%%
+                                    <div class="tg-one-third tg-one-third-last">
+                                        <a title="%%_fileurl%%" href="%%_fileurl%%">
+                                        <div class="service-image">
+                                            %%if(fotofija_port_720x300)%%
+                                                <img width="600" height="330" src="%%fotofija_port_720x300%%" class="attachment-featured-service size-featured-service wp-post-image" alt="%%_fileurl%%">
+                                            %%/if%%
+                                            %%nif(fotofija_port_720x300)%%
+                                                <img width="600" height="330" src="/%%_prontus_id%%/imag/image_404.png" class="attachment-featured-service size-featured-service wp-post-image" alt="%%_fileurl%%">
+                                            %%/nif%%
+                                        </div>
+                                        </a>
+                                        <h2 class="entry-title"><a title="%%link%%" href="%%link%%">%%_txt_titular.raw%%</a></h2>
+                                        <p>%%_txt_bajada.raw%%</p>
+                                    </div>
+                                %%/if%%
+                            %%/if%%
+                        %%/loop%%
+                    </section>
+
+                        %%loop4(Destacado)%%
+                            %%if(_fid ~ fid_general)%%
+                                %%if(_loopcounter = 1)%%
+                                    <section id="accelerate_call_to_action_widget-3" class="widget widget_call_to_action clearfix">
+                                        <div class="call-to-action-content-wrapper clearfix">
+                                            <div class="call-to-action-content">
+                                            <h3>%%_txt_titular.raw%%</h3>
+                                            <p>%%_txt_bajada.raw%%</p>
+                                            </div>
+                                            <a class="read-more"  href="%%_fileurl%%" title="%%_fileurl%%">Continuar leyendo</a>
+                                        </div>
+                                    </section>
+                                %%/if%%
+                            %%/if%%
+                        %%/loop%%
+
+                    <!-- Validación de archivos adjuntos-->
+                        <!--#set var="COUNTER" value="0" -->
+                        %%loop5(Recientes)%%
+                            %%if(_loopcounter = 1)%%
+                                <!--#set var="COUNTER" value="1" -->
+                            %%/if%%
+                        %%/loop%%
+                    <!--/Validación de archivos adjuntos-->
+
+                    <!--#if expr="$COUNTER = 1" -->
+                    <section id="accelerate_recent_work_widget-3" class="widget widget_recent_work clearfix">
+                        <h3 class="widget-title">Recientes</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                        %%loop5(Recientes)%%
+                            %%if(_fid ~ fid_general)%%
+                                %%if(_loopcounter <= 4)%%
+                                    <div class="tg-one-fourth tg-column-2">
+                                        <div class="service-image">
+                                        <a title="%%_fileurl%%" href="%%_fileurl%%">
+                                            %%if(fotofija_port_720x300)%%
+                                                <img src="%%fotofija_port_720x300%%" class="attachment-featured-recent-work size-featured-recent-work recientes">
+                                            %%/if%%
+                                            %%nif(fotofija_port_720x300)%%
+                                                <img src="/%%_prontus_id%%/imag/image_404.png" class="attachment-featured-recent-work size-featured-recent-work recientes">
+                                            %%/nif%%
+                                        </a>
+                                        </div>
+                                        <a class="recent_work_title" title="%%_fileurl%%" href="%%_fileurl%%">
+                                        <div class="title_box">
+                                            <h5>%%_txt_titular.raw%%</h5>
+                                        </div>
+                                        </a>
+                                    </div>
+                                %%/if%%
+                            %%/if%%
+                        %%/loop%%
+                    </section>
+                    <!--#endif -->
+                </div>
+            </div>
+        </div>
+        <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+    </div>
+ </body>
+</html>

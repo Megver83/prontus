@@ -1,0 +1,337 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213191112]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130162848.html >/dev/null 2>&1 &
+[20240213191112]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130162848.xml >/dev/null 2>&1 &
+[20240213191112]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213191112]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213191112]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130162848 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213191434]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213191245.html >/dev/null 2>&1 &
+[20240213191434]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213191245.xml >/dev/null 2>&1 &
+[20240213191434]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213191434]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213191434]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213191245 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213191454]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213191245.html >/dev/null 2>&1 &
+[20240213191454]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213191245.xml >/dev/null 2>&1 &
+[20240213191454]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213191454]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213191454]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213191245 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]No hay alta, ni antes ni despues, no se hace nada
+[20240213191626]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213191504.html >/dev/null 2>&1 &
+[20240213191626]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213191504.xml >/dev/null 2>&1 &
+[20240213191626]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/ 20240213191504 >/dev/null 2>&1 &
+[20240213191626]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213191626]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213191504 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213191656]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213191504.html >/dev/null 2>&1 &
+[20240213191656]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213191504.xml >/dev/null 2>&1 &
+[20240213191656]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213191656]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213191656]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213191504 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]No hay alta, ni antes ni despues, no se hace nada
+[20240213191852]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213191815.html >/dev/null 2>&1 &
+[20240213191852]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213191815.xml >/dev/null 2>&1 &
+[20240213191852]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/ 20240213191815 >/dev/null 2>&1 &
+[20240213191852]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213191852]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213191815 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213191917]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213191815.html >/dev/null 2>&1 &
+[20240213191917]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213191815.xml >/dev/null 2>&1 &
+[20240213191917]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213191917]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213191917]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213191815 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]No hay alta, ni antes ni despues, no se hace nada
+[20240213192137]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213192101.html >/dev/null 2>&1 &
+[20240213192137]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213192101.xml >/dev/null 2>&1 &
+[20240213192137]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/ 20240213192101 >/dev/null 2>&1 &
+[20240213192137]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213192137]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213192101 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213192159]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213192101.html >/dev/null 2>&1 &
+[20240213192159]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213192101.xml >/dev/null 2>&1 &
+[20240213192159]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213192159]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213192159]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213192101 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]No hay alta, ni antes ni despues, no se hace nada
+[20240213192254]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213192217.html >/dev/null 2>&1 &
+[20240213192254]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213192217.xml >/dev/null 2>&1 &
+[20240213192254]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/ 20240213192217 >/dev/null 2>&1 &
+[20240213192254]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213192254]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213192217 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213192318]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213192217.html >/dev/null 2>&1 &
+[20240213192318]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213192217.xml >/dev/null 2>&1 &
+[20240213192318]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213192318]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213192318]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213192217 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]No hay alta, ni antes ni despues, no se hace nada
+[20240213192406]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213192329.html >/dev/null 2>&1 &
+[20240213192406]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213192329.xml >/dev/null 2>&1 &
+[20240213192406]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/ 20240213192329 >/dev/null 2>&1 &
+[20240213192406]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213192406]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213192329 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213192423]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213192329.html >/dev/null 2>&1 &
+[20240213192423]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213192329.xml >/dev/null 2>&1 &
+[20240213192423]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213192423]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213192423]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213192329 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213211515]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213211238.html >/dev/null 2>&1 &
+[20240213211515]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213211238.xml >/dev/null 2>&1 &
+[20240213211515]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213211515]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213211515]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240213211515]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240213211515]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213211238 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213211714]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213211238.html >/dev/null 2>&1 &
+[20240213211714]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213211238.xml >/dev/null 2>&1 &
+[20240213211714]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213211714]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213211714]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213211238 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213211836]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130160720.html >/dev/null 2>&1 &
+[20240213211836]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130160720.xml >/dev/null 2>&1 &
+[20240213211836]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240213211836]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130160720 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213211845]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130160734.html >/dev/null 2>&1 &
+[20240213211845]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130160734.xml >/dev/null 2>&1 &
+[20240213211845]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240213211845]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130160734 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213212015]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213211915.html >/dev/null 2>&1 &
+[20240213212015]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213211915.xml >/dev/null 2>&1 &
+[20240213212015]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213212015]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213212015]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213211915 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213212054]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213211915.html >/dev/null 2>&1 &
+[20240213212054]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213211915.xml >/dev/null 2>&1 &
+[20240213212054]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213212054]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213212054]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213211915 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213212152]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213212126.html >/dev/null 2>&1 &
+[20240213212152]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213212126.xml >/dev/null 2>&1 &
+[20240213212152]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213212152]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213212152]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213212126 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213212231]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213212126.html >/dev/null 2>&1 &
+[20240213212231]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213212126.xml >/dev/null 2>&1 &
+[20240213212231]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213212231]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213212231]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213212126 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Cambio fecha de Publicación
+[20240213212336]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130175736.html >/dev/null 2>&1 &
+[20240213212336]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130175736.xml >/dev/null 2>&1 &
+[20240213212336]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213212336]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213212336]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130175736 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213212729]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213212453.html >/dev/null 2>&1 &
+[20240213212729]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213212453.xml >/dev/null 2>&1 &
+[20240213212729]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213212729]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213212729]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213212729]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213212729]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213212453 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213212737]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213212453.html >/dev/null 2>&1 &
+[20240213212737]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213212453.xml >/dev/null 2>&1 &
+[20240213212737]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213212737]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213212737]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213212453 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213212904]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213212453.html >/dev/null 2>&1 &
+[20240213212904]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213212453.xml >/dev/null 2>&1 &
+[20240213212904]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213212904]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213212904]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213212453 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240213213158]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213213119.html >/dev/null 2>&1 &
+[20240213213158]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213213119.xml >/dev/null 2>&1 &
+[20240213213158]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213213158]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213213158]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213213119 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213213234]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213213119.html >/dev/null 2>&1 &
+[20240213213235]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213213119.xml >/dev/null 2>&1 &
+[20240213213235]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213213235]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213213235]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213213119 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213213337]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130175544.html >/dev/null 2>&1 &
+[20240213213337]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130175544.xml >/dev/null 2>&1 &
+[20240213213337]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213213337]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213213337]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130175544 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Cambio fecha de Publicación
+[20240213213346]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130175544.html >/dev/null 2>&1 &
+[20240213213346]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130175544.xml >/dev/null 2>&1 &
+[20240213213346]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213213346]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213213346]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130175544 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213213534]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130175544.html >/dev/null 2>&1 &
+[20240213213534]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130175544.xml >/dev/null 2>&1 &
+[20240213213534]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213213534]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213213534]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130175544 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213213539]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130175544.html >/dev/null 2>&1 &
+[20240213213539]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130175544.xml >/dev/null 2>&1 &
+[20240213213539]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/4/  >/dev/null 2>&1 &
+[20240213213539]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/4/ >/dev/null 2>&1 &
+[20240213213539]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130175544 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213213808]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130175736.html >/dev/null 2>&1 &
+[20240213213808]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130175736.xml >/dev/null 2>&1 &
+[20240213213808]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213213808]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213213808]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130175736 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213213813]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/pags/20240130175736.html >/dev/null 2>&1 &
+[20240213213813]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240130/xml/20240130175736.xml >/dev/null 2>&1 &
+[20240213213813]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213213813]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213213813]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240130175736 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213213849]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213211238.html >/dev/null 2>&1 &
+[20240213213849]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213211238.xml >/dev/null 2>&1 &
+[20240213213849]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213213849]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213213849]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213211238 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213213914]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/pags/20240213211238.html >/dev/null 2>&1 &
+[20240213213914]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240213/xml/20240213211238.xml >/dev/null 2>&1 &
+[20240213213914]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/3/  >/dev/null 2>&1 &
+[20240213213914]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/3/ >/dev/null 2>&1 &
+[20240213213914]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240213211238 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213214257]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213214257]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213214257]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213214257]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213214257]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213214257]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213214658]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213214658]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213214658]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213214658]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213214658]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213214658]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213214830]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213214830]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213214830]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213214830]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213214830]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213214830]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213215047]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213215047]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213215047]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213215047]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213215047]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213215047]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213215323]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213215323]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213215323]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213215323]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213215323]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213215323]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213215557]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213215557]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213215557]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213215557]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213215557]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213215557]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213215937]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213215937]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213215937]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213215937]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213215937]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213215937]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213220354]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213220355]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213220355]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213220355]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213220355]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213220355]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240213220543]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240208/pags/20240208150902.html >/dev/null 2>&1 &
+[20240213220543]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240208/xml/20240208150902.xml >/dev/null 2>&1 &
+[20240213220543]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240213220543]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240213220543]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240208150902 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213221415]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213221415]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213221415]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213221415]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213221415]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213221415]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213221617]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213221617]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213221617]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213221617]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213221617]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213221617]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213222042]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213222042]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213222042]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213222042]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213222042]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213222042]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213222333]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213222333]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213222333]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213222333]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213222333]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213222333]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213222816]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213222816]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213222817]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213222817]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213222817]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213222817]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213222908]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/pags/20240126175638.html >/dev/null 2>&1 &
+[20240213222909]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20240126175638 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240213222909]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240126/xml/20240126175638.xml >/dev/null 2>&1 &
+[20240213222909]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/1//  >/dev/null 2>&1 &
+[20240213222909]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/1// >/dev/null 2>&1 &
+[20240213222909]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240126175638 >/dev/null 2>&1 &

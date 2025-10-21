@@ -1,0 +1,29 @@
+<div class="post tarjeta destacado carrusel-destacados owl-carousel owl-theme">
+   %%loop1(Slider, fid_general)%%
+      %%if(_fid eq fid_general)%%
+            <article>
+               <div class="contenedor-imagen">
+                  <a href="%%_fileurl%%" title="%%_txt_titular.raw%%" rel="bookmark" target="%%cmb_target%%">
+                     %%if(fotofija_660_380)%%
+                        <img width="660" height="380" src="%%fotofija_660_380%%" class="attachment-660x380 size-660x380 wp-post-image" alt="%%_txt_titular.raw%%">
+                     %%/if%%
+                  </a>
+                  <div class="titulares">
+                     <h1>
+                        <a href="%%_fileurl%%" target="%%cmb_target%%" title="%%_txt_titular.raw%%" rel="bookmark">%%_txt_titular.raw%%</a>
+                     </h1>
+                  </div>
+               </div>
+            </article>
+         %%/if%%
+   %%/loop%%
+</div>
+<div class="owl-controls clickable">
+   <div class="owl-pagination">
+      %%loop1(Slider)%%
+         %%if(_fid eq fid_general)%%
+            <div class="owl-page"><span class=""></span></div>
+         %%/if%%
+      %%/loop%%
+   </div>
+</div>

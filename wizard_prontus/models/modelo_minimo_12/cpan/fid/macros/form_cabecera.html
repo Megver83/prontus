@@ -1,0 +1,22 @@
+<div class="form-group">
+    <label for="txt_titular_largo">Titular Largo</label>
+    <textarea name="txt_titular_largo" id="txt_titular_largo" cols="110" rows="3" class="form-control">%%txt_titular_largo%%</textarea>
+</div>
+
+%%macro(comun_titular_especial.html)%%
+
+<div class="form-group">
+    <label for="_txt_bajada">Introducción</label>
+    <textarea name="_txt_bajada" id="_txt_bajada" cols="110" rows="3" class="form-control">%%_txt_bajada%%</textarea>
+</div>
+<div class="form-group">
+    <label>Introducción Corta</label>
+    <input type="text" value="%%bajada_corta%%" size="5" name="bajada_corta" class="form-control">
+</div>
+
+%%macro(comun_coment.html)%%
+%%_taxonomia%%
+%%macro(_tax_manual.html)%%
+%%macro(_tags.html)%%
+
+%%macro(_prontus_form_cabecera.html)%%

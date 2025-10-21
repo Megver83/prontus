@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PORT_DATA>
+    <rowartic>
+        <dir>20180823</dir>
+        <file>20180823122758</file>
+        <area>1</area>
+        <ord>1</ord>
+        <vb>1</vb>
+        <pub>1</pub>
+    </rowartic>
+    <rowartic>
+        <dir>20180823</dir>
+        <file>20180823123116</file>
+        <area>1</area>
+        <ord>2</ord>
+        <vb>1</vb>
+        <pub>1</pub>
+    </rowartic>
+    <rowartic>
+        <dir>20180827</dir>
+        <file>20180827114613</file>
+        <area>1</area>
+        <ord>3</ord>
+        <vb>1</vb>
+        <pub>1</pub>
+    </rowartic>
+    <rowartic>
+        <dir>20180823</dir>
+        <file>20180823130721</file>
+        <area>2</area>
+        <ord>1</ord>
+        <vb>1</vb>
+        <pub>1</pub>
+    </rowartic>
+
+</PORT_DATA>

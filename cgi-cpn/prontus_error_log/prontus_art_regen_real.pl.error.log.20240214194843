@@ -1,0 +1,808 @@
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: []
+MULTIVISTAS_STR: []
+TAXONOMIA_STR: []
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+23/01/2024 - 13:48:32	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+23/01/2024 - 13:48:32	Procesando DIR [20180420/xml]<br>
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+23/01/2024 - 13:48:32	Regenerando artículos relacionados...<br>
+23/01/2024 - 13:48:32	Artículos relacionados...OK<br>
+23/01/2024 - 13:48:32	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[3]
+TOT_REGS_CON_ERR[0]
+Nro. de registros procesados: 3 Registros con Errores: 0<br>
+23/01/2024 - 13:48:32	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_form,fid_link,fid_noticia,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+24/01/2024 - 16:58:03	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+24/01/2024 - 16:58:03	Procesando DIR [20240124/xml]<br>
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+				21 archivos procesados en el DIR<br>
+24/01/2024 - 16:58:03	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+24/01/2024 - 16:58:03	Regenerando artículos relacionados...<br>
+24/01/2024 - 16:58:03	Artículos relacionados...OK<br>
+24/01/2024 - 16:58:03	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[24]
+TOT_REGS_CON_ERR[0]
+Nro. de registros procesados: 24 Registros con Errores: 0<br>
+24/01/2024 - 16:58:03	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_form,fid_link,fid_noticia,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+24/01/2024 - 17:09:28	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+24/01/2024 - 17:09:28	Procesando DIR [20240124/xml]<br>
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+				21 archivos procesados en el DIR<br>
+24/01/2024 - 17:09:28	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+24/01/2024 - 17:09:28	Regenerando artículos relacionados...<br>
+24/01/2024 - 17:09:28	Artículos relacionados...OK<br>
+24/01/2024 - 17:09:28	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[24]
+TOT_REGS_CON_ERR[0]
+Nro. de registros procesados: 24 Registros con Errores: 0<br>
+24/01/2024 - 17:09:28	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_form,fid_link,fid_noticia,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+24/01/2024 - 17:15:04	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+24/01/2024 - 17:15:04	Procesando DIR [20240124/xml]<br>
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+				21 archivos procesados en el DIR<br>
+24/01/2024 - 17:15:04	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+24/01/2024 - 17:15:04	Regenerando artículos relacionados...<br>
+24/01/2024 - 17:15:04	Artículos relacionados...OK<br>
+24/01/2024 - 17:15:04	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[24]
+TOT_REGS_CON_ERR[0]
+Nro. de registros procesados: 24 Registros con Errores: 0<br>
+24/01/2024 - 17:15:04	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_embed,fid_form,fid_general,fid_link,fid_noticia,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+26/01/2024 - 13:20:53	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+26/01/2024 - 13:20:53	Procesando DIR [20240125/xml]<br>
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+				35 archivos procesados en el DIR<br>
+26/01/2024 - 13:20:53	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+26/01/2024 - 13:20:53	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+26/01/2024 - 13:20:53	Regenerando artículos relacionados...<br>
+26/01/2024 - 13:20:53	Artículos relacionados...OK<br>
+26/01/2024 - 13:20:53	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[61]
+TOT_REGS_CON_ERR[0]
+Nro. de registros procesados: 61 Registros con Errores: 0<br>
+26/01/2024 - 13:20:53	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_embed,fid_form,fid_general,fid_link,fid_noticia,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+26/01/2024 - 13:23:26	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+26/01/2024 - 13:23:26	Procesando DIR [20240125/xml]<br>
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+				35 archivos procesados en el DIR<br>
+26/01/2024 - 13:23:26	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+26/01/2024 - 13:23:26	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+26/01/2024 - 13:23:26	Regenerando artículos relacionados...<br>
+26/01/2024 - 13:23:26	Artículos relacionados...OK<br>
+26/01/2024 - 13:23:26	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[61]
+TOT_REGS_CON_ERR[0]
+Nro. de registros procesados: 61 Registros con Errores: 0<br>
+26/01/2024 - 13:23:26	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_embed,fid_form,fid_general,fid_link,fid_noticia,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+26/01/2024 - 14:55:25	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+26/01/2024 - 14:55:25	Procesando DIR [20240125/xml]<br>
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+				35 archivos procesados en el DIR<br>
+26/01/2024 - 14:55:25	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+26/01/2024 - 14:55:25	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+26/01/2024 - 14:55:25	Regenerando artículos relacionados...<br>
+26/01/2024 - 14:55:25	Artículos relacionados...OK<br>
+26/01/2024 - 14:55:25	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[61]
+TOT_REGS_CON_ERR[0]
+Nro. de registros procesados: 61 Registros con Errores: 0<br>
+26/01/2024 - 14:55:25	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+31/01/2024 - 11:42:01	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+31/01/2024 - 11:42:01	Procesando DIR [20240131/xml]<br>
+				3 archivos procesados en el DIR<br>
+31/01/2024 - 11:42:01	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+31/01/2024 - 11:42:01	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+31/01/2024 - 11:42:01	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+31/01/2024 - 11:42:01	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+31/01/2024 - 11:42:01	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+31/01/2024 - 11:42:01	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+31/01/2024 - 11:42:01	Regenerando artículos relacionados...<br>
+31/01/2024 - 11:42:01	Artículos relacionados...OK<br>
+31/01/2024 - 11:42:01	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[78]
+TOT_REGS_CON_ERR[0]
+Nro. de registros procesados: 78 Registros con Errores: 0<br>
+31/01/2024 - 11:42:01	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+01/02/2024 - 17:36:42	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+01/02/2024 - 17:36:42	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+01/02/2024 - 17:36:42	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+01/02/2024 - 17:36:42	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+01/02/2024 - 17:36:42	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+01/02/2024 - 17:36:42	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+01/02/2024 - 17:36:43	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+01/02/2024 - 17:36:43	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+01/02/2024 - 17:36:43	Regenerando artículos relacionados...<br>
+01/02/2024 - 17:36:43	Artículos relacionados...OK<br>
+01/02/2024 - 17:36:43	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[80]
+TOT_REGS_CON_ERR[2]
+Nro. de registros procesados: 80 Registros con Errores: 2<br>
+01/02/2024 - 17:36:43	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:10:39	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+02/02/2024 - 14:10:39	Procesando DIR [20240202/xml]<br>
+				3 archivos procesados en el DIR<br>
+02/02/2024 - 14:10:39	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:10:39	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+02/02/2024 - 14:10:39	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:10:40	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+02/02/2024 - 14:10:40	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+02/02/2024 - 14:10:40	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+02/02/2024 - 14:10:40	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:10:40	Regenerando artículos relacionados...<br>
+02/02/2024 - 14:10:40	Artículos relacionados...OK<br>
+02/02/2024 - 14:10:40	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[83]
+TOT_REGS_CON_ERR[2]
+Nro. de registros procesados: 83 Registros con Errores: 2<br>
+02/02/2024 - 14:10:40	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:39:04	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+02/02/2024 - 14:39:04	Procesando DIR [20240202/xml]<br>
+				3 archivos procesados en el DIR<br>
+02/02/2024 - 14:39:04	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:39:04	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+02/02/2024 - 14:39:04	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:39:04	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+02/02/2024 - 14:39:04	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+02/02/2024 - 14:39:04	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+02/02/2024 - 14:39:04	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:39:04	Regenerando artículos relacionados...<br>
+02/02/2024 - 14:39:04	Artículos relacionados...OK<br>
+02/02/2024 - 14:39:04	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[83]
+TOT_REGS_CON_ERR[2]
+Nro. de registros procesados: 83 Registros con Errores: 2<br>
+02/02/2024 - 14:39:04	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:44:04	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+02/02/2024 - 14:44:04	Procesando DIR [20240202/xml]<br>
+				3 archivos procesados en el DIR<br>
+02/02/2024 - 14:44:04	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:44:04	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+02/02/2024 - 14:44:04	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:44:04	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+02/02/2024 - 14:44:05	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+02/02/2024 - 14:44:05	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+02/02/2024 - 14:44:05	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:44:05	Regenerando artículos relacionados...<br>
+02/02/2024 - 14:44:05	Artículos relacionados...OK<br>
+02/02/2024 - 14:44:05	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[83]
+TOT_REGS_CON_ERR[2]
+Nro. de registros procesados: 83 Registros con Errores: 2<br>
+02/02/2024 - 14:44:05	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:45:22	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+02/02/2024 - 14:45:22	Procesando DIR [20240202/xml]<br>
+				3 archivos procesados en el DIR<br>
+02/02/2024 - 14:45:22	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:45:22	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+02/02/2024 - 14:45:22	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:45:22	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+02/02/2024 - 14:45:22	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+02/02/2024 - 14:45:22	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+02/02/2024 - 14:45:22	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:45:22	Regenerando artículos relacionados...<br>
+02/02/2024 - 14:45:22	Artículos relacionados...OK<br>
+02/02/2024 - 14:45:22	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[83]
+TOT_REGS_CON_ERR[2]
+Nro. de registros procesados: 83 Registros con Errores: 2<br>
+02/02/2024 - 14:45:22	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:51:11	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+02/02/2024 - 14:51:11	Procesando DIR [20240202/xml]<br>
+				3 archivos procesados en el DIR<br>
+02/02/2024 - 14:51:11	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:51:11	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+02/02/2024 - 14:51:11	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+02/02/2024 - 14:51:11	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+02/02/2024 - 14:51:11	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+02/02/2024 - 14:51:11	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+02/02/2024 - 14:51:11	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+02/02/2024 - 14:51:11	Regenerando artículos relacionados...<br>
+02/02/2024 - 14:51:11	Artículos relacionados...OK<br>
+02/02/2024 - 14:51:11	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[83]
+TOT_REGS_CON_ERR[2]
+Nro. de registros procesados: 83 Registros con Errores: 2<br>
+02/02/2024 - 14:51:11	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+13/02/2024 - 21:42:20	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240213/xml]<br>
+				11 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240212/xml]<br>
+				3 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240208/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				1 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240207/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				2 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240206/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				2 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240205/xml]<br>
+				1 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240202/xml]<br>
+				4 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:20	Procesando DIR [20240124/xml]<br>
+				25 archivos procesados en el DIR<br>
+13/02/2024 - 21:42:21	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+13/02/2024 - 21:42:21	Regenerando artículos relacionados...<br>
+13/02/2024 - 21:42:21	Artículos relacionados...OK<br>
+13/02/2024 - 21:42:21	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[106]
+TOT_REGS_CON_ERR[6]
+Nro. de registros procesados: 106 Registros con Errores: 6<br>
+13/02/2024 - 21:42:21	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+13/02/2024 - 22:23:48	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240213/xml]<br>
+				11 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240212/xml]<br>
+				3 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240208/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				1 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240207/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				2 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240206/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				2 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240205/xml]<br>
+				1 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240202/xml]<br>
+				4 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20240124/xml]<br>
+				24 archivos procesados en el DIR<br>
+13/02/2024 - 22:23:48	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+13/02/2024 - 22:23:48	Regenerando artículos relacionados...<br>
+13/02/2024 - 22:23:49	Artículos relacionados...OK<br>
+13/02/2024 - 22:23:49	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[106]
+TOT_REGS_CON_ERR[6]
+Nro. de registros procesados: 106 Registros con Errores: 6<br>
+13/02/2024 - 22:23:49	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+13/02/2024 - 22:41:00	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+13/02/2024 - 22:41:00	Procesando DIR [20240213/xml]<br>
+				11 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:00	Procesando DIR [20240212/xml]<br>
+				3 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:00	Procesando DIR [20240208/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				1 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:00	Procesando DIR [20240207/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				2 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:00	Procesando DIR [20240206/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				2 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:00	Procesando DIR [20240205/xml]<br>
+				1 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:00	Procesando DIR [20240202/xml]<br>
+				4 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:01	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:01	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:01	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:01	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:01	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:01	Procesando DIR [20240124/xml]<br>
+				23 archivos procesados en el DIR<br>
+13/02/2024 - 22:41:01	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+13/02/2024 - 22:41:01	Regenerando artículos relacionados...<br>
+13/02/2024 - 22:41:01	Artículos relacionados...OK<br>
+13/02/2024 - 22:41:01	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[106]
+TOT_REGS_CON_ERR[6]
+Nro. de registros procesados: 106 Registros con Errores: 6<br>
+13/02/2024 - 22:41:01	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+DIR_SERVER: [/home/desarrollo3/public_html]
+PRONTUS_ID: [coreantofagasta]
+DIRFECHA_INI: []
+FID_TYPES_STR: [fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo]
+MULTIVISTAS_STR: [@normal]
+TAXONOMIA_STR: [0_0_0]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+14/02/2024 - 18:43:24	INICIANDO PROCESO DE ACTUALIZACION DE ARTICULOS<br>
+14/02/2024 - 18:43:24	Procesando DIR [20240214/xml]<br>
+				1 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240213/xml]<br>
+				11 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240212/xml]<br>
+				3 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240208/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				1 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240207/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				2 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240206/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				2 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240205/xml]<br>
+				1 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240202/xml]<br>
+				4 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240131/xml]<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131122354 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]				Error: Plantilla de artículo vacia o no existe, el art. 20240131180028 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+<br>
+				5 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240130/xml]<br>
+				9 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240129/xml]<br>
+				5 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240126/xml]<br>
+				4 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240125/xml]<br>
+				35 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20240124/xml]<br>
+				23 archivos procesados en el DIR<br>
+14/02/2024 - 18:43:25	Procesando DIR [20180420/xml]<br>
+				3 archivos procesados en el DIR<br>
+----------------------------------------------------------------------<br>
+14/02/2024 - 18:43:25	Regenerando artículos relacionados...<br>
+14/02/2024 - 18:43:26	Artículos relacionados...OK<br>
+14/02/2024 - 18:43:26	PROCESO DE ACTUALIZACION DE ARTICULOS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+TOT_REGS[107]
+TOT_REGS_CON_ERR[6]
+Nro. de registros procesados: 107 Registros con Errores: 6<br>
+14/02/2024 - 18:43:26	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>

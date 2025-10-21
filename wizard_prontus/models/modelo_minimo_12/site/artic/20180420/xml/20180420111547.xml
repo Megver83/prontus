@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<artic_data>
+<_private>
+<_txt_titular>
+<![CDATA[Noticia de prueba]]>
+</_txt_titular>
+<_slug>
+</_slug>
+<_custom_slug>
+</_custom_slug>
+<_art_autoinc>3</_art_autoinc>
+<_users_id>1</_users_id>
+<_fid>fid_noticia</_fid>
+<_plt>noticia.html</_plt>
+<_fechap>20180420</_fechap>
+<_horap>11:14</_horap>
+<_fechae>99999999</_fechae>
+<_horae>00:00</_horae>
+<_soloportadas></_soloportadas>
+<_seccion1></_seccion1>
+<_tema1></_tema1>
+<_subtema1></_subtema1>
+<_seccion2></_seccion2>
+<_tema2></_tema2>
+<_subtema2></_subtema2>
+<_seccion3></_seccion3>
+<_tema3></_tema3>
+<_subtema3></_subtema3>
+<_nom_seccion1></_nom_seccion1>
+<_nom_tema1></_nom_tema1>
+<_nom_subtema1></_nom_subtema1>
+<_nom_seccion2></_nom_seccion2>
+<_nom_tema2></_nom_tema2>
+<_nom_subtema2></_nom_subtema2>
+<_nom_seccion3></_nom_seccion3>
+<_nom_tema3></_nom_tema3>
+<_nom_subtema3></_nom_subtema3>
+<_autor></_autor>
+<_txt_bajada>
+<![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas lobortis nibh ipsum, a egestas augue consequat at. Sed suscipit urna at nulla accumsan iaculis. Pellentesque eget urna nec velit sagittis venenatis at quis libero. Aliquam erat volutpat. Suspendisse pellentesque finibus nisl ac bibendum. Ut ullamcorper justo eu gravida consequat.]]>
+</_txt_bajada>
+<_alta>1</_alta>
+<_tax></_tax>
+<_tags></_tags>
+<_tagnames></_tagnames>
+<_multitag_seccion></_multitag_seccion>
+<_multitag_tema></_multitag_tema>
+<_multitag_subtema></_multitag_subtema>
+<_galeria_prontus_conf>1:fotofija_galeria@@_low|2:fotofija_galeria@@_high</_galeria_prontus_conf>
+<_galeria_flag_imagen_temporal></_galeria_flag_imagen_temporal>
+<_galeria_prontus_str></_galeria_prontus_str>
+<_txt_galeria_description_total></_txt_galeria_description_total>
+<_txt_galeria_credito_total></_txt_galeria_credito_total>
+<_modtime>1524239652</_modtime>
+</_private>
+<_public>
+<bajada_corta>
+<![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas lobortis nibh ipsum, a egestas augue consequat at.]]>
+</bajada_corta>
+<chk_cuadrar_fotofija_art_380x230>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_art_380x230>
+<txt_titular_portada>
+<![CDATA[Noticia]]>
+</txt_titular_portada>
+<chk_cuadrar_fotofija_port_130x150>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_port_130x150>
+<chk_cuadrar_fotofija_multimedia_video2>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_multimedia_video2>
+<chk_cuadrar_fotofija_port_380x135>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_port_380x135>
+<invitacion_coment>
+<![CDATA[Deja tu comentario!]]>
+</invitacion_coment>
+<chk_cuadrar_fotofija_port_80x80>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_port_80x80>
+<chk_cuadrar_fotofija_prontus_galeria_temporal2>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_prontus_galeria_temporal2>
+<txt_titular_largo>
+<![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit.]]>
+</txt_titular_largo>
+<chk_cuadrar_fotofija_port_220x133>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_port_220x133>
+<vtxt_cuerpo>
+<![CDATA[<hr>
+<div id="Content">
+<div class="boxed">
+<div id="lipsum">
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas lobortis nibh ipsum, a egestas augue consequat at. Sed suscipit urna at nulla accumsan iaculis. Pellentesque eget urna nec velit sagittis venenatis at quis libero. Aliquam erat volutpat. Suspendisse pellentesque finibus nisl ac bibendum. Ut ullamcorper justo eu gravida consequat. Suspendisse at justo et metus lacinia rhoncus non eu odio. Nam malesuada est pharetra, mollis felis sed, pretium massa. Morbi vestibulum et dui eu cursus. Vivamus est eros, accumsan a elit quis, feugiat dignissim odio. Donec dictum vitae magna sed vehicula.</p>
+<p>Nam lacinia eros urna, nec interdum tellus faucibus nec. Praesent non fermentum quam, sit amet lacinia nibh. Pellentesque dapibus ac felis ut euismod. Ut consequat est augue, eu cursus odio finibus eget. Vivamus convallis cursus nunc at hendrerit. Sed congue quis nunc sed dapibus. Maecenas egestas sapien erat. Morbi pulvinar eu nisi at pellentesque. Curabitur vulputate eu ante et venenatis. Vestibulum sit amet molestie erat.</p>
+<p>Nullam sapien mauris, aliquet eu enim sit amet, suscipit pharetra urna. Ut at aliquet leo. Praesent neque mauris, ultrices eu neque ac, rhoncus varius lectus. Nulla facilisi. Vestibulum nec egestas augue. Ut sem ligula, tincidunt vel nisl sed, posuere cursus ligula. Maecenas eleifend ultricies lectus, in maximus ex vulputate id. Mauris faucibus dolor lobortis sem egestas vestibulum. Morbi sollicitudin eleifend nulla, ac semper dolor porttitor id.</p>
+</div>
+</div>
+</div>]]>
+</vtxt_cuerpo>
+<chk_cuadrar_fotofija_port_620x220>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_port_620x220>
+<chk_cuadrar_fotofija_prontus_galeria_temporal1>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_prontus_galeria_temporal1>
+<chk_cuadrar_fotofija_multimedia_video1>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_multimedia_video1>
+<chk_cuadrar_fotofija_port_140x84>
+<![CDATA[si]]>
+</chk_cuadrar_fotofija_port_140x84>
+</_public>
+</artic_data>

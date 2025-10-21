@@ -1,0 +1,11 @@
+<ul class="default-wp-page clearfix">
+    <!--#set var="COUNTER" value="" -->
+    %%loop%%
+    <!--#if expr="$TS = %%_ts%%" -->
+    <!--#elif expr="$COUNTER = /.{2,}/" -->
+    <!--#else -->
+            <!--#set var="COUNTER" value="$COUNTER+" -->
+            <li class="previous"><a href="%%_fileurl%%" rel="prev"><span class="meta-nav">←</span> %%_txt_titular.raw%%</a></li>
+    <!--#endif -->
+    %%/loop%%
+</ul>

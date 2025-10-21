@@ -1,0 +1,40 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240124165803]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_form,fid_link,fid_noticia,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240124170928]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_form,fid_link,fid_noticia,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240124171503]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_form,fid_link,fid_noticia,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240126132053]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_embed,fid_form,fid_general,fid_link,fid_noticia,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240126132326]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_embed,fid_form,fid_general,fid_link,fid_noticia,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240126145524]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_embed,fid_form,fid_general,fid_link,fid_noticia,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240131114200]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240201173642]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240202141039]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240202143903]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240202144404]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240202144522]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240202145111]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213214220]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213222348]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240213224100]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240214184324]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240214194842]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240304133458]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240306134133]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_art_regen_real.pl "coreantofagasta" "" "fid_agenda,fid_efemeride,fid_embed,fid_faq,fid_form,fid_general,fid_link,fid_persona,fid_rotulo,fid_sesion" "@normal" "0_0_0" 1>/dev/null 2>/dev/null &

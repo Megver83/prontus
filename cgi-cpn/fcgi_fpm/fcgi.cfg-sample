@@ -1,0 +1,10 @@
+debug=0
+front_proc=0
+num_procs_friendly=2
+num_procs_front=2
+num_procs_prontus=2
+procs_id=
+prontus_mv_conf=
+single_log=0
+use_db=0
+url_cache_size=500000

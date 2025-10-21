@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Paso 2 | Asistente de instalación Prontus</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- css -->
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/fontawesome/css/all.min.css" >
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/ui/css/jquery-ui.custom.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/prontus.css">
+    <link type="text/css" rel="stylesheet" href="/wizard_prontus/core/css/wizard.css">
+
+    <!-- javascript -->
+    <script src="/prontus/cpan/lang/es/l10n.js"></script>
+    <script src="/prontus/cpan/js-local/lang/ProntusL10n.class.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/jquery.min.js"></script>
+    <script src="/prontus/cpan/js-local/bootstrap/bootstrap.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/ui/jquery-ui.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.js"></script>
+    <script src="/prontus/cpan/js-local/common/helper.js"></script>
+    <script src="/prontus/cpan/js-local/validator.min.js"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js"></script>
+    <script src="/wizard_prontus/core/js/Wizard.class.js"></script>
+</head>
+<body class="full-height-width nextblue monlight pt10 wizard">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-offset-3 col-sm-17 col-md-offset-4 col-md-16 col-lg-offset-6 col-lg-12">
+                <div class="text-center">
+                    <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="Logo Prontus CMS" title="Prontus CMS">
+                </div>
+                <div class="panel bordergray2 shadow noradius bodysite">
+                    <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius"><strong>Asistente de instalación Prontus</strong>: Paso 2 de 3 <a href="#" title="Ayuda" class="pull-right" id="btnAyuda"><span class="glyphicon glyphicon-question-sign"></span></a></div>
+                    <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                        <h1>Asistente de instalación Prontus: Paso 2</h1>
+                        <form name="form1" id="form1" method="post" action="wizard_paso2.cgi">
+                            <input type="hidden" name="PRONTUS_MODEL" id="PRONTUS_MODEL" value="">
+                            <h3>Selecciona el modelo Prontus que deseas utilizar</h3>
+                            <!--LOOP_MODELS-->
+                            <div class="panel panel-default">
+                                <div class="panel-body">
+                                    <div class="row">
+                                        <div class="col-md-10">
+                                            <img src="%%model_img%%" alt="%%model_nom%%" class="img-thumbnail"/>
+                                        </div>
+                                        <div class="col-md-14">
+                                            <h4>%%model_nom%%</h4>
+                                            <p>%%model_desc%% <a href="#infoModel%%model_id%%" data-toggle="collapse">Mostrar más información.</a></p>
+                                            <div class="collapse" id="infoModel%%model_id%%">
+                                                <p><strong>Versión</strong>: %%model_version%%</p>
+                                                <p><strong>Número de artículos</strong>: %%model_num_arts%%</p>
+                                                <p><strong>Número de portadas</strong>: %%model_num_ports%%</p>
+                                            </div>
+                                            <a href="#" class="btn btn-default pull-right btnSeleccionarModelo" data-model-id="%%model_id%%">Seleccionar <span class="glyphicon glyphicon-chevron-right"></span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/LOOP_MODELS-->
+
+                            <div class="pull-left">
+                                <a href="#" title="Cancelar" class="btn btn-danger" id="btnCancelar"><span class="glyphicon glyphicon-remove"></span> Cancelar</a>
+                                <a href="#" title="Verificar factibilidad de instalación" class="btn btn-default" id="btnDownloadModels"><span class="glyphicon glyphicon-download-alt"></span> Descargar más modelos</a>
+                            </div>
+                            <div class="pull-right">
+                                <a href="#" title="Siguiente" class="btn btn-primary" id="btnAnteriorPaso1"><span class="glyphicon glyphicon-chevron-left"></span> Anterior</a>
+                            </div>
+
+                            <input type="hidden" name="action" value="siguiente" />
+                        </form>
+                    </div>
+                </div><!-- /.panel -->
+            </div>
+        </div>
+    </div><!-- /.container-fluid -->
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            Wizard.init('paso2');
+        });
+    </script>
+</body>
+</html>

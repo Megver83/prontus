@@ -1,0 +1,139 @@
+<form id="formProntus" name="formProntus" action="/cgi-bin/prontus_form.cgi" method="post" enctype="multipart/form-data">
+    <input type="hidden" name="_ts" value="%%_ts%%" />
+    <input type="hidden" name="_file" value="%%_file%%" />
+    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%" />
+
+    %%if(chk_nombres)%%
+        <div class="form-group">
+            <label>Nombres %%if(chk_form_required_nombres)%%<strong>(*)</strong>%%/if%%:</label>
+            <input type="text" name="nombres" id="nombres" class="form-control" %%if(nombres_contacto)%% placeholder="%%nombres_contacto%%" %%/if%%>
+        </div>
+    %%/if%%
+
+    %%if(chk_apellidos)%%
+        <div class="form-group">
+            <label>Apellidos %%if(chk_form_required_apellidos)%%<strong>(*)</strong>%%/if%%:</label>
+            <input type="text" name="apellidos" id="apellidos" class="form-control" %%if(apellidos_contacto)%% placeholder="%%apellidos_contacto%%" %%/if%%>
+        </div>
+    %%/if%%
+
+    %%if(chk_empresa)%%
+        <div class="form-group">
+            <label>Empresa %%if(chk_form_required_empresa)%%<strong>(*)</strong>%%/if%%:</label>
+            <input type="text" name="empresa" id="empresa" class="form-control" %%if(empresa_contacto)%% placeholder="%%empresa_contacto%%" %%/if%%>
+        </div>
+    %%/if%%
+
+    %%if(chk_telefono)%%
+        <div class="form-group">
+            <label>Telefono %%if(chk_form_required_telefono)%%<strong>(*)</strong>%%/if%%:</label>
+            <input type="text" name="telefonos" id="telefonos" class="form-control" %%if(telefono_contacto)%% placeholder="%%telefono_contacto%%" %%/if%%>
+        </div>
+    %%/if%%
+
+    %%if(chk_email)%%
+        <div class="form-group">
+            <label>Email %%if(chk_form_required_email)%%<strong>(*)</strong>%%/if%%:</label>
+            <input type="text" name="email" id="email" class="form-control" %%if(email_contacto)%% placeholder="%%email_contacto%%" %%/if%%>
+        </div>
+    %%/if%%
+
+    %%if(chk_asunto)%%
+        <div class="form-group">
+            <label>Asunto %%if(chk_form_required_asunto)%%<strong>(*)</strong>%%/if%%:</label>
+            <input type="text" name="asunto" id="asunto" class="form-control" %%if(asunto_contacto)%% placeholder="%%asunto_contacto%%" %%/if%%>
+        </div>
+    %%/if%%
+
+    %%macro(macro_combobox.html)%%
+
+    <br>
+    <div class="item-capcha">
+        <label class="col-xs-12 col-sm-4 col-md-4 col-lg-4 control-label">Ingrese el código de validación:</label>
+        <div class="variable aleft col-xs-12 col-sm-8 col-md-8 col-lg-8">
+            <div class="g-recaptcha" data-sitekey=""></div>
+            <div class="separa"></div>
+        </div>
+    </div>
+    <br>
+    <div class="form-group">
+        <button type="button" onclick="enviaForm();" class="btn btn-default">Enviar</button>
+    </div>
+</form>
+
+<script>
+    var validator = new Validador('formProntus','one','#FDF8C1');
+
+    %%if(chk_required_nombre1)%%
+    validator.addconstraint('%%nombre1%%','obligatorio','','El campo %%nombre1%% es obligatorio.');
+    %%/if%%
+    validator.addconstraint('%%nombre1%%','texto','','El campo %%nombre1%% contiene caracteres no permitidos.');
+
+    %%if(chk_required_nombre2)%%
+    validator.addconstraint('%%nombre2%%','obligatorio','','El campo %%nombre2%% es obligatorio.');
+    %%/if%%
+    validator.addconstraint('%%nombre2%%','texto','','El campo %%nombre2%% contiene caracteres no permitidos.');
+
+    %%if(chk_required_nombre3)%%
+    validator.addconstraint('%%nombre3%%','obligatorio','','El campo %%nombre3%% es obligatorio.');
+    %%/if%%
+    validator.addconstraint('%%nombre3%%','texto','','El campo %%nombre3%% contiene caracteres no permitidos.');
+
+    %%if(chk_required_nombre4)%%
+    validator.addconstraint('%%nombre4%%','obligatorio','','El campo %%nombre4%% es obligatorio.');
+    %%/if%%
+    validator.addconstraint('%%nombre4%%','texto','','El campo %%nombre4%% contiene caracteres no permitidos.');
+
+    %%if(chk_required_nombre5)%%
+    validator.addconstraint('%%nombre5%%','obligatorio','','El campo %%nombre5%% es obligatorio.');
+    %%/if%%
+    validator.addconstraint('%%nombre5%%','texto','','El campo %%nombre5%% contiene caracteres no permitidos.');
+
+    %%if(chk_form_required_nombres)%%
+    validator.addconstraint('nombres','obligatorio','','El campo Nombre es obligatorio.');
+    %%/if%%
+    validator.addconstraint('nombres','texto','','El campo Nombre contiene caracteres no permitidos.');
+
+    %%if(chk_form_required_apellidos)%%
+    validator.addconstraint('apellidos','obligatorio','','El campo Apellidos es obligatorio.');
+    %%/if%%
+    validator.addconstraint('apellidos','texto','','El campo Apellidos contiene caracteres no permitidos.');
+
+    %%if(chk_form_required_empresa)%%
+    validator.addconstraint('empresa','obligatorio','','El campo empresa es obligatorio.');
+    %%/if%%
+    validator.addconstraint('empresa','texto','','El campo empresa contiene caracteres no permitidos.');
+
+    %%if(chk_form_required_telefono)%%
+    validator.addconstraint('telefonos','obligatorio','','El campo telefono es obligatorio.');
+    %%/if%%
+    validator.addconstraint('telefonos','texto','','El campo telefonos contiene caracteres no permitidos.');
+
+    %%if(chk_form_required_email)%%
+    validator.addconstraint('email','obligatorio','','El campo correo electrónico es obligatorio.');
+    %%/if%%
+    validator.addconstraint('email','email','','El campo correo electrónico no es válido.');
+
+    %%if(chk_form_required_telefonos)%%
+    validator.addconstraint('telefonos','obligatorio','','El campo Teléfono es obligatorio.');
+    %%/if%%
+    validator.addconstraint('telefonos','regex',new RegExp(/^[0-9\-\(\) ]+$/),'El campo Teléfono contiene caracteres no permitidos.');
+
+    %%if(chk_form_required_asunto)%%
+    validator.addconstraint('asunto','obligatorio','','El campo asunto es obligatorio.');
+    %%/if%%
+    validator.addconstraint('asunto','texto','','El campo asunto contiene caracteres no permitidos.');
+
+    validator.addconstraint('_CAPTCHA_FORM','obligatorio','','El campo Código de validación es obligatorio.');
+
+    function enviaForm() {
+        var formObject = document.getElementById('formProntus');
+        if (validator.validar()) {
+            if(grecaptcha.getResponse() == '') {alert('Por Favor Valide Captcha'); return false;}
+            if (confirm('¿Está seguro que desea enviar los datos?')) {
+                formObject.submit();
+            }
+        }
+        return false;
+    }
+</script>

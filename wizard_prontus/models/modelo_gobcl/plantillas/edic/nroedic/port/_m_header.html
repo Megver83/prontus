@@ -1,0 +1,95 @@
+<div id="menu-movil">
+    <div class="wrap">
+        <div class="box-search">
+            <form id="buscador_form" method="get" action="/cgi-bin/prontus_search.cgi">
+                <input type="hidden" name="search_prontus" value="%%_prontus_id%%">
+                <input type="hidden" name="search_tmp" value="search.html">
+                <input type="hidden" name="search_idx" value="%%_prontus_id%%">
+                <input type="hidden" name="search_modo" value="or">
+                <input type="hidden" name="search_orden" value="rel">
+                <input type="hidden" name="search_resxpag" value="10">
+                <input type="hidden" name="search_maxpags" value="20">
+                <input type="hidden" name="search_form" value="yes">
+                <input id="buscador_texto" name="search_texto" placeholder="Buscar" aria-label="Búsqueda" autocomplete="off" class="campo-search" type="text">
+                <input type="submit" value="Buscar" title="Botón buscar" class="buscador-head">
+            </form>
+        </div>
+        <nav id="menu-principal">
+            <!-- Menu Principal - Móvil -->
+            <ul id="menu-main-menu" class="menu-main">
+                %%loop1(Menu Principal,fid_link)%%
+                    %%if(_fid eq fid_link)%%
+                        <li>
+                            <a target="%%cmb_target%%" href="%%link%%">%%texto_link%%</a>
+                            <ul class="sub-menu">
+                                %%_loop_artic(1,10)%%
+                                    %%if(link##i##)%%
+                                        <li><a href="%%link##i##%%">%%text##i##%%</a></li>
+                                    %%/if%%
+                                %%/_loop_artic%%
+                            </ul>
+                        </li>
+                    %%/if%%
+                %%/loop%%
+            </ul>
+        </nav>
+    </div>
+</div>
+    %%loop2(Logo,fid_banner)%%
+        %%if(_fid eq fid_banner)%%
+            %%if(fotofija_1920_1440)%%
+                <header style="background-image:url('%%fotofija_1920_1440%%')">
+            %%/if%%
+            %%nif(fotofija_1920_1440)%%
+                <header style="background-image:url('/%%_prontus_id%%/imag/header-bg.png')">
+            %%/nif%%
+        %%/if%%
+    %%/loop%%
+    <div class="wrap">
+        %%loop2(Logo)%%
+            %%if(_fid eq fid_banner)%%
+                %%if(fotofija_200_180)%%
+                    <h1 id="logo-main">
+                        <a href="%%link%%" alt="">
+                            <img src="%%fotofija_200_180%%">
+                        </a>
+                    </h1>
+                %%/if%%
+            %%/if%%
+        %%/loop%%
+        <div class="box-search">
+            <form id="buscador_form" method="get" action="/cgi-bin/prontus_search.cgi">
+                <input type="hidden" name="search_prontus" value="%%_prontus_id%%">
+                <input type="hidden" name="search_tmp" value="search.html">
+                <input type="hidden" name="search_idx" value="%%_prontus_id%%">
+                <input type="hidden" name="search_modo" value="or">
+                <input type="hidden" name="search_orden" value="rel">
+                <input type="hidden" name="search_resxpag" value="10">
+                <input type="hidden" name="search_maxpags" value="20">
+                <input type="hidden" name="search_form" value="yes">
+                <input id="buscador_texto" name="search_texto" placeholder="Buscar" aria-label="Búsqueda" autocomplete="off" class="campo-search" type="text">
+                <input type="submit" value="Buscar" title="Botón buscar" class="buscador-head">
+            </form>
+        </div>
+        <nav id="menu-principal">
+        <!-- Menu Principal -->
+            <ul id="menu-main-menu" class="menu-main">
+                %%loop1(Menu Principal)%%
+                    %%if(_fid eq fid_link)%%
+                        <li>
+                            <a target="%%cmb_target%%" href="%%link%%">%%texto_link%%</a>
+                            <ul class="sub-menu">
+                                %%_loop_artic(1,10)%%
+                                    %%if(link##i##)%%
+                                        <li><a href="%%link##i##%%" target="%%cmb_target##i##%%">%%text##i##%%</a></li>
+                                    %%/if%%
+                                %%/_loop_artic%%
+                            </ul>
+                        </li>
+                    %%/if%%
+                %%/loop%%
+            </ul>
+        </nav>
+        <a href="#" id="menu-movil-trigger">Menú Principal</a>
+    </div>
+</header>

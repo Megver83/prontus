@@ -1,0 +1,15 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+23/01/2024 - 13:48:31	INICIANDO PROCESO DE IMPORTACION<br>
+23/01/2024 - 13:48:31	Borrando datos actuales de la base de datos<br>
+Tabla 'secc' creada OK<br>
+Tabla 'temas' creada OK<br>
+Tabla 'subtemas' creada OK<br>
+23/01/2024 - 13:48:32	Procesando archivo de datos<br>
+23/01/2024 - 13:48:32	PROCESO DE IMPORTACION FINALIZADO<br>
+----------------------------------------------------------------------<br>
+Nro. de registros procesados: 11 Registros ingresados OK: 11<br>
+23/01/2024 - 13:48:32	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+finishLoading json[{"msg":"","status":1,"total":0}]

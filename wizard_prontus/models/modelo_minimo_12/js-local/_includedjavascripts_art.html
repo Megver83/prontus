@@ -1,0 +1,60 @@
+<script src="/%%new_prontus_id%%/js-local/jquery/jquery-3.5.1.min.js"></script>
+<script>
+var thisTime = '<?php echo date("d/m/Y H:i:s"); ?>';
+</script>
+<script src="/%%new_prontus_id%%/js-local/dtime/dtime.js"></script>
+
+<script>
+    function aplicarFechaDinamicaPublicacion(fec_publicacion, hora_publicacion, fec_long, fec_actual) {
+
+       if (parseInt(fec_publicacion) === parseInt(fec_actual)) {
+           $("#seteoFecha").append(hora_publicacion);
+       } else {
+           $("#seteoFecha").append(fec_long);
+       }
+    }
+
+    function aplicarFechaDinamicaMam(ymd) {
+        if (/\d+/i.test(ymd)) {
+            var fechaActual = ymd;
+            $('.hora').each(function() {
+                var dts = $(this).text();
+                var fecha = dts.substr(0,8);
+
+                var horaok = dts.substr(8,2)+ ':' + dts.substr(10,2);
+                var fechaok = dts.substr(6,2) + '/' + dts.substr(4,2) + '/' + dts.substr(0,4);
+
+                if(fecha == fechaActual) {
+                    $(this).html(horaok);
+                }else{
+                    $(this).html(fechaok + ' - ' + horaok);
+                    $(this).removeClass("hora");
+                    $(this).addClass("fecha");
+                }
+            });
+        }
+    }
+
+    function aplicarFechaDinamicaGenerica(ymd) {
+        if (/\d+/i.test(ymd)) {
+            $('.fecha-dinamica').each(function() {
+                var fecha = $(this).find('.fecha').text();
+                if(fecha == ymd) {
+                    var hora = $(this).find('.hora').text();
+                    var horaok = hora;
+                    if(hora.indexOf(':') < 0) {
+                        horaok = hora.substr(0,2)+':'+hora.substr(2,2);
+                    }
+                    $(this).find('.hora').html(horaok).show();
+                } else {
+                    var fechaok = fecha;
+                    if(fecha.indexOf('/') < 0 && fecha.indexOf('-') < 0) {
+                        fechaok = fecha.substr(6,2)+'/'+fecha.substr(4,2)+'/'+fecha.substr(0,4);
+                    };
+                    $(this).find('.fecha').not('.ocultar').html(fechaok).show();
+                }
+            });
+
+        }
+    }
+</script>

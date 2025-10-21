@@ -1,0 +1,212 @@
+<div style="width:500px; float:left;">
+  <form id="formProntus" action="/cgi-bin/prontus_form.cgi" method="post" enctype="multipart/form-data">
+    <input type="hidden" name="_ts" value="%%_ts%%">
+    <input type="hidden" name="_file" value="%%_file%%">
+    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+
+    <!-- envio datos del artículo tipo actividad si es que este solicita el formulario -->
+    <input type="hidden" name="Articulo" value="<?php echo($urlArticulo); ?>">
+    <input type="hidden" name="Seccion" value="<?php echo($seccion); ?>">
+
+
+    <table border="0" cellpadding="3" cellspacing="3" class="tableform">
+      %%if(chk_nombres)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">Nombres %%if(chk_form_required_nombres)%%(*)%%/if%%:</td>
+        <td width="65%" valign="middle"><input type="text" name="nombres" class="fieldform"></td>
+      </tr>
+      %%/if%% %%if(chk_apellidos)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">Apellidos %%if(chk_form_required_apellidos)%%(*)%%/if%%:</td>
+        <td width="65%" valign="middle"><input type="text" name="apellidos" class="fieldform"></td>
+      </tr>
+      %%/if%%  %%if(chk_rut)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">Rut %%if(chk_form_required_rut)%%(*)%%/if%%:</td>
+        <td width="65%" valign="middle"><input type="text" name="rut" class="fieldform"></td>
+      </tr>
+      %%/if%% %%if(chk_email)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">Email %%if(chk_form_required_email)%%(*)%%/if%%:</td>
+        <td width="65%" valign="middle"><input type="text" name="email" class="fieldform"></td>
+      </tr>
+      %%/if%% %%if(chk_direccion)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">Dirección %%if(chk_form_required_direccion)%%(*)%%/if%%:</td>
+        <td width="65%" valign="middle"><input type="text" name="direccion" class="fieldform"></td>
+      </tr>
+      %%/if%% %%if(chk_telefonos)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">Teléfono %%if(chk_form_required_telefonos)%%(*)%%/if%%:</td>
+        <td width="65%" valign="middle"><input type="text" name="telefonos" class="fieldform"></td>
+      </tr>
+      %%/if%%
+      %%if(chk_tipo_de_consulta)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">Tipo de Consulta %%if(chk_form_required_tipo_de_consulta)%%(*)%%/if%%:</td>
+        <td align="left" valign="top" width="65%">
+          <select name="tipo_de_consulta" class="fieldform">
+            <option value="">-- Selecciona --</option>
+            %%if(tipo1)%%<option value="%%valor_tip1%%">%%tipo1%%</option>%%/if%%
+            %%if(tipo2)%%<option value="%%valor_tip2%%">%%tipo2%%</option>%%/if%%
+            %%if(tipo3)%%<option value="%%valor_tip3%%">%%tipo3%%</option>%%/if%%
+            %%if(tipo4)%%<option value="%%valor_tip4%%">%%tipo4%%</option>%%/if%%
+            %%if(tipo5)%%<option value="%%valor_tip5%%">%%tipo5%%</option>%%/if%%
+            %%if(tipo6)%%<option value="%%valor_tip6%%">%%tipo6%%</option>%%/if%%
+            %%if(tipo7)%%<option value="%%valor_tip7%%">%%tipo7%%</option>%%/if%%
+            %%if(tipo8)%%<option value="%%valor_tip8%%">%%tipo8%%</option>%%/if%%
+            %%if(tipo9)%%<option value="%%valor_tip9%%">%%tipo9%%</option>%%/if%%
+            %%if(tipo10)%%<option value="%%valor_tip10%%">%%tipo10%%</option>%%/if%%
+          </select>
+        </td>
+      </tr>
+      %%/if%%
+      %%if(chk_comentarios)%%
+      <tr>
+        <td width="35%" align="right" valign="top">Comentarios %%if(chk_form_required_comentarios)%%(*)%%/if%%:</td>
+        <td width="65%" valign="middle"><textarea name="comentarios" class="fieldform" rows="8" cols="50"></textarea></td>
+      </tr>
+      %%/if%%
+      %%if(nombre1)%%
+      <tr>
+        <td width="35%" align="right" valign="top">%%nombre1%%:</td>
+        <td width="65%" valign="middle">%%if(cmb_tipo1)%%
+          <textarea name="%%nombre1%%" class="fieldform" rows="8" cols="50"></textarea>
+          %%/if%% %%nif(cmb_tipo1)%%
+          <input type="text" name="%%nombre1%%" class="fieldform">
+        %%/nif%%</td>
+      </tr>
+      %%/if%%
+      %%if(nombre2)%%
+      <tr>
+        <td width="35%" align="right" valign="top">%%nombre2%%:</td>
+        <td width="65%" valign="middle">%%if(cmb_tipo2)%%
+          <textarea name="%%nombre2%%" class="fieldform" rows="8" cols="50"></textarea>
+          %%/if%% %%nif(cmb_tipo2)%%
+          <input type="text" name="%%nombre2%%" class="fieldform">
+        %%/nif%%</td>
+      </tr>
+      %%/if%% %%if(nombre3)%%
+      <tr>
+        <td width="35%" align="right" valign="top">%%nombre3%%:</td>
+        <td width="65%" valign="middle">%%if(cmb_tipo3)%%
+          <textarea name="%%nombre3%%"  class="fieldform" rows="8" cols="50"></textarea>
+          %%/if%% %%nif(cmb_tipo3)%%
+          <input type="text" name="%%nombre3%%" class="fieldform">
+        %%/nif%%</td>
+      </tr>
+      %%/if%% %%if(nombre4)%%
+      <tr>
+        <td width="35%" align="right" valign="top">%%nombre4%%:</td>
+        <td width="65%" valign="middle">%%if(cmb_tipo4)%%
+          <textarea name="%%nombre4%%"  class="fieldform" rows="8" cols="50"></textarea>
+          %%/if%% %%nif(cmb_tipo4)%%
+          <input type="text" name="%%nombre4%%" class="fieldform">
+        %%/nif%%</td>
+      </tr>
+      %%/if%% %%if(nombre5)%%
+      <tr>
+        <td width="35%" align="right" valign="top">%%nombre5%%:</td>
+        <td width="65%" valign="middle">%%if(cmb_tipo5)%%
+          <textarea name="%%nombre5%%"  class="fieldform" rows="8" cols="50"></textarea>
+          %%/if%% %%nif(cmb_tipo5)%%
+          <input type="text" name="%%nombre5%%" class="fieldform">
+        %%/nif%% </td>
+      </tr>
+      %%/if%%
+      %%if(intro_archivo)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">%%intro_archivo%%:</td>
+        <td width="65%" valign="middle"><input type="file" name="archivo" class="field"></td>
+      </tr>
+      %%/if%%
+      %%macro(macro_combobox.html)%%
+      %%if(chk_form_captcha_enable)%%
+      <tr>
+        <td width="35%" align="right" valign="middle">Ingrese el código de validación (*):</td>
+        <td width="65%" align="left" valign="middle">
+          <table border="0">
+            <tr>
+              <td><input type="text" name="_captcha_form" class="campo2"> </td>
+              <td style="padding:5px;">
+              <img src="/cgi-bin/prontus_captcha.cgi?_type=form" width="80" height="35" style="border:1px solid #bbbbbb;" alt=""></td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      %%/if%%
+      <tr>
+        <td align="center" valign="middle" width="35%">&nbsp;</td>
+        <td align="left" valign="middle" width="65%"><div class="notas">Los campos indicados con (*) son obligatorios</div></td>
+      </tr>
+      <tr>
+        <td align="center" valign="middle" width="35%">&nbsp;</td>
+        <td align="left" valign="middle" width="65%">
+            <div class="link-boto">
+                <span><a href="#" onclick="enviaForm();">Enviar</a></span>
+            </div>
+        </td>
+      </tr>
+      <tr>
+        <td align="center" valign="middle" width="35%">&nbsp;</td>
+        <td align="right" valign="middle" width="65%">&nbsp;</td>
+      </tr>
+    </table>
+  </form>
+</div>
+<script>
+    var validator = new Validador('formProntus','one','#FDF8C1');
+    %%if(chk_form_required_nombres)%%
+    validator.addconstraint('nombres','obligatorio','','El campo Nombres es obligatorio.');
+    validator.addconstraint('nombres','texto','','El campo Nombre contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_required_apellidos)%%
+    validator.addconstraint('apellidos','obligatorio','','El campo Apellidos es obligatorio.');
+    validator.addconstraint('apellidos','texto','','El campo Apellidos contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_required_rut)%%
+    validator.addconstraint('rut','obligatorio','','El campo RUT es obligatorio.');
+    validator.addconstraint('rut','rut','','El campo RUT no es válido.');
+    %%/if%%
+
+    %%if(chk_form_required_email)%%
+    validator.addconstraint('email','obligatorio','','El campo correo electrónico es obligatorio.');
+    validator.addconstraint('email','email','','El campo correo electrónico no es válido.');
+    %%/if%%
+
+    %%if(chk_form_required_direccion)%%
+    validator.addconstraint('direccion','obligatorio','','El campo Dirección es obligatorio.');
+    validator.addconstraint('direccion','texto','','El campo Dirección contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_required_telefonos)%%
+    validator.addconstraint('telefonos','obligatorio','','El campo Teléfono es obligatorio.');
+    validator.addconstraint('telefonos','regex',new RegExp(/^[0-9\-\(\) ]+$/),'El campo Teléfono contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_required_tipo_de_consulta)%%
+    validator.addconstraint('tipo_de_consulta','obligatorio','','El campo Tipo de Consulta es obligatorio.');
+    validator.addconstraint('tipo_de_consulta','texto','','Debes seleccionar el tipo de consulta.');
+    %%/if%%
+
+    %%if(chk_form_required_comentarios)%%
+    validator.addconstraint('comentarios','obligatorio','','El campo Comentarios es obligatorio.');
+    validator.addconstraint('comentarios','texto','','El campo Comentarios contiene caracteres no permitidos.');
+    %%/if%%
+
+    %%if(chk_form_captcha_enable)%%
+    validator.addconstraint('_captcha_form','obligatorio','','El campo Código de validación es obligatorio.');
+    %%/if%%
+
+    function enviaForm() {
+        var formObject = document.getElementById('formProntus');
+        if (validator.validar()) {
+            if (confirm('¿Está seguro que desea enviar los datos?')) {
+                formObject.submit();
+            }
+        }
+        return false;
+    }
+</script>

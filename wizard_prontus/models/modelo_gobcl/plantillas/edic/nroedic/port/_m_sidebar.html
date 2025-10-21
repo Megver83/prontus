@@ -1,0 +1,59 @@
+<!--#set var="MULTIMEDIA" value="0" -->
+%%loop1(Multimedia, fid_link)%%
+%%if(_fid eq fid_link)%%
+%%if(_loopcounter > 0)%%
+<!--#set var="MULTIMEDIA" value="1" -->
+%%/if%%
+%%/if%%
+%%/loop%%
+
+<!--#set var="TIMELINE" value="0" -->
+%%loop2(Timeline, fid_link)%%
+%%if(_fid eq fid_link)%%
+%%if(_loopcounter > 0)%%
+<!--#set var="TIMELINE" value="1" -->
+%%/if%%
+%%/if%%
+%%/loop%%
+<div id="sidebar">
+    <!--#if expr="$MULTIMEDIA = 1" -->
+    <div class="bannercont">
+        <img src="/%%_prontus_id%%/imag/h2-multimedia2.png" width="320" height="62">
+        <span class="bantitu">Multimedia</span>
+    </div>
+    <div class="stream">
+        %%loop1(Multimedia)%%
+        %%if(_fid eq fid_link)%%
+        <div class="post tarjeta">
+            <iframe width="500" height="375" src="%%link%%" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            <div class="texto">
+                <span class="icono">%%_txt_titular.raw%%</span>
+                <h4 class="title"><a target="%%cmb_target%%" href="%%link%%">%%texto_link%%</a></h4>
+            </div>
+            <div class="clearfix"></div>
+        </div>
+        %%/if%%
+        %%/loop%%
+    </div>
+    <!--#endif -->
+
+    <!--#if expr="$TIMELINE = 1" -->
+    <div class="bannercont">
+        <img src="/%%_prontus_id%%/imag/h2-multimedia2.png" width="320" height="62">
+        <span class="bantitu">Redes Sociales</span>
+    </div>
+    <div class="stream graficas">
+        %%loop2(Timeline)%%
+        %%if(_fid eq fid_link)%%
+        %%if(_loopcounter = 1 )%%
+        <!-- twitter -->
+        <div style="margin-bottom:15px;clear:both;">
+            <a class="twitter-timeline" data-height="350" href="%%link%%">%%texto_link%%</a>
+        </div>
+        %%/if%%
+        %%/if%%
+        %%/loop%%
+    </div>
+    <!--#endif -->
+</div>
+<div class="clearfix"></div>

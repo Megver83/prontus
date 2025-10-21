@@ -1,0 +1,258 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+23/01/2024 - 13:48:29	INICIANDO PROCESO DE REGENERACION DE BD<br>
+En proceso. Tablas de  eliminadas.<br>
+Tabla 'art' creada OK<br>
+Tabla 'tagsart' creada OK<br>
+Tabla 'multitag_art_s' creada OK<br>
+Tabla 'multitag_art_t' creada OK<br>
+Tabla 'multitag_art_st' creada OK<br>
+- - Repoblando las tablas<br>
+----------------------------------------------------------------------<br>
+Procesando artics de [20180420/xml]
+23/01/2024 - 13:48:31	Procesando artics de [20180420/xml]<br>
+----------------------------------------------------------------------<br>
+23/01/2024 - 13:48:31	PROCESO FINALIZADO<br>
+----------------------------------------------------------------------<br>
+"Total Archivos Procesados: 3
+Ingresados OK: 3<br>
+23/01/2024 - 13:48:31	Operación finalizada<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+finishLoading json[{"msg":"Regeneración de tablas de Artículos terminada.","status":1,"total":0}]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+04/03/2024 - 12:35:46	INICIANDO PROCESO DE REGENERACION DE BD<br>
+En proceso. Tablas de  eliminadas.<br>
+Tabla 'art' creada OK<br>
+Tabla 'tagsart' creada OK<br>
+Tabla 'multitag_art_s' creada OK<br>
+Tabla 'multitag_art_t' creada OK<br>
+Tabla 'multitag_art_st' creada OK<br>
+- - Repoblando las tablas<br>
+----------------------------------------------------------------------<br>
+Procesando artics de [20180420/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20180420/xml]<br>
+Procesando artics de [20230103/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230103/xml]<br>
+Procesando artics de [20230116/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230116/xml]<br>
+Procesando artics de [20230203/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230203/xml]<br>
+Procesando artics de [20230213/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230213/xml]<br>
+Procesando artics de [20230227/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230227/xml]<br>
+Procesando artics de [20230306/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230306/xml]<br>
+Procesando artics de [20230327/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230327/xml]<br>
+Procesando artics de [20230411/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230411/xml]<br>
+Procesando artics de [20230424/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230424/xml]<br>
+Procesando artics de [20230508/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230508/xml]<br>
+Procesando artics de [20230524/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230524/xml]<br>
+Procesando artics de [20230526/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230526/xml]<br>
+Procesando artics de [20230605/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230605/xml]<br>
+Procesando artics de [20230619/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230619/xml]<br>
+Procesando artics de [20230706/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230706/xml]<br>
+Procesando artics de [20230710/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230710/xml]<br>
+Procesando artics de [20230724/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230724/xml]<br>
+Procesando artics de [20230804/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230804/xml]<br>
+Procesando artics de [20230818/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230818/xml]<br>
+Procesando artics de [20230822/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230822/xml]<br>
+Procesando artics de [20230901/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230901/xml]<br>
+Procesando artics de [20230911/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230911/xml]<br>
+Procesando artics de [20230925/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20230925/xml]<br>
+Procesando artics de [20231012/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20231012/xml]<br>
+Procesando artics de [20231023/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20231023/xml]<br>
+Procesando artics de [20231106/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20231106/xml]<br>
+Procesando artics de [20231113/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20231113/xml]<br>
+Procesando artics de [20231130/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20231130/xml]<br>
+Procesando artics de [20231204/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20231204/xml]<br>
+Procesando artics de [20231218/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20231218/xml]<br>
+Procesando artics de [20240102/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240102/xml]<br>
+Procesando artics de [20240105/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240105/xml]<br>
+Procesando artics de [20240119/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240119/xml]<br>
+Procesando artics de [20240124/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240124/xml]<br>
+Procesando artics de [20240125/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240125/xml]<br>
+Procesando artics de [20240126/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240126/xml]<br>
+Procesando artics de [20240129/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240129/xml]<br>
+Procesando artics de [20240130/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240130/xml]<br>
+Procesando artics de [20240131/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240131/xml]<br>
+Procesando artics de [20240202/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240202/xml]<br>
+Procesando artics de [20240205/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240205/xml]<br>
+Procesando artics de [20240206/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240206/xml]<br>
+Procesando artics de [20240207/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240207/xml]<br>
+Procesando artics de [20240208/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240208/xml]<br>
+Procesando artics de [20240212/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240212/xml]<br>
+Procesando artics de [20240213/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240213/xml]<br>
+Procesando artics de [20240214/xml]
+04/03/2024 - 12:35:47	Procesando artics de [20240214/xml]<br>
+Procesando artics de [20240215/xml]
+04/03/2024 - 12:35:48	Procesando artics de [20240215/xml]<br>
+----------------------------------------------------------------------<br>
+04/03/2024 - 12:35:48	PROCESO FINALIZADO<br>
+----------------------------------------------------------------------<br>
+"Total Archivos Procesados: 145
+Ingresados OK: 145<br>
+04/03/2024 - 12:35:48	Operación finalizada<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+finishLoading json[{"msg":"Regeneración de tablas de Artículos terminada.","status":1,"total":0}]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+04/03/2024 - 16:38:29	INICIANDO PROCESO DE REGENERACION DE BD<br>
+En proceso. Tablas de  eliminadas.<br>
+Tabla 'art' creada OK<br>
+Tabla 'tagsart' creada OK<br>
+Tabla 'multitag_art_s' creada OK<br>
+Tabla 'multitag_art_t' creada OK<br>
+Tabla 'multitag_art_st' creada OK<br>
+- - Repoblando las tablas<br>
+----------------------------------------------------------------------<br>
+Procesando artics de [20180420/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20180420/xml]<br>
+Procesando artics de [20230103/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230103/xml]<br>
+Procesando artics de [20230116/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230116/xml]<br>
+Procesando artics de [20230203/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230203/xml]<br>
+Procesando artics de [20230213/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230213/xml]<br>
+Procesando artics de [20230227/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230227/xml]<br>
+Procesando artics de [20230306/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230306/xml]<br>
+Procesando artics de [20230327/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230327/xml]<br>
+Procesando artics de [20230411/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230411/xml]<br>
+Procesando artics de [20230424/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230424/xml]<br>
+Procesando artics de [20230508/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230508/xml]<br>
+Procesando artics de [20230524/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230524/xml]<br>
+Procesando artics de [20230526/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230526/xml]<br>
+Procesando artics de [20230605/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230605/xml]<br>
+Procesando artics de [20230619/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230619/xml]<br>
+Procesando artics de [20230706/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230706/xml]<br>
+Procesando artics de [20230710/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230710/xml]<br>
+Procesando artics de [20230724/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230724/xml]<br>
+Procesando artics de [20230804/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230804/xml]<br>
+Procesando artics de [20230818/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230818/xml]<br>
+Procesando artics de [20230822/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230822/xml]<br>
+Procesando artics de [20230901/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230901/xml]<br>
+Procesando artics de [20230911/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230911/xml]<br>
+Procesando artics de [20230925/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20230925/xml]<br>
+Procesando artics de [20231012/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20231012/xml]<br>
+Procesando artics de [20231023/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20231023/xml]<br>
+Procesando artics de [20231106/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20231106/xml]<br>
+Procesando artics de [20231113/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20231113/xml]<br>
+Procesando artics de [20231130/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20231130/xml]<br>
+Procesando artics de [20231204/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20231204/xml]<br>
+Procesando artics de [20231218/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20231218/xml]<br>
+Procesando artics de [20240102/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240102/xml]<br>
+Procesando artics de [20240105/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240105/xml]<br>
+Procesando artics de [20240119/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240119/xml]<br>
+Procesando artics de [20240124/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240124/xml]<br>
+Procesando artics de [20240125/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240125/xml]<br>
+Procesando artics de [20240126/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240126/xml]<br>
+Procesando artics de [20240129/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240129/xml]<br>
+Procesando artics de [20240130/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240130/xml]<br>
+Procesando artics de [20240131/xml]
+04/03/2024 - 16:38:30	Procesando artics de [20240131/xml]<br>
+Procesando artics de [20240202/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240202/xml]<br>
+Procesando artics de [20240205/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240205/xml]<br>
+Procesando artics de [20240206/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240206/xml]<br>
+Procesando artics de [20240207/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240207/xml]<br>
+Procesando artics de [20240208/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240208/xml]<br>
+Procesando artics de [20240212/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240212/xml]<br>
+Procesando artics de [20240213/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240213/xml]<br>
+Procesando artics de [20240214/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240214/xml]<br>
+Procesando artics de [20240215/xml]
+04/03/2024 - 16:38:31	Procesando artics de [20240215/xml]<br>
+----------------------------------------------------------------------<br>
+04/03/2024 - 16:38:31	PROCESO FINALIZADO<br>
+----------------------------------------------------------------------<br>
+"Total Archivos Procesados: 145
+Ingresados OK: 145<br>
+04/03/2024 - 16:38:31	Operación finalizada<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+finishLoading json[{"msg":"Regeneración de tablas de Artículos terminada.","status":1,"total":0}]

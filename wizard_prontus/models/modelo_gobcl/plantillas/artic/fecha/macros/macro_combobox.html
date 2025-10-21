@@ -1,0 +1,98 @@
+<!-- CAMPOS COMBOBOX -->
+%%if(combobox1_1)%%
+    <div class="form-group">
+        <label>%%combobox1_1%% %%if(chk_form_required_combobox1_1)%%<strong>(*)</strong>%%/if%%:</label>
+        <select name="%%valor_combobox1_1%%" class="form-control">
+            <option value="">-- Seleccione una Opción --</option>
+            %%if(opcion1_1)%%<option value="%%valor1_1%%">%%opcion1_1%%</option>%%/if%%
+            %%if(opcion1_2)%%<option value="%%valor1_2%%">%%opcion1_2%%</option>%%/if%%
+            %%if(opcion1_3)%%<option value="%%valor1_3%%">%%opcion1_3%%</option>%%/if%%
+            %%if(opcion1_4)%%<option value="%%valor1_4%%">%%opcion1_4%%</option>%%/if%%
+            %%if(opcion1_5)%%<option value="%%valor1_5%%">%%opcion1_5%%</option>%%/if%%
+            %%if(opcion1_6)%%<option value="%%valor1_6%%">%%opcion1_6%%</option>%%/if%%
+            %%if(opcion1_7)%%<option value="%%valor1_7%%">%%opcion1_7%%</option>%%/if%%
+            %%if(opcion1_8)%%<option value="%%valor1_8%%">%%opcion1_8%%</option>%%/if%%
+            %%if(opcion1_9)%%<option value="%%valor1_9%%">%%opcion1_9%%</option>%%/if%%
+            %%if(opcion1_10)%%<option value="%%valor1_10%%">%%opcion1_10%%</option>%%/if%%
+        </select>
+    </div>
+%%/if%%
+%%if(combobox2_1)%%
+    <div class="form-group">
+        <label>%%combobox2_1%% %%if(chk_form_required_combobox2_1)%%<strong>(*)</strong>%%/if%%:</label>
+        <select name="%%valor_combobox2_1%%" class="form-control">
+            <option value="">-- Seleccione una Opción --</option>
+            %%if(opcion2_1)%%<option value="%%valor2_1%%">%%opcion2_1%%</option>%%/if%%
+            %%if(opcion2_2)%%<option value="%%valor2_2%%">%%opcion2_2%%</option>%%/if%%
+            %%if(opcion2_3)%%<option value="%%valor2_3%%">%%opcion2_3%%</option>%%/if%%
+            %%if(opcion2_4)%%<option value="%%valor2_4%%">%%opcion2_4%%</option>%%/if%%
+            %%if(opcion2_5)%%<option value="%%valor2_5%%">%%opcion2_5%%</option>%%/if%%
+            %%if(opcion2_6)%%<option value="%%valor2_6%%">%%opcion2_6%%</option>%%/if%%
+            %%if(opcion2_7)%%<option value="%%valor2_7%%">%%opcion2_7%%</option>%%/if%%
+            %%if(opcion2_8)%%<option value="%%valor2_8%%">%%opcion2_8%%</option>%%/if%%
+            %%if(opcion2_9)%%<option value="%%valor2_9%%">%%opcion2_9%%</option>%%/if%%
+            %%if(opcion2_10)%%<option value="%%valor2_10%%">%%opcion2_10%%</option>%%/if%%
+        </select>
+    </div>
+%%/if%%
+%%if(combobox3_1)%%
+    <div class="form-group">
+        <label>%%combobox3_1%% %%if(chk_form_required_combobox3_1)%%<strong>(*)</strong>%%/if%%:</label>
+        <select name="%%valor_combobox3_1%%" class="form-control">
+            <option value="">-- Seleccione una Opción --</option>
+            %%if(opcion3_1)%%<option value="%%valor3_1%%">%%opcion3_1%%</option>%%/if%%
+            %%if(opcion3_2)%%<option value="%%valor3_2%%">%%opcion3_2%%</option>%%/if%%
+            %%if(opcion3_3)%%<option value="%%valor3_3%%">%%opcion3_3%%</option>%%/if%%
+            %%if(opcion3_4)%%<option value="%%valor3_4%%">%%opcion3_4%%</option>%%/if%%
+            %%if(opcion3_5)%%<option value="%%valor3_5%%">%%opcion3_5%%</option>%%/if%%
+            %%if(opcion3_6)%%<option value="%%valor3_6%%">%%opcion3_6%%</option>%%/if%%
+            %%if(opcion3_7)%%<option value="%%valor3_7%%">%%opcion3_7%%</option>%%/if%%
+            %%if(opcion3_8)%%<option value="%%valor3_8%%">%%opcion3_8%%</option>%%/if%%
+            %%if(opcion3_9)%%<option value="%%valor3_9%%">%%opcion3_9%%</option>%%/if%%
+            %%if(opcion3_10)%%<option value="%%valor3_10%%">%%opcion3_10%%</option>%%/if%%
+        </select>
+    </div>
+%%/if%%
+<!-- FIN CAMPOS COMBOBOX -->
+
+<!-- DATOS VARIABLES -->
+%%if(nombre1)%%
+    <div class="form-group">
+        <label>%%nombre1%% %%if(chk_required_nombre1)%%<strong>(*)</strong>%%/if%%:</label>
+        %%nif(cmb_tipo1)%%<input id="%%valor1%%" type="text" name="%%valor1%%" size="50" class="form-control" />%%/nif%%
+        %%if(cmb_tipo1)%%<textarea id="%%valor1%%" name="%%valor1%%"  wrap="VIRTUAL" style="height: 120px;" class="form-control"></textarea>%%/if%%
+    </div>
+%%/if%%
+
+%%if(nombre2)%%
+    <div class="form-group">
+        <label>%%nombre2%% %%if(chk_required_nombre2)%%<strong>(*)</strong>%%/if%%:</label>
+        %%nif(cmb_tipo2)%%<input id="%%valor2%%" type="text" name="%%valor2%%" size="50" class="form-control" />%%/nif%%
+        %%if(cmb_tipo2)%%<textarea id="%%valor2%%" name="%%valor2%%"  wrap="VIRTUAL" style="height: 120px;" class="form-control"></textarea>%%/if%%
+    </div>
+%%/if%%
+
+%%if(nombre3)%%
+    <div class="form-group">
+        <label>%%nombre3%% %%if(chk_required_nombre3)%%<strong>(*)</strong>%%/if%%:</label>
+          %%nif(cmb_tipo3)%%<input id="%%valor3%%" type="text" name="%%valor3%%" size="50" class="form-control" />%%/nif%%
+          %%if(cmb_tipo3)%%<textarea id="%%valor3%%" name="%%valor3%%"  wrap="VIRTUAL" style="height: 120px;" class="form-control"></textarea>%%/if%%
+    </div>
+%%/if%%
+
+%%if(nombre4)%%
+    <div class="form-group">
+        <label>%%nombre4%% %%if(chk_required_nombre4)%%<strong>(*)</strong>%%/if%%:</label>
+          %%nif(cmb_tipo4)%%<input id="%%valor4%%" type="text" name="%%valor4%%" size="50" class="form-control" />%%/nif%%
+          %%if(cmb_tipo4)%%<textarea id="%%valor4%%" name="%%valor4%%"  wrap="VIRTUAL" style="height: 120px;" class="form-control"></textarea>%%/if%%
+    </div>
+%%/if%%
+
+%%if(nombre5)%%
+    <div class="form-group">
+        <label>%%nombre5%% %%if(chk_required_nombre5)%%<strong>(*)</strong>%%/if%%:</label>
+          %%nif(cmb_tipo5)%%<input id="%%valor5%%" type="text" name="%%valor5%%" size="50" class="form-control" />%%/nif%%
+          %%if(cmb_tipo5)%%<textarea id="%%valor5%%" name="%%valor5%%"  wrap="VIRTUAL" style="height: 120px;" class="form-control"></textarea>%%/if%%
+    </div>
+%%/if%%
+<!-- FIN DATOS VARIABLES -->

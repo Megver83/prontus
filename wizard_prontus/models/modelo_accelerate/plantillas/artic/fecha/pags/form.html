@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+   <head>
+      %%macro(head_tags.html)%%
+      <link rel="stylesheet" id="accelerate_style-css"  href="/%%_prontus_id%%/css/everest-forms.css?ver=1.2.4" type="text/css" media="all">
+      <link rel="stylesheet" id="accelerate_style-css2"  href="/%%_prontus_id%%/css/style.css?ver=1" type="text/css" media="all">
+      <link rel="stylesheet" id="accelerate-fontawesome-css"  href="/%%_prontus_id%%/css/font-awesome.css?ver=4.7.0" type="text/css" media="all"/>
+
+      <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts_art.html" -->
+      <script>
+        $( document ).ready(function() {
+            var maxHeight = $('.entry-content').height();
+            $('#google-maps').height(maxHeight);
+            $('#google-maps').css("height", maxHeight);
+        });
+      </script>
+
+   </head>
+   <body data-rsssl=1 class="home everest-forms-no-js better-responsive-menu">
+
+    <div id="page" class="hfeed site">
+
+    <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+
+      <div id="main" class="clearfix">
+        <div class="inner-wrap clearfix">
+            <div id="primary">
+              <div id="content" class="clearfix">
+                  <article id="post-154" class="post-154 page type-page status-publish hentry">
+                        <h1 class="entry-title">%%_txt_titular.raw%%</h1>
+                    <div class="entry-content clearfix">
+                        %%_txt_bajada%%
+                        <div class="everest-forms">
+                          <div class="evf-container  default" id="evf-260">
+                              <form id="formProntus" name="formProntus" action="/cgi-bin/prontus_form.cgi" method="post" enctype="multipart/form-data">
+                                <input type="hidden" name="_ts" value="%%_ts%%">
+                                <input type="hidden" name="_file" value="%%_file%%">
+                                <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                <div class="evf-field-container">
+                                    <input type="hidden" id="_wpnonce" name="_wpnonce" value="df44175621"><input type="hidden" name="_wp_http_referer" value="/accelerate/contact/">
+                                    <div class="evf-frontend-row" data-row="row_1">
+                                      <div class="evf-frontend-grid evf-grid-1" data-grid="grid_1">
+
+                                        %%macro(form_datos.html)%%
+                                        %%macro(form_datos_variables.html)%%
+                                        %%macro(form_combobox.html)%%
+
+                                          %%if(chk_form_captcha_enable)%%
+                                          <div class="item-capcha">
+                                              <label class="col-xs-12 col-sm-4 col-md-4 col-lg-4 control-label">Ingrese el código de validación:</label>
+                                              <div class="variable aleft col-xs-12 col-sm-8 col-md-8 col-lg-8">
+                                                  <div class="g-recaptcha" data-sitekey=""></div>
+                                                  <div class="separa"></div>
+                                              </div>
+                                          </div>
+                                          %%/if%%
+                                      </div>
+                                    </div>
+                                </div>
+                                <div class="evf-submit-container" ><input type="hidden" name="everest_forms[id]" value="260">
+                                    <button type="button" class="evf-submit " onclick="enviaForm();">Enviar</button>
+                                </div>
+                              </form>
+                          </div>
+                        </div>
+                    </div>
+                  </article>
+              </div>
+            </div>
+            <div id="secondary">
+              <aside id="text-5" class="widget widget_text">
+                  <h3 class="widget-title"><span>Ubicación Geográfica</span></h3>
+                  <div class="textwidget"><iframe id="google-maps" src="%%link%%"></iframe></div>
+              </aside>
+            </div>
+        </div>
+      </div>
+          <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+          %%macro(form_validate.html)%%
+      </div>
+ </body>
+</html>

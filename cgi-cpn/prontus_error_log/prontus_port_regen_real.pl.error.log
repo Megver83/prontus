@@ -1,0 +1,148 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+23/01/2024 - 13:48:32	INICIANDO PROCESO DE ACTUALIZACION DE PORTADAS<br>
+23/01/2024 - 13:48:32	No hay multiedición, solo se procesa edición [base].<br>
+23/01/2024 - 13:48:32	Procesando edición [base].<br>
+23/01/2024 - 13:48:32	         Regenerando portada [_m_footer.html].<br>
+[_m_footer.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_footer.html]
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+23/01/2024 - 13:48:32	         Regenerando portada [_m_header.html].<br>
+[_m_header.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_header.html]
+23/01/2024 - 13:48:32	         Regenerando portada [inicio.html].<br>
+[inicio.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/inicio.html]
+23/01/2024 - 13:48:32	PROCESO DE ACTUALIZACION DE PORTADAS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+port_regen_real_total_registers3port_regen_real_total_with_errors0Nro. de registros procesados: 3 Registros con Errores: 0<br>
+23/01/2024 - 13:48:32	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+24/01/2024 - 16:58:09	INICIANDO PROCESO DE ACTUALIZACION DE PORTADAS<br>
+24/01/2024 - 16:58:09	No hay multiedición, solo se procesa edición [base].<br>
+24/01/2024 - 16:58:09	Procesando edición [base].<br>
+24/01/2024 - 16:58:09	         Regenerando portada [_m_footer.html].<br>
+[_m_footer.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_footer.html]
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+24/01/2024 - 16:58:09	         Regenerando portada [_m_header.html].<br>
+[_m_header.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_header.html]
+24/01/2024 - 16:58:09	         Regenerando portada [inicio.html].<br>
+[inicio.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/inicio.html]
+[inicio.xml] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/rss/inicio.xml]
+[20240124165809]/home/desarrollo3/public_html/cgi-cpn/utils/prontus_urlf5_regen.pl coreantofagasta port >/dev/null 2>&1
+24/01/2024 - 16:58:09	PROCESO DE ACTUALIZACION DE PORTADAS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+port_regen_real_total_registers3port_regen_real_total_with_errors0Nro. de registros procesados: 3 Registros con Errores: 0<br>
+24/01/2024 - 16:58:09	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+24/01/2024 - 17:09:32	INICIANDO PROCESO DE ACTUALIZACION DE PORTADAS<br>
+24/01/2024 - 17:09:32	No hay multiedición, solo se procesa edición [base].<br>
+24/01/2024 - 17:09:32	Procesando edición [base].<br>
+24/01/2024 - 17:09:32	         Regenerando portada [_m_footer.html].<br>
+[_m_footer.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_footer.html]
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+24/01/2024 - 17:09:32	         Regenerando portada [_m_header.html].<br>
+[_m_header.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_header.html]
+24/01/2024 - 17:09:32	         Regenerando portada [inicio.html].<br>
+[inicio.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/inicio.html]
+[inicio.xml] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/rss/inicio.xml]
+24/01/2024 - 17:09:32	PROCESO DE ACTUALIZACION DE PORTADAS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+port_regen_real_total_registers3port_regen_real_total_with_errors0Nro. de registros procesados: 3 Registros con Errores: 0<br>
+24/01/2024 - 17:09:32	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+24/01/2024 - 17:15:07	INICIANDO PROCESO DE ACTUALIZACION DE PORTADAS<br>
+24/01/2024 - 17:15:07	No hay multiedición, solo se procesa edición [base].<br>
+24/01/2024 - 17:15:07	Procesando edición [base].<br>
+24/01/2024 - 17:15:07	         Regenerando portada [_m_footer.html].<br>
+[_m_footer.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_footer.html]
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+24/01/2024 - 17:15:07	         Regenerando portada [_m_header.html].<br>
+[_m_header.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_header.html]
+24/01/2024 - 17:15:07	         Regenerando portada [inicio.html].<br>
+[inicio.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/inicio.html]
+[inicio.xml] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/rss/inicio.xml]
+24/01/2024 - 17:15:07	PROCESO DE ACTUALIZACION DE PORTADAS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+port_regen_real_total_registers3port_regen_real_total_with_errors0Nro. de registros procesados: 3 Registros con Errores: 0<br>
+24/01/2024 - 17:15:07	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+24/01/2024 - 17:15:24	INICIANDO PROCESO DE ACTUALIZACION DE PORTADAS<br>
+24/01/2024 - 17:15:24	No hay multiedición, solo se procesa edición [base].<br>
+24/01/2024 - 17:15:24	Procesando edición [base].<br>
+24/01/2024 - 17:15:24	         Regenerando portada [_m_footer.html].<br>
+[_m_footer.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_footer.html]
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+24/01/2024 - 17:15:24	         Regenerando portada [_m_header.html].<br>
+[_m_header.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_header.html]
+24/01/2024 - 17:15:24	         Regenerando portada [inicio.html].<br>
+[inicio.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/inicio.html]
+[inicio.xml] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/rss/inicio.xml]
+24/01/2024 - 17:15:24	PROCESO DE ACTUALIZACION DE PORTADAS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+port_regen_real_total_registers3port_regen_real_total_with_errors0Nro. de registros procesados: 3 Registros con Errores: 0<br>
+24/01/2024 - 17:15:24	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+25/01/2024 - 17:51:48	INICIANDO PROCESO DE ACTUALIZACION DE PORTADAS<br>
+25/01/2024 - 17:51:48	No hay multiedición, solo se procesa edición [base].<br>
+25/01/2024 - 17:51:48	Procesando edición [base].<br>
+25/01/2024 - 17:51:48	         Regenerando portada [_m_footer.html].<br>
+[_m_footer.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_footer.html]
+read_file_bin: file not found [/home/desarrollo3/public_html/coreantofagasta/cpan/data4fids/multitag.json]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;2261
+25/01/2024 - 17:51:48	         Regenerando portada [_m_header.html].<br>
+[_m_header.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_header.html]
+25/01/2024 - 17:51:48	         Regenerando portada [_m_menu_secundario.html].<br>
+no_write[1] -> [/home/desarrollo3/public_html/coreantofagasta/site/edic/base/port/_m_menu_secundario.html] 
+25/01/2024 - 17:51:48	         Regenerando portada [inicio.html].<br>
+[inicio.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/inicio.html]
+[inicio.xml] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/rss/inicio.xml]
+25/01/2024 - 17:51:48	PROCESO DE ACTUALIZACION DE PORTADAS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+port_regen_real_total_registers4port_regen_real_total_with_errors0Nro. de registros procesados: 4 Registros con Errores: 0<br>
+25/01/2024 - 17:51:48	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+----------------------------------------------------------------------<br>
+31/01/2024 - 11:41:57	INICIANDO PROCESO DE ACTUALIZACION DE PORTADAS<br>
+31/01/2024 - 11:41:57	No hay multiedición, solo se procesa edición [base].<br>
+31/01/2024 - 11:41:57	Procesando edición [base].<br>
+31/01/2024 - 11:41:57	         Regenerando portada [_m_footer.html].<br>
+[_m_footer.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_footer.html]
+31/01/2024 - 11:41:57	         Regenerando portada [_m_header.html].<br>
+[_m_header.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_header.html]
+31/01/2024 - 11:41:57	         Regenerando portada [_m_menu_secundario.html].<br>
+[_m_menu_secundario.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_menu_secundario.html]
+31/01/2024 - 11:41:57	         Regenerando portada [_m_sidebar_provincias.html].<br>
+[_m_sidebar_provincias.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_sidebar_provincias.html]
+31/01/2024 - 11:41:57	         Regenerando portada [comision_sociedad_civil_y_participacion_ciudadana.html].<br>
+[comision_sociedad_civil_y_participacion_ciudadana.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/comision_sociedad_civil_y_participacion_ciudadana.html]
+31/01/2024 - 11:41:57	         Regenerando portada [inicio.html].<br>
+[inicio.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/inicio.html]
+[inicio.xml] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/rss/inicio.xml]
+31/01/2024 - 11:41:58	         Regenerando portada [sesiones.html].<br>
+[sesiones.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/sesiones.html]
+31/01/2024 - 11:41:58	PROCESO DE ACTUALIZACION DE PORTADAS FINALIZADO<br>
+----------------------------------------------------------------------<br>
+port_regen_real_total_registers7port_regen_real_total_with_errors0Nro. de registros procesados: 7 Registros con Errores: 0<br>
+31/01/2024 - 11:41:58	Operación finalizada.<br>
+----------------------------------------------------------------------<br>
+</pre><br>

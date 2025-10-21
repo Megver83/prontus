@@ -1,0 +1,351 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206171123]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206171123]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206171123]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206171123]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206171123]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_tags_ports.pl coreantofagasta 1/3/2 fid_persona >/dev/null 2>&1 &
+[20240206171123]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206171220]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206171220]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206171220]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206171220]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206171220]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_tags_ports.pl coreantofagasta 1 fid_persona >/dev/null 2>&1 &
+[20240206171220]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206171322]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206171322]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206171322]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206171322]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206171322]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_tags_ports.pl coreantofagasta 1 fid_persona >/dev/null 2>&1 &
+[20240206171322]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206171358]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206171358]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206171358]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206171358]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206171358]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_tags_ports.pl coreantofagasta 1 fid_persona >/dev/null 2>&1 &
+[20240206171358]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206172722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206172722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206172722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206172722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206172722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_tags_ports.pl coreantofagasta 1 fid_persona >/dev/null 2>&1 &
+[20240206172722]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+Configuración: Plantilla de Portada [sociedad-civil-y-participacion.html] no es válido, debe contener sólo caracteres alfanuméricos, incluido el underscore. Además, debe tener una extensión válida.
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240206173829]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124155005.html >/dev/null 2>&1 &
+[20240206173829]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124155005.xml >/dev/null 2>&1 &
+[20240206173829]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240206173829]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124155005 >/dev/null 2>&1 &
+Configuración: Plantilla de Portada [sociedad-civil-y-participacion.html] no es válido, debe contener sólo caracteres alfanuméricos, incluido el underscore. Además, debe tener una extensión válida.
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206173859]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206173859]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206173859]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206173859]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206173859]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240206174526]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124155005.html >/dev/null 2>&1 &
+[20240206174526]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124155005.xml >/dev/null 2>&1 &
+[20240206174526]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240206174526]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124155005 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206174948]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206174948]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206174948]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206174948]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206174949]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206175120]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206175120]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206175120]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206175120]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206175120]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206175133]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206175133]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206175133]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206175133]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206175133]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+condicion desconocida: link_instagram | link_facebook | link_x | link_tiktok, se cumple: 0
+[20240206175138]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/pags/20240129155832.html >/dev/null 2>&1 &
+[20240206175138]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240129/xml/20240129155832.xml >/dev/null 2>&1 &
+[20240206175138]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_persona/13/2/  >/dev/null 2>&1 &
+[20240206175138]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_persona/13/2/ >/dev/null 2>&1 &
+[20240206175138]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240129155832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240206180804]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240202/pags/20240202123600.html >/dev/null 2>&1 &
+[20240206180804]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240202/xml/20240202123600.xml >/dev/null 2>&1 &
+[20240206180804]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_efemeride/15//  >/dev/null 2>&1 &
+[20240206180804]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_efemeride/15// >/dev/null 2>&1 &
+[20240206180804]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240202123600 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240206180818]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240202/pags/20240202130933.html >/dev/null 2>&1 &
+[20240206180818]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240202/xml/20240202130933.xml >/dev/null 2>&1 &
+[20240206180818]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_efemeride/15//  >/dev/null 2>&1 &
+[20240206180818]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_efemeride/15// >/dev/null 2>&1 &
+[20240206180818]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240202130933 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/xml/20240206181323.xml]
+Artic;/home/desarrollo3/public_html/cgi-cpn/Artic.pm;2074
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240206181323]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/xml/20240206181323.xml >/dev/null 2>&1 &
+[20240206181323]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240206181323]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240206181323]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240206181323 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Cambio fecha de Publicación
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240206181357]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/pags/20240206181323.html >/dev/null 2>&1 &
+[20240206181357]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/xml/20240206181323.xml >/dev/null 2>&1 &
+[20240206181357]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240206181357]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240206181357]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240206181323 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240206182237]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/pags/20240206181323.html >/dev/null 2>&1 &
+[20240206182237]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/xml/20240206181323.xml >/dev/null 2>&1 &
+[20240206182237]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240206182237]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240206182237]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240206181323 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Cambio fecha de Publicación
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240206182255]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/pags/20240206181323.html >/dev/null 2>&1 &
+[20240206182255]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/xml/20240206181323.xml >/dev/null 2>&1 &
+[20240206182255]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240206182255]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240206182255]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240206181323 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Cambio fecha de Publicación
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240206182327]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/pags/20240206181323.html >/dev/null 2>&1 &
+[20240206182327]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/xml/20240206181323.xml >/dev/null 2>&1 &
+[20240206182327]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240206182327]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240206182327]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240206181323 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207133508]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/pags/20240206181323.html >/dev/null 2>&1 &
+[20240207133508]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/xml/20240206181323.xml >/dev/null 2>&1 &
+[20240207133508]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207133508]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207133508]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240206181323 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240206181323 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207134605]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/pags/20240206181323.html >/dev/null 2>&1 &
+[20240207134605]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240206/xml/20240206181323.xml >/dev/null 2>&1 &
+[20240207134605]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207134605]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207134605]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240206181323 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207134820.xml]
+Artic;/home/desarrollo3/public_html/cgi-cpn/Artic.pm;2074
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207134820]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207134820.xml >/dev/null 2>&1 &
+[20240207134820]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207134820]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207134820]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207134820 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Cambio fecha de Publicación
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207134943]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207134820.html >/dev/null 2>&1 &
+[20240207134943]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207134820.xml >/dev/null 2>&1 &
+[20240207134943]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207134943]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207134943]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207134820 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207135709]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207134820.html >/dev/null 2>&1 &
+[20240207135709]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207134820.xml >/dev/null 2>&1 &
+[20240207135709]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207135709]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207135709]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207134820 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207134820 (Plenario Ordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207141629]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207134820.html >/dev/null 2>&1 &
+[20240207141629]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207134820.xml >/dev/null 2>&1 &
+[20240207141629]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207141629]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207141629]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207134820 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml]
+Artic;/home/desarrollo3/public_html/cgi-cpn/Artic.pm;2074
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207142051]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240207142051]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207142051]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207142051]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207144023]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207142051.html >/dev/null 2>&1 &
+[20240207144023]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240207144023]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207144023]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207144023]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240207162854]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207142051.html >/dev/null 2>&1 &
+[20240207162854]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240207162854]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240207162854]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240207162854]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Died at /home/desarrollo3/public_html/cgi-cpn/Artic.pm line 3004.
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Died at /home/desarrollo3/public_html/cgi-cpn/Artic.pm line 3004.
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240208124713]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207142051.html >/dev/null 2>&1 &
+[20240208124714]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240208124714]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240208124714]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240208124714]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240208125004]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207142051.html >/dev/null 2>&1 &
+[20240208125004]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240208125004]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240208125004]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240208125004]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240208125146]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207142051.html >/dev/null 2>&1 &
+[20240208125146]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240208125146]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240208125146]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240208125146]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240208125353]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207142051.html >/dev/null 2>&1 &
+[20240208125353]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240208125353]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240208125353]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240208125353]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240208131059]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207142051.html >/dev/null 2>&1 &
+[20240208131059]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240208131059]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240208131059]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240208131059]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240207142051 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240208133728]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/pags/20240207142051.html >/dev/null 2>&1 &
+[20240208133728]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240207/xml/20240207142051.xml >/dev/null 2>&1 &
+[20240208133728]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240208133728]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240208133728]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240207142051 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240208/xml/20240208150902.xml]
+Artic;/home/desarrollo3/public_html/cgi-cpn/Artic.pm;2074
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html]
+lib_prontus;/home/desarrollo3/public_html/cgi-cpn/lib_prontus.pm;418
+Plantilla de artículo vacia o no existe, el art. 20240208150902 (Plenario Extraordinario) se creó en blanco. Archivo de plantilla con problemas [agenda.html] 
+ fullpath_plt[/home/desarrollo3/public_html/coreantofagasta/plantillas/artic/fecha/pags/agenda.html][20240208150902]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240208/xml/20240208150902.xml >/dev/null 2>&1 &
+[20240208150902]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_agenda/14/5/2  >/dev/null 2>&1 &
+[20240208150902]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_agenda/14/5/2 >/dev/null 2>&1 &
+[20240208150902]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240208150902 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240209165846]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124154210.html >/dev/null 2>&1 &
+[20240209165846]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124154210.xml >/dev/null 2>&1 &
+[20240209165846]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240209165846]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124154210 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240209170610]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124155259.html >/dev/null 2>&1 &
+[20240209170610]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124155259.xml >/dev/null 2>&1 &
+[20240209170610]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240209170610]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124155259 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240209170658]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124155355.html >/dev/null 2>&1 &
+[20240209170658]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124155355.xml >/dev/null 2>&1 &
+[20240209170658]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240209170658]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124155355 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240209170720]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124155421.html >/dev/null 2>&1 &
+[20240209170720]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124155421.xml >/dev/null 2>&1 &
+[20240209170720]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240209170720]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124155421 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240212100248]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124160437.html >/dev/null 2>&1 &
+[20240212100248]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124160437.xml >/dev/null 2>&1 &
+[20240212100248]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240212100248]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124160437 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+read_file: file not found [/home/desarrollo3/public_html/coreantofagasta/site/artic/20240212/xml/20240212100415.xml]
+Artic;/home/desarrollo3/public_html/cgi-cpn/Artic.pm;2074
+[_m_header.html] [/home/desarrollo3/public_html/coreantofagasta/plantillas/edic/nroedic/port/_m_header.html]
+[20240212100415]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240212/xml/20240212100415.xml >/dev/null 2>&1 &
+[20240212100415]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240212100415 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[taxport2process]Hubo cambio de alta
+[20240212100426]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240212/pags/20240212100415.html >/dev/null 2>&1 &
+[20240212100426]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240212/xml/20240212100415.xml >/dev/null 2>&1 &
+[20240212100426]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240212100426]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240212100415 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240212100444]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124160437.html >/dev/null 2>&1 &
+[20240212100444]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124160437.xml >/dev/null 2>&1 &
+[20240212100444]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240212100444]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124160437 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240212100528]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/pags/20240124160531.html >/dev/null 2>&1 &
+[20240212100528]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20240124/xml/20240124160531.xml >/dev/null 2>&1 &
+[20240212100528]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_link/// >/dev/null 2>&1 &
+[20240212100528]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20240124160531 >/dev/null 2>&1 &

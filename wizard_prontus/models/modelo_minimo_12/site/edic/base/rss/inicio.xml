@@ -1,0 +1,19 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+    <channel>
+        <title>Inicio - Prontus Next de Desarrollo</title>
+        <link>http://prontusnext.test/modelo_minimo_12/site/edic/base/rss/inicio.xml</link>
+        <description>RSS Portada Inicio</description>
+        <language>es-ES</language>
+  
+        <item>
+          <pubDate>Fri, 20 Apr 2018 14:14:00 GMT</pubDate>
+          <title>Noticia de prueba</title>
+          <link>http://prontusnext.test/modelo_minimo_12/site/artic/20180420/pags/20180420111547.html</link>
+          <guid>http://prontusnext.test/modelo_minimo_12/site/artic/20180420/pags/20180420111547.html</guid>
+          <description>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas lobortis nibh ipsum, a egestas augue consequat at. Sed suscipit urna at nulla accumsan iaculis. Pellentesque eget urna nec velit sagittis venenatis at quis libero. Aliquam erat volutpat. Suspendisse pellentesque finibus nisl ac bibendum. Ut ullamcorper justo eu gravida consequat.</description>
+        </item>
+  
+    
+</channel>
+</rss>

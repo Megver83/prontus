@@ -1,0 +1,24 @@
+%%if(_fid eq fid_noticia)%%
+<div class="articulo">
+    <div class="texto">
+        <span class="fecha">%%_fechapshrt%% %%_horap%%</span>
+        <span class="breadcrumb">
+              %%if(_nom_seccion1)%% | <a href="/%%_prontus_id%%/site/tax/port/fid_noticia/taxport_%%_seccion1%%___1.html">%%_nom_seccion1%%</a>%%/if%%
+              %%if(_nom_tema1)%% &raquo; <a href="/%%_prontus_id%%/site/tax/port/fid_noticia/taxport_%%_seccion1%%_%%_tema1%%__1.html">%%_nom_tema1%%</a>%%/if%%
+              %%if(_nom_subtema1)%% &raquo; <a href="/%%_prontus_id%%/site/tax/port/fid_noticia/taxport_%%_seccion1%%_%%_tema1%%_%%_subtema1%%_1.html">%%_nom_subtema1%%</a>%%/if%%
+        </span>
+        <h1><a href="%%_fileurl%%">%%_txt_titular.raw%%</a></h1>
+    %%if(fotofija_port_80x80)%%
+    <img src="%%fotofija_port_80x80%%" alt="%%_txt_titular.raw.html%%" title="%%_txt_titular.raw.html%%" class="imgizq">
+    %%/if%%
+        %%if(bajada_corta)%%
+        <p>%%bajada_corta%%</p>
+        %%/if%%
+         %%nif(bajada_corta)%%
+        %%if(_txt_bajada)%%
+        %%_txt_bajada(200)%%
+        %%/if%%
+        %%/nif%%
+    </div>
+</div>
+%%/if%%

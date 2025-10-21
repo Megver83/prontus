@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Administrador de modelos Prontus | Asistente de instalación Prontus</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- css -->
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/fontawesome/css/all.min.css" >
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/ui/css/jquery-ui.custom.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/prontus.css">
+    <link type="text/css" rel="stylesheet" href="/wizard_prontus/core/css/wizard.css">
+
+    <!-- javascript -->
+    <script src="/prontus/cpan/js-local/jquery/jquery.min.js"></script>
+    <script src="/prontus/cpan/js-local/bootstrap/bootstrap.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/ui/jquery-ui.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.js"></script>
+    <script src="/prontus/cpan/js-local/common/helper.js"></script>
+    <script src="/prontus/cpan/js-local/validator.min.js"></script>
+    <script src="/wizard_prontus/core/js/Wizard.class.js"></script>
+</head>
+<body class="full-height-width nextblue monlight pt10 wizard">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-offset-3 col-sm-17 col-md-offset-4 col-md-16 col-lg-offset-6 col-lg-12">
+                <div class="text-center">
+                    <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="Logo Prontus CMS" title="Prontus CMS">
+                </div>
+                <div class="panel bordergray2 shadow noradius bodysite">
+                    <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius">Administrador de modelos Prontus</div>
+                    <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                        <h1>Administrador de modelos Prontus</h1>
+                        <form name="form1" id="form1" method="post" action="wizard_deploy.cgi">
+                            <p>Bienvenido al administrador de Modelos Prontus. Acá podrás descargar nuevos modelos, actualizar los existentes o simplemente eliminar los que no utilices.</p>
+
+                            <div class="loop-models">
+                                <!--LOOP_MODELS-->
+                                <div class="panel panel-default %%model_instalado%% %%model_status%%" id="idmodel-%%model_id%%">
+                                    <div class="panel-body">
+                                        <div class="row">
+                                            <div class="col-md-10">
+                                                <img src="%%model_thumb%%" width="200" alt="Modelo: %%model_nombre%%" class="img-thumbnail">
+                                            </div>
+                                            <div class="col-md-14">
+                                                <h4>%%model_nombre%%</h4>
+                                                <p>%%model_desc%%</p>
+                                                <p><strong>Versión instalada</strong>: <span class="version-instalada">%%model_version%%</span></p>
+                                                <p><strong>Última versión</strong>: <span class="ultima-version">%%model_last_version%%</span></p>
+                                                <div class="acciones pull-right">
+                                                    <a href="#" class="btn btn-xs btn-danger btnEliminarModelo" data-id="%%model_id%%"><span class="glyphicon glyphicon-remove"></span> Eliminar</a>
+                                                    <a href="#" class="btn btn-xs btn-default btnDescargarModelo" data-id="%%model_id%%"><span class="glyphicon glyphicon-download-alt"></span> Instalar</a>
+                                                    <a href="#" class="btn btn-xs btn-success btnActualizarModelo" data-id="%%model_id%%"><span class="glyphicon glyphicon-refresh"></span> Actualizar</a>
+                                                </div>
+                                                <div class="loading hide-element">
+                                                    <img src="/wizard_prontus/core/imag/ajax-loader-bar.gif" width="16" height="11" alt="Por favor espere unos segundos">
+                                                    <p class="msg-loading"></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--/LOOP_MODELS-->
+                            </div>
+
+                            <div class="pull-right">
+                                <a href="#" title="Siguiente" class="btn btn-primary" id="btnAnteriorPaso2"><span class="glyphicon glyphicon-chevron-left"></span> Anterior</a>
+                            </div>
+
+                            <input type="hidden" name="action" value="Siguiente" />
+                        </form>
+                    </div>
+                </div><!-- /.panel -->
+            </div>
+        </div>
+    </div><!-- /.container-fluid -->
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            Wizard.init();
+        });
+    </script>
+</body>
+</html>

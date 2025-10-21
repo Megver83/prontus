@@ -1,0 +1,43 @@
+/* estilos custom agosto 2017 */
+
+.carrusel-destacados {}
+.carrusel-destacados article {width: 100%; display: block;}
+.carrusel-destacados article .contenedor-imagen {width: 100%; position: relative;}
+.carrusel-destacados article .contenedor-imagen img {display: block; width: 100%;}
+.carrusel-destacados article .titulares {position: absolute; bottom: 0; background: white; width: 100%; box-sizing: border-box; padding: 20px;}
+.carrusel-destacados article .titulares h1 {margin: 0; font-size: 22px;  line-height: 1.3em;}
+.carrusel-destacados article .titulares h1 a {color:#0f69b4;}
+.carrusel-destacados .owl-controls {POSITION: absolute; top: 0; right: 0; margin: 10px 10px 0 0;}
+
+.banners-home {display:block;width:100%; margin:0 0 20px;}
+.banners-home .banner-1 {display:block;width:48.5%; margin:0 3% 0 0; float:left;}
+.banners-home .banner-2 {display:block;width:48.5%; margin:0; float:left;}
+
+#content h5.titulo-seccion {margin: 0 auto 15px; font-size: 24px; font-weight: bold; border-bottom: solid 3px;}
+
+.contenido video {max-width:100%; height:auto; display:block;}
+.contenido .gallery {width: 100%; clear: both; margin: 0 auto 20px !important;}
+.contenido .gallery-item {margin: 0 10px 15px 0;position: relative;border:0 none !important;width: calc(33% - 7px) !important; height: 128px; background: #263342;}
+.contenido .gallery-item:nth-child(3n) {margin-right:0 !important;}
+.contenido .gallery-icon {}
+.contenido .gallery-icon img { border: 2px solid #263342 !important; box-sizing: border-box;}
+.contenido .gallery-item .gallery-caption {position: absolute;  bottom: 0; background: #263342; width: 100%; padding: 5px; font-size: 10px; color: #899fb5;  line-height: 1.3em;}
+.contenido .gallery br {}
+
+@media only screen and (max-width: 700px) {
+	
+	.carrusel-destacados {}
+	.carrusel-destacados article {}
+	.carrusel-destacados article .contenedor-imagen {}
+	.carrusel-destacados article .contenedor-imagen img {}
+	.carrusel-destacados article .titulares {position: static; padding: 10px 14px;}
+	.carrusel-destacados article .titulares h1 {font-size:18px;}
+	.carrusel-destacados article .titulares h1 a {}
+	.carrusel-destacados .owl-controls {}
+	
+	.banners-home {display:block;width:100%; margin:0 0 20px;}
+	.banners-home .banner-1 {width:320px; max-width:100%; margin:0 auto 10px; float:none;}
+	.banners-home .banner-2 {width:320px; max-width:100%; margin:0 auto 10px; float:none;}
+	
+	
+}

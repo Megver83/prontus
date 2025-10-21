@@ -1,0 +1,2 @@
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+[20240125175217]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_regenera_taxport.pl coreantofagasta  1>/dev/null 2>/dev/null &

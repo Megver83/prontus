@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Ayuda | Asistente de instalación Prontus</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- css -->
+        <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/bootstrap.min.css">
+        <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/fontawesome/css/all.min.css" >
+        <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/ui/css/jquery-ui.custom.min.css">
+        <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.css">
+        <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/prontus.css">
+        <link type="text/css" rel="stylesheet" href="/wizard_prontus/core/css/wizard.css">
+        <!-- javascript -->
+        <script src="/prontus/cpan/lang/es/l10n.js"></script>
+        <script src="/prontus/cpan/js-local/lang/ProntusL10n.class.js"></script>
+        <script src="/prontus/cpan/js-local/jquery/jquery.min.js"></script>
+        <script src="/prontus/cpan/js-local/bootstrap/bootstrap.min.js"></script>
+        <script src="/prontus/cpan/js-local/jquery/ui/jquery-ui.min.js"></script>
+        <script src="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.js"></script>
+        <script src="/prontus/cpan/js-local/Utiles.class.js"></script>
+        <script src="/prontus/cpan/js-local/common/helper.js"></script>
+        <script src="/wizard_prontus/core/js/Wizard.class.js"></script>
+    </head>
+    <body class="full-height-width nextblue monlight pt10 wizard">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-24 col-md-offset-4 col-md-16 col-lg-offset-6 col-lg-12">
+                    <div class="text-center">
+                        <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="Logo Prontus CMS" title="Prontus CMS">
+                    </div>
+                    <div class="panel bordergray2 shadow noradius bodysite">
+                        <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius"><strong>Ayuda del Asistente de instalación Prontus</strong></div>
+                        <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                            <h1>Ayuda del Asistente de instalación Prontus</h1>
+                            <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+                                <div class="panel bordergray2 shadow noradius">
+                                    <div class="nextgray2 panel-heading txtnextgray noradius" role="tab" id="heading1">
+                                        <h4 class="panel-title">
+                                        <a role="button" data-toggle="collapse" data-parent="#accordion1" href="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                                            Paso 1 de 3: Datos Básicos
+                                        </a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapse1" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading1">
+                                        <div class="panel-body">
+                                            <p>Este paso está destinado a recopilar la información básica
+                                                para la configuración inicial del publicador. Serán solicitados
+                                                datos elementales que serán utilizados permanentemente en el momento
+                                            de operar el Administrador de contenidos Prontus.</p>
+                                            <ul>
+                                                <li><strong>Identificador del Sitio Prontus</strong>: Este dato se utilizará, entre otras cosas, para nombrar la carpeta
+                                                    que contendrá los archivos necesarios para el funcionamiento del
+                                                    Administrador de contenidos Prontus y aquellos que se creen a través
+                                                    de éste (ej: artículos, portadas, etc.); además
+                                                del archivo de configuración interno del publicador (nombre_publicador.cfg).</li>
+                                                <li><strong>Nombre del Sitio Prontus</strong>: Este dato se utilizará para desplegarlo en la etiqueta 'title' de las páginas del sitio, por ejemplo: 'MiSitio.cl', 'Mi sitio', etc.</li>
+                                                <li><strong>Base de Datos MySQL</strong>: En este punto, debes indicar los datos de conexión a la base de datos
+                                                que utilizará con Prontus. Opcionalmente puedes indicar una cuenta especial para que el Asistente intente crear la base de datos. En cualquier caso, la base de datos debe existir antes de comenzar a utilizar Prontus.</li>
+                                                <li><strong>Servidor SMTP</strong>: Indica el servidor SMTP a utilizar en el sitio Prontus, el cual puede
+                                                corresponder a la dirección IP o nombre del servidor, por ejemplo: mail.misitio.cl, 200.14.1.3.</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="panel bordergray2 shadow noradius">
+                                    <div class="nextgray2 panel-heading txtnextgray noradius" role="tab" id="heading2">
+                                        <h4 class="panel-title">
+                                        <a role="button" data-toggle="collapse" data-parent="#accordion2" href="#collapse2" aria-expanded="true" aria-controls="collapse2">
+                                            Paso 2 de 3: Seleccionar Modelo Prontus
+                                        </a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapse2" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading2">
+                                        <div class="panel-body">
+                                            <p>Los modelos Prontus consisten en estructuras o formatos de sitios web. Por ejemplo, se puede
+                                                    seleccionar un modelo cuya estructura consista en una cabecera (head), menú derecho con
+                                                    links y el centro utilizarlo para desplegar la información principal, como es el caso del sitio
+                                                    de Prontus: <a href="https://www.prontus.cl" target="_blank" rel="noopener noreferrer">https://www.prontus.cl</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="panel bordergray2 shadow noradius">
+                                    <div class="nextgray2 panel-heading txtnextgray noradius" role="tab" id="heading3">
+                                        <h4 class="panel-title">
+                                        <a role="button" data-toggle="collapse" data-parent="#accordion3" href="#collapse3" aria-expanded="true" aria-controls="collapse3">
+                                            Paso 3 de 3: Confirmar Configuración
+                                        </a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapse3" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading3">
+                                        <div class="panel-body">
+                                            <p>Antes de realizar la instalación del Administrador de contenidos Prontus, debes confirmar la configuración. Para esto revisa el resumen que se depliega en la página, el cual debe coincidir con las opciones seleccionadas en los pasos anteriores.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="panel bordergray2 shadow noradius">
+                                    <div class="nextgray2 panel-heading txtnextgray noradius" role="tab" id="heading4">
+                                        <h4 class="panel-title">
+                                        <a role="button" data-toggle="collapse" data-parent="#accordion4" href="#collapse4" aria-expanded="true" aria-controls="collapse4">
+                                            Reporte de Instalación
+                                        </a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapse4" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading4">
+                                        <div class="panel-body">
+                                            <p>Informe sobre término exitoso de la instalación. Si la base de datos requerida ya está creada, el Administrador de
+                                            contenidos Prontus se encuentra completamente operativo para comenzar a ser utilizado. Para esto,
+                                            basta con presionar el link Panel de Control e ingresar las claves de acceso preestablecidas:</p>
+                                            <ul>
+                                                <li>Usuario: <strong>admin</strong></li>
+                                                <li>Contraseña: <strong>prontus</strong></li>
+                                            </ul>
+                                            <p>Adem&aacute;s, se despliega la lista de los directorios y archivos generados en la instalación,
+                                            los cuales pueden ser visitados haciendo click sobre cada elemento del árbol desplegado en
+                                            la página.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- /.panel -->
+                </div>
+            </div>
+        </div><!-- /.container-fluid -->
+        <script type="text/javascript">
+        $(document).ready(function() {
+        });
+        </script>
+    </body>
+</html>

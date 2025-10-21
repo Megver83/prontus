@@ -1,0 +1,17 @@
+<!-- begin articulos relacionados -->
+%%if(_tax)%%
+  <?php include('%%_ts%%_art_relac.html'); ?>
+%%/if%%
+%%nif(_tax)%%
+  %%if(_tags)%% %%macro(macro_tags_relac.html)%% %%/if%%
+  %%nif(_tags)%%
+    %%if(_nom_seccion1)%% %%if(_nom_tema1)%%
+        <?php
+          if(is_file($_server['document_root']."/%%_prontus_id%%/site/cache/taxonomia/pags/%%_seccion1%%_%%_tema1%%__art_relac.html")) {
+            include($_server['document_root']."/%%_prontus_id%%/site/cache/taxonomia/pags/%%_seccion1%%_%%_tema1%%__art_relac.html");
+          };
+        ?>
+    %%/if%% %%/if%%
+  %%/nif%%
+%%/nif%%
+<!-- end articulos relacionados -->

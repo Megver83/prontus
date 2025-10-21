@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9">
+    <link rel="stylesheet" href="css/ie.css">
+<![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+    <head>
+        <!--#include file="/%%_prontus_id%%/css/_includedcss.html" -->
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+        <meta name="keywords" content="%%_prontus_id%%">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <meta name="generator" content="%%_prontus_id%%" >
+        <title>Resultados de Busqueda</title>
+    </head>
+    <body class="page page-id-14 page-template page-template-page-saladeprensa page-template-page-saladeprensa-php">
+        <!--HEADER-->
+            <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+        <!--/HEADER-->
+        <div id="content">
+            <div class="wrap">
+                <h3>Usted busc&oacute; por: %%search_texto%%</h3>
+                <p>%%msg%%</p>
+                <div id="main">
+                    <div class="stream">
+                        <div class="articulo">
+                            <!--resloop-->
+                                <div class="post tarjeta">
+                                    <div class="pic">
+                                        <a href="%%lnk%%">
+                                            %%if(metadata1)%%
+                                                <img width="320" height="210" src="%%metadata1%%" alt="%%txt_alt_fotos.xml%%"/>
+                                            %%/if%%
+                                        </a>
+                                    </div>
+                                    <div class="texto">
+                                        <span class="meta">%%_fechaplong%%</span>
+                                        <h4 class="title"><a href="%%lnk%%">%%tit%%</a></h4>
+                                    </div>
+                                    <div class="clearfix"></div>
+                                </div>
+                            <!--/resloop-->
+                        </div>
+                    </div>
+                </div>
+                <!--Sidebar-->
+                    <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_sidebar.html" -->
+                <!--/Sidebar-->
+            </div>
+        </div>
+        <!--FOOTER-->
+        <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+        <!--/FOOTER-->
+        <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts.html" -->
+    </body>
+</html>

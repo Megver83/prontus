@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+    <head>
+        <title>%%_txt_titular.raw%% - %%new_site_name%%</title>
+        <meta charset="utf-8">
+        <meta name="keywords" content="%%if(_seccion1)%% %%_nom_seccion1%% %%if(_tema1)%%, %%_nom_tema1%% %%if(_subtema1)%%, %%_nom_subtema1%% %%/if%% %%/if%% %%/if%%" >
+        <meta name="description" content="%%_txt_bajada.raw.html%%" >
+
+        <link href="/%%_prontus_id%%/css/estilos.css" rel="stylesheet" type="text/css">
+        <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts_art.html" -->
+          <script>
+              $(document).ready(function() {
+                aplicarFechaDinamicaPublicacion('%%_fechap%%', '%%_horap%%', '%%_fechaplong%%', "<?php echo date('Ymd');?>");
+                aplicarFechaDinamicaGenerica('<?php echo date("Ymd");?>');
+              });
+          </script>
+    </head>
+    <body>
+    <?php $TS = '%%_ts%%'; ?>
+        <div id="container">
+            <div class="header-container">
+                <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+            </div> <!--/header-container-->
+            <div class="content">
+                  <header>
+                    <div class="top">
+                      <div class="breadcrumb">Tópicos:
+                      %%if(_nom_seccion1)%%<a href="/%%_prontus_id%%/site/tax/port/fid_noticia/taxport_%%_seccion1%%___1.html">%%_nom_seccion1%%</a>%%/if%%
+                      %%if(_nom_tema1)%% &raquo; <a href="/%%_prontus_id%%/site/tax/port/fid_noticia/taxport_%%_seccion1%%_%%_tema1%%__1.html">%%_nom_tema1%%</a>%%/if%%
+                      %%if(_nom_subtema1)%% &raquo; <a href="/%%_prontus_id%%/site/tax/port/fid_noticia/taxport_%%_seccion1%%_%%_tema1%%_%%_subtema1%%_1.html">%%_nom_subtema1%%</a>%%/if%%
+                      </div>
+                      <span class="separa"></span>
+                    </div><!-- top -->
+                    <h1>%%txt_titular_largo%%</h1>
+                    <div><h3>%%_txt_bajada%%</h3></div>
+                    <div class="pre-footer">
+
+                      <span>Publicado: <strong id="seteoFecha"></strong>
+
+                      %%if(_autor)%% | Autor: <strong>
+                      %%if(link_autor)%%
+                        <a href="%%link_autor%%" %%if(cmb_target_autor)%%target="%%cmb_target_autor%%"%%/if%%>%%_autor%%</a>
+                      %%/if%%
+                      %%nif(link_autor)%%
+                        %%_autor%%
+                      %%/nif%%
+                      </strong>
+
+                      %%/if%%
+                      </span>
+                    </div>
+                  <div class="separador"></div>
+                  <div class="noticia-principal">
+                      <div class="right">
+                      %%if(fotofija_art_380x230)%%
+                        <img src="%%fotofija_art_380x230%%" width="%%_wfotofija_art_380x230%%" height="%%_hfotofija_art_380x230%%" title="%%_txt_titular.raw.html%%" alt="%%_txt_titular.raw.html%%" >
+                        <p id="pie_imagen">%%text_fotofija_art_380x230%%</p>
+                      %%/if%%
+                        <div class="relacionados">
+                            %%!-- relacionados comentados en el modelo --%%
+                            <!-- # include file="/%%_prontus_id%%/site/cache/taxonomia/pags/%%_seccion1%%___art_relac.html" -->
+                        </div>
+
+                      </div>
+
+                    <div class="CUERPO">
+                        %%vtxt_cuerpo%%
+                    </div>
+                    %%if(multimedia_video1)%%
+                    <div id="video">
+                        <video src="%%multimedia_video1%%" controls></video>
+                    </div>
+                    %%/if%%
+
+                    <img src="/%%_prontus_id%%/imag/sociales/compartelo.png" >
+                    <!-- Comentario Facebook -->
+                        %%if(chk_comentarios)%%
+                            <img src="/%%_prontus_id%%/imag/sociales/facebook_comment.png" >
+                        %%/if%%
+                    <!-- /Comentario Facebook -->
+                  </div>
+                  </header>
+            </div><!--/content-->
+            <div class="footer-container">
+                <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+            </div> <!--/footer-container-->
+        </div> <!--/container-->
+    </body>
+</html>

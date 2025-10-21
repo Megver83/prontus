@@ -1,0 +1,336 @@
+delete [prontus_art_sbmit.cgi.error.log.20240124185509]
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [16][1]]
+[20240304130722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231218/pags/20231218151955.html >/dev/null 2>&1 &
+[20240304130722]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231218151955 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304130722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231218/xml/20231218151955.xml >/dev/null 2>&1 &
+[20240304130722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/  >/dev/null 2>&1 &
+[20240304130722]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304130722]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231218151955 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [16][1]]
+[20240304131036]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231218/pags/20231218151955.html >/dev/null 2>&1 &
+[20240304131036]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231218151955 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304131036]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231218/xml/20231218151955.xml >/dev/null 2>&1 &
+[20240304131036]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/  >/dev/null 2>&1 &
+[20240304131036]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304131036]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231218151955 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [16][1]]
+[20240304133016]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231218/pags/20231218151955.html >/dev/null 2>&1 &
+[20240304133016]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231218151955 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304133016]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231218/xml/20231218151955.xml >/dev/null 2>&1 &
+[20240304133016]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/  >/dev/null 2>&1 &
+[20240304133016]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304133016]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231218151955 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [16][1]]
+[taxport2process]No se deben regenerar todas las taxport [20231204145516, 20231204145516, 20231204145516]
+[20240304134023]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231204/pags/20231204145516.html >/dev/null 2>&1 &
+[20240304134023]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231204145516 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134023]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231204/xml/20231204145516.xml >/dev/null 2>&1 &
+[20240304134023]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20231204145516 >/dev/null 2>&1 &
+[20240304134023]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134023]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231204145516 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [16][1]]
+[taxport2process]No se deben regenerar todas las taxport [20231130183829, 20231130183829, 20231130183829]
+[20240304134037]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231130/pags/20231130183829.html >/dev/null 2>&1 &
+[20240304134037]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231130183829 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134037]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231130/xml/20231130183829.xml >/dev/null 2>&1 &
+[20240304134037]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20231130183829 >/dev/null 2>&1 &
+[20240304134037]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134037]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231130183829 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [16][1]]
+[taxport2process]No se deben regenerar todas las taxport [20231113160439, 20231113160439, 20231113160439]
+[20240304134119]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231113/pags/20231113160439.html >/dev/null 2>&1 &
+[20240304134119]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231113160439 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134119]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231113/xml/20231113160439.xml >/dev/null 2>&1 &
+[20240304134119]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20231113160439 >/dev/null 2>&1 &
+[20240304134119]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134119]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231113160439 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [16][1]]
+[taxport2process]No se deben regenerar todas las taxport [20231106154123, 20231106154123, 20231106154123]
+[20240304134144]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231106/pags/20231106154123.html >/dev/null 2>&1 &
+[20240304134144]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231106154123 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134144]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231106/xml/20231106154123.xml >/dev/null 2>&1 &
+[20240304134144]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20231106154123 >/dev/null 2>&1 &
+[20240304134144]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134144]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231106154123 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20231023115900, 20231023115900, 20231023115900]
+[20240304134206]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231023/pags/20231023115900.html >/dev/null 2>&1 &
+[20240304134206]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231023115900 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134206]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231023/xml/20231023115900.xml >/dev/null 2>&1 &
+[20240304134206]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20231023115900 >/dev/null 2>&1 &
+[20240304134206]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134206]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231023115900 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20231023115707, 20231023115707, 20231023115707]
+[20240304134244]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231023/pags/20231023115707.html >/dev/null 2>&1 &
+[20240304134244]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231023115707 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134244]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231023/xml/20231023115707.xml >/dev/null 2>&1 &
+[20240304134244]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20231023115707 >/dev/null 2>&1 &
+[20240304134244]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134244]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231023115707 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [15][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230103114038, 20230103114038, 20230103114038]
+[20240304134301]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230103/pags/20230103114038.html >/dev/null 2>&1 &
+[20240304134301]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230103114038 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134301]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230103/xml/20230103114038.xml >/dev/null 2>&1 &
+[20240304134301]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230103114038 >/dev/null 2>&1 &
+[20240304134301]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134301]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230103114038 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [15][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230116161145, 20230116161145, 20230116161145]
+[20240304134313]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230116/pags/20230116161145.html >/dev/null 2>&1 &
+[20240304134313]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230116161145 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134313]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230116/xml/20230116161145.xml >/dev/null 2>&1 &
+[20240304134313]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230116161145 >/dev/null 2>&1 &
+[20240304134313]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134313]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230116161145 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [15][1]]
+[20240304134831]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230116/pags/20230116161145.html >/dev/null 2>&1 &
+[20240304134831]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230116161145 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134831]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230116/xml/20230116161145.xml >/dev/null 2>&1 &
+[20240304134831]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/  >/dev/null 2>&1 &
+[20240304134831]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134831]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230116161145 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [15][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230203110611, 20230203110611, 20230203110611]
+[20240304134842]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230203/pags/20230203110611.html >/dev/null 2>&1 &
+[20240304134842]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230203110611 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134842]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230203/xml/20230203110611.xml >/dev/null 2>&1 &
+[20240304134842]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230203110611 >/dev/null 2>&1 &
+[20240304134842]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134842]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230203110611 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [15][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230213094247, 20230213094247, 20230213094247]
+[20240304134856]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230213/pags/20230213094247.html >/dev/null 2>&1 &
+[20240304134856]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230213094247 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304134856]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230213/xml/20230213094247.xml >/dev/null 2>&1 &
+[20240304134856]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230213094247 >/dev/null 2>&1 &
+[20240304134856]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304134856]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230213094247 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [15][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230227090946, 20230227090946, 20230227090946]
+[20240304135016]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230227/pags/20230227090946.html >/dev/null 2>&1 &
+[20240304135016]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230227090946 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135016]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230227/xml/20230227090946.xml >/dev/null 2>&1 &
+[20240304135016]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230227090946 >/dev/null 2>&1 &
+[20240304135016]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135016]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230227090946 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [15][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230306091247, 20230306091247, 20230306091247]
+[20240304135028]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230306/pags/20230306091247.html >/dev/null 2>&1 &
+[20240304135028]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230306091247 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135028]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230306/xml/20230306091247.xml >/dev/null 2>&1 &
+[20240304135028]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230306091247 >/dev/null 2>&1 &
+[20240304135028]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135028]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230306091247 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230327152536, 20230327152536, 20230327152536]
+[20240304135041]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230327/pags/20230327152536.html >/dev/null 2>&1 &
+[20240304135041]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230327152536 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135041]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230327/xml/20230327152536.xml >/dev/null 2>&1 &
+[20240304135041]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230327152536 >/dev/null 2>&1 &
+[20240304135041]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135041]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230327152536 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230327153235, 20230327153235, 20230327153235]
+[20240304135054]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230327/pags/20230327153235.html >/dev/null 2>&1 &
+[20240304135054]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230327153235 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135054]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230327/xml/20230327153235.xml >/dev/null 2>&1 &
+[20240304135054]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230327153235 >/dev/null 2>&1 &
+[20240304135054]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135054]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230327153235 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230411175903, 20230411175903, 20230411175903]
+[20240304135109]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230411/pags/20230411175903.html >/dev/null 2>&1 &
+[20240304135109]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230411175903 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135109]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230411/xml/20230411175903.xml >/dev/null 2>&1 &
+[20240304135109]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230411175903 >/dev/null 2>&1 &
+[20240304135109]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135109]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230411175903 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230424101302, 20230424101302, 20230424101302]
+[20240304135403]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230424/pags/20230424101302.html >/dev/null 2>&1 &
+[20240304135403]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230424101302 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135403]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230424/xml/20230424101302.xml >/dev/null 2>&1 &
+[20240304135403]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230424101302 >/dev/null 2>&1 &
+[20240304135403]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135403]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230424101302 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230508150337, 20230508150337, 20230508150337]
+[20240304135428]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230508/pags/20230508150337.html >/dev/null 2>&1 &
+[20240304135428]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230508150337 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135428]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230508/xml/20230508150337.xml >/dev/null 2>&1 &
+[20240304135428]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230508150337 >/dev/null 2>&1 &
+[20240304135428]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135428]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230508150337 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230524164401, 20230524164401, 20230524164401]
+[20240304135439]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230524/pags/20230524164401.html >/dev/null 2>&1 &
+[20240304135439]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230524164401 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135439]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230524/xml/20230524164401.xml >/dev/null 2>&1 &
+[20240304135439]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230524164401 >/dev/null 2>&1 &
+[20240304135439]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135439]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230524164401 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[20240304135523]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230524/pags/20230524164401.html >/dev/null 2>&1 &
+[20240304135523]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230524164401 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135523]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230524/xml/20230524164401.xml >/dev/null 2>&1 &
+[20240304135523]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/  >/dev/null 2>&1 &
+[20240304135523]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135523]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230524164401 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230526121257, 20230526121257, 20230526121257]
+[20240304135535]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230526/pags/20230526121257.html >/dev/null 2>&1 &
+[20240304135535]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230526121257 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135535]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230526/xml/20230526121257.xml >/dev/null 2>&1 &
+[20240304135535]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230526121257 >/dev/null 2>&1 &
+[20240304135535]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135535]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230526121257 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230605115055, 20230605115055, 20230605115055]
+[20240304135552]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230605/pags/20230605115055.html >/dev/null 2>&1 &
+[20240304135552]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230605115055 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135552]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230605/xml/20230605115055.xml >/dev/null 2>&1 &
+[20240304135552]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230605115055 >/dev/null 2>&1 &
+[20240304135552]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135552]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230605115055 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230619092952, 20230619092952, 20230619092952]
+[20240304135603]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230619/pags/20230619092952.html >/dev/null 2>&1 &
+[20240304135603]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230619092952 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135603]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230619/xml/20230619092952.xml >/dev/null 2>&1 &
+[20240304135603]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230619092952 >/dev/null 2>&1 &
+[20240304135603]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135603]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230619092952 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230706111207, 20230706111207, 20230706111207]
+[20240304135615]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230706/pags/20230706111207.html >/dev/null 2>&1 &
+[20240304135615]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230706111207 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135615]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230706/xml/20230706111207.xml >/dev/null 2>&1 &
+[20240304135615]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230706111207 >/dev/null 2>&1 &
+[20240304135615]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135615]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230706111207 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[20240304135627]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230706/pags/20230706111207.html >/dev/null 2>&1 &
+[20240304135627]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230706111207 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135627]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230706/xml/20230706111207.xml >/dev/null 2>&1 &
+[20240304135627]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/  >/dev/null 2>&1 &
+[20240304135627]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135627]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230706111207 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230710172138, 20230710172138, 20230710172138]
+[20240304135640]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230710/pags/20230710172138.html >/dev/null 2>&1 &
+[20240304135640]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230710172138 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135640]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230710/xml/20230710172138.xml >/dev/null 2>&1 &
+[20240304135640]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230710172138 >/dev/null 2>&1 &
+[20240304135640]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135640]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230710172138 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230724100208, 20230724100208, 20230724100208]
+[20240304135826]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230724/pags/20230724100208.html >/dev/null 2>&1 &
+[20240304135826]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230724100208 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135826]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230724/xml/20230724100208.xml >/dev/null 2>&1 &
+[20240304135826]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230724100208 >/dev/null 2>&1 &
+[20240304135826]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135826]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230724100208 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230804163512, 20230804163512, 20230804163512]
+[20240304135836]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230804/pags/20230804163512.html >/dev/null 2>&1 &
+[20240304135836]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230804163512 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135836]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230804/xml/20230804163512.xml >/dev/null 2>&1 &
+[20240304135836]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230804163512 >/dev/null 2>&1 &
+[20240304135836]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135836]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230804163512 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230818172018, 20230818172018, 20230818172018]
+[20240304135912]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230818/pags/20230818172018.html >/dev/null 2>&1 &
+[20240304135912]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230818172018 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135912]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230818/xml/20230818172018.xml >/dev/null 2>&1 &
+[20240304135912]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230818172018 >/dev/null 2>&1 &
+[20240304135912]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135912]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230818172018 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230822111825, 20230822111825, 20230822111825]
+[20240304135923]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230822/pags/20230822111825.html >/dev/null 2>&1 &
+[20240304135923]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230822111825 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135923]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230822/xml/20230822111825.xml >/dev/null 2>&1 &
+[20240304135923]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230822111825 >/dev/null 2>&1 &
+[20240304135923]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135923]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230822111825 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230901163359, 20230901163359, 20230901163359]
+[20240304135933]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230901/pags/20230901163359.html >/dev/null 2>&1 &
+[20240304135933]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230901163359 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135933]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230901/xml/20230901163359.xml >/dev/null 2>&1 &
+[20240304135933]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230901163359 >/dev/null 2>&1 &
+[20240304135933]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135933]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230901163359 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230911113131, 20230911113131, 20230911113131]
+[20240304135948]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230911/pags/20230911113131.html >/dev/null 2>&1 &
+[20240304135948]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230911113131 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304135948]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230911/xml/20230911113131.xml >/dev/null 2>&1 &
+[20240304135948]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230911113131 >/dev/null 2>&1 &
+[20240304135948]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304135948]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230911113131 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20230925095832, 20230925095832, 20230925095832]
+[20240304140003]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230925/pags/20230925095832.html >/dev/null 2>&1 &
+[20240304140003]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20230925095832 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304140003]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20230925/xml/20230925095832.xml >/dev/null 2>&1 &
+[20240304140003]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20230925095832 >/dev/null 2>&1 &
+[20240304140003]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304140003]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20230925095832 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[taxport2process]No se deben regenerar todas las taxport [20231012122307, 20231012122307, 20231012122307]
+[20240304140043]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231012/pags/20231012122307.html >/dev/null 2>&1 &
+[20240304140043]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231012122307 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304140043]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231012/xml/20231012122307.xml >/dev/null 2>&1 &
+[20240304140043]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/ 20231012122307 >/dev/null 2>&1 &
+[20240304140043]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304140043]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231012122307 >/dev/null 2>&1 &
+La variable DIR_FFMPEG debe tener una ruta válida [/usr/bin/ffmpeg]
+Error al cargar datos de usuarios [No se encontraron datos del usuario [9][1]]
+[20240304140933]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_port_update_by_art.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231012/pags/20231012122307.html >/dev/null 2>&1 &
+[20240304140933]/usr/bin/nice -n19  perl /home/desarrollo3/public_html/cgi-cpn/xcoding/prontus_procesar_videos.pl coreantofagasta 20231012122307 multimedia_video2,multimedia_audio1,multimedia_video1 >/dev/null 2>&1 &
+[20240304140933]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/dam/prontus_dam_ppart_save.pl /home/desarrollo3/public_html/coreantofagasta/site/artic/20231012/xml/20231012122307.xml >/dev/null 2>&1 &
+[20240304140933]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_taxport.pl coreantofagasta fid_general/17/9/  >/dev/null 2>&1 &
+[20240304140933]/usr/bin/nice -n19  /home/desarrollo3/public_html/cgi-cpn/prontus_cron_list.pl coreantofagasta fid_general/17/9/ >/dev/null 2>&1 &
+[20240304140933]perl /home/desarrollo3/public_html/cgi-cpn/sitemaps/sitemap_pags.pl /home/desarrollo3/public_html coreantofagasta 20231012122307 >/dev/null 2>&1 &

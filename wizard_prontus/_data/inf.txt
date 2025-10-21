@@ -1,0 +1,17 @@
+[PRONTUS]
+PRONTUS_ID=coreantofagasta
+SERVER_BD=localhost
+NOM_BD=desarrollo3_coreantofagasta
+USER_BD=desarrollo3_core
+PWD_BD=gS!xJ%i7t_e%
+PRONTUS_ID=coreantofagasta
+NEW_TITLE_SITE_NAME=CORE Antofagasta
+SERVER_SMTP=localhost
+[/PRONTUS]
+
+[MODEL]
+MODEL_NOM=modelo_minimo_12
+MODEL_EXT=html
+TITLE_SITE_NAME=AltaVoz.net
+[/MODEL]
+

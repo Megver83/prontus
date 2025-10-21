@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<taxdata>
+<seccion id='1'>
+<nom>País</nom>
+<nom-movil>País</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+<tema id='1'>
+<nom>Gobierno</nom>
+<nom-movil>Gobierno</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</tema>
+</seccion>
+<seccion id='2'>
+<nom>Mundo</nom>
+<nom-movil>Mundo</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='3'>
+<nom>Entretención</nom>
+<nom-movil>Entretención</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='4'>
+<nom>Deportes</nom>
+<nom-movil>Deportes</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='5'>
+<nom>Negocios</nom>
+<nom-movil>Negocios</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='6'>
+<nom>Opinión</nom>
+<nom-movil>Opinión</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='7'>
+<nom>Tendencias</nom>
+<nom-movil>Tendencias</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='8'>
+<nom>Educación</nom>
+<nom-movil>Educación</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='9'>
+<nom>CoolNews TV</nom>
+<nom-movil>CoolNews TV</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+<seccion id='11'>
+<nom>Prueba</nom>
+<nom-movil>Prueba</nom-movil>
+<mostrar>SI</mostrar>
+<port></port>
+<posmapa>1</posmapa>
+</seccion>
+</taxdata>

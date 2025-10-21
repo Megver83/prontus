@@ -1,0 +1,19 @@
+<script src="/%%new_prontus_id%%/js-local/jquery/jquery-3.3.1.min.js"></script>
+<script src="/%%new_prontus_id%%/js-local/jquery/jquery-migrate-3.0.1.js"></script>
+<script src="/%%new_prontus_id%%/js-local/FontSize.class.js"></script>
+<script src="/%%new_prontus_id%%/js-local/Utiles.class.js"></script>
+<script src="/%%new_prontus_id%%/js-local/ContentSize.class.js"></script>
+
+<script src="/%%new_prontus_id%%/js-local/jquery.cycle2.min.js?ver=2.1.6"></script>
+<script src="/%%new_prontus_id%%/js-local/jquery.cycle2.swipe.min.js"></script>
+<script src="/%%new_prontus_id%%/js-local/accelerate-slider-setting.js"></script>
+
+<script>
+    $( window ).on( "load", function() {
+        //Funciones para ajustar el tamaño de los contenedores
+        var contentServices = $('.attachment-featured-service');
+        var contentRecent = $('.attachment-featured-recent-work');
+        ContentSize.init(contentServices);
+        ContentSize.init(contentRecent);
+    });
+</script>

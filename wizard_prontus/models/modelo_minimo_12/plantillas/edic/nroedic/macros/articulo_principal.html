@@ -1,0 +1,21 @@
+%%if(_fid eq fid_noticia)%%
+<div class="articulo tipo1">
+    %%if(fotofija_port_620x220)%%
+    <img src="%%fotofija_port_620x220%%" alt="%%_txt_titular.raw.html%%" title="%%_txt_titular.raw.html%%">
+    %%/if%%
+    <h1><a href="%%_fileurl%%">%%_txt_titular.raw%%</a></h1>
+    %%_txt_bajada%%
+</div>
+%%/if%%
+
+%%if(_fid eq fid_mam)%%
+    %%macro(mam.html)%%
+%%/if%%
+
+%%if(_fid eq fid_include)%%
+    %%macro(include.html)%%
+%%/if%%
+
+%%if(_fid eq fid_banner)%%
+    %%macro(banner.html)%%
+%%/if%%

@@ -1,0 +1,25 @@
+%%nif(multimedia_video1)%%
+
+%%if(fotofija_port_130x150)%%
+<a href="%%_fileurl%%"><img src="%%fotofija_port_130x150%%" alt="%%_txt_titular.raw.html%%" title="%%_txt_titular.raw.html%%"/></a>
+%%/if%%
+%%nif(fotofija_port_130x150)%%
+%%if(fotofija_port_220x133)%%
+<a href="%%_fileurl%%"><img src="%%fotofija_port_220x133%%" alt="%%_txt_titular.raw.html%%" title="%%_txt_titular.raw.html%%"/></a>
+%%/if%%
+%%/nif%%
+%%nif(fotofija_port_130x150)%%
+%%nif(fotofija_port_220x133)%%
+%%if(fotofija_port_380x135)%%
+<a href="%%_fileurl%%"><img src="%%fotofija_port_380x135%%" alt="%%_txt_titular.raw.html%%" title="%%_txt_titular.raw.html%%"/></a>
+%%/if%%
+%%/nif%%
+%%/nif%%
+
+%%/nif%%
+
+%%if(multimedia_video1)%%
+<div id="video%%_loopcounter%%">
+    <video src="%%multimedia_video1%%" controls></video>
+</div>
+%%/if%%

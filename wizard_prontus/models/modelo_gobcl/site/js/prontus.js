@@ -1,0 +1,1 @@
+var ProntusConf = {"public-host":"192.168.5.10","front-protocol":"http"}

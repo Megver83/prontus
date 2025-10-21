@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Inicio | Asistente de instalación Prontus</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- css -->
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/fontawesome/css/all.min.css" >
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/ui/css/jquery-ui.custom.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.css">
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/prontus.css">
+    <link type="text/css" rel="stylesheet" href="/wizard_prontus/core/css/wizard.css">
+
+    <!-- javascript -->
+    <script src="/prontus/cpan/lang/es/l10n.js"></script>
+    <script src="/prontus/cpan/js-local/lang/ProntusL10n.class.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/jquery.min.js"></script>
+    <script src="/prontus/cpan/js-local/bootstrap/bootstrap.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/ui/jquery-ui.min.js"></script>
+    <script src="/prontus/cpan/js-local/jquery/plugins/confirm/jquery-confirm.min.js"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js"></script>
+    <script src="/prontus/cpan/js-local/common/helper.js"></script>
+    <script src="/wizard_prontus/core/js/Wizard.class.js"></script>
+</head>
+<body class="full-height-width nextblue monlight pt10 wizard">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-offset-3 col-sm-17 col-md-offset-4 col-md-16 col-lg-offset-6 col-lg-12">
+                <div class="text-center">
+                    <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="Logo Prontus CMS" title="Prontus CMS">
+                </div>
+                <div class="panel bordergray2 shadow noradius bodysite">
+                    <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius"><strong>Asistente de instalación Prontus</strong> <a href="#" title="Ayuda" class="pull-right" id="btnAyuda"><span class="glyphicon glyphicon-question-sign"></span></a></div>
+                    <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                        <h1>Bienvenido al Asistente Prontus</h1>
+                        <h3>Este te guiar&aacute; paso a paso en la creaci&oacute;n de tu sitio Prontus</h3>
+                        <div class="botones-index">
+                            <div class="pull-left"><a href="#" class="btn btn-default pull-left" id="btnCheckModules"><span class="glyphicon glyphicon-cog"></span>  Verificar software requerido</a></div>
+                            <a href="paso1.html" class="btn btn-primary pull-right">Continuar <span class="glyphicon glyphicon-arrow-right"></span> </a>
+                        </div>
+
+                        <div class="link-license"><p>Prontus es software libre, para ver su licencia haga click <strong><a href="#" id="link-license">aquí.</a></strong></p></div>
+                    </div>
+                </div><!-- /.panel -->
+            </div>
+        </div>
+    </div><!-- /.container-fluid -->
+
+    <div class="modal fade" id="modal_check_modules" tabindex="-1" role="dialog" aria-labelledby="modal-title-verify">
+        <div class="modal-dialog" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="w100 noborder modal-header">
+                    <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span></button>
+                    <h4 class="iblock modal-title" id="modal-title-verify">Verificación de software</h4>
+                </div>
+                <div class="modal-body nextwhite" id="modal-body-verify">
+                </div>
+                <div class="noborder modal-footer">
+                    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal_license" tabindex="-1" role="dialog" aria-labelledby="modal-title-license">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="w100 noborder modal-header">
+                    <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span></button>
+                    <h4 class="iblock modal-title" id="modal-title-license">Licencia de software</h4>
+                </div>
+                <div class="modal-body nextwhite" id="modal-body-license">
+                </div>
+                <div class="noborder modal-footer">
+                    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            Wizard.init();
+        });
+    </script>
+</body>
+</html>

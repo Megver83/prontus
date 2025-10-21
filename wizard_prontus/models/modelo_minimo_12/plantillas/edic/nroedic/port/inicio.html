@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link href="/%%_prontus_id%%/css/estilos.css" rel="stylesheet" type="text/css">
+    <!--#include file="/%%_prontus_id%%/js-local/_includedjavascripts_port.html" -->
+    <title>Prontus 12 - Inicio</title>
+</head>
+
+<body>
+    <div id="container">
+        <div class="header-container">
+            <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_header.html" -->
+        </div>
+        <!--/header-container-->
+        <div class="content">
+            <div class="columna1">
+                %%loop1(Área 1)%%
+                    %%if(_loopcounter = 1)%%
+                        %%macro(fila_ar1_ppal.html)%%
+                    %%/if%% 
+                    %%if(_loopcounter > 1)%%
+                        %%macro(fila_ar1.html)%%
+                    %%/if%%
+                %%/loop%%
+            </div>
+            <!--/columna1-->
+            <div class="columna2">
+                %%loop2(Área 2)%%
+                    %%macro(fila_ar2.html)%%
+                %%/loop%%
+            </div>
+            <!--/columna2-->
+            <div class="columna3">
+                %%loop3(Área 3)%%
+                    %%macro(fila_ar3.html)%%
+                %%/loop%%
+            </div>
+            <!--/columna3-->
+        </div>
+        <!--/content-->
+        <div class="footer-container">
+            <!--#include file="/%%_prontus_id%%/site/edic/base/port/_m_footer.html" -->
+        </div>
+        <!--/footer-container-->
+    </div>
+    <!--/container-->
+</body>
+
+</html>
