@@ -1,0 +1,120 @@
+<div class="form-group"><div class="pad-top-bot15 alert alert-next-normal mar-top-bot15" id="_galeria_prontus_dropzone"><strong><a href="#" id="abrir_subir_imagenes_zip">_lang_get_message('galeria_prontus_upload_zip_link')_</a> _lang_get_message('galeria_prontus_upload_zip_help')_</strong></div></div>
+<div class="form-group">
+    <button type="button" class="mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn btn-default over-hidden-x" id="galeria-grid-view"><span class="fas fa-th"></span></button>
+    <button type="button" class="mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn btn-default over-hidden-x" id="galeria-list-view"><span class="fas fa-list"></span></button>
+    <button type="button" class="mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn btn-default over-hidden-x" id="galeria-clean"><span class="fas fa-trash-alt"></span></button>
+</div>
+<div class="form-group" id="_galeria_prontus_view"></div>
+
+<div class="hidden">
+    <div id="_galeria_prontus_inputs" class="hidden"></div>
+    <div id="_imagen_temporal">
+        <!--CUSTOM-->
+        <input type="hidden" id="_galeria_prontus_conf" name="_galeria_prontus_conf" value="##_gal_conf##">
+        <input type="hidden" name="_galeria_prontus_str" id="_galeria_prontus_str" value="%%_galeria_prontus_str%%">
+        <!--LOOP_GAL-->
+        <input type="hidden" id="_maxwfotofija_prontus_galeria_temporal##i##" value="##w##" />
+        <input type="hidden" id="_maxhfotofija_prontus_galeria_temporal##i##" value="##h##" />
+
+        <input type="hidden" id="_galeria_prontus_str##i##" value="%%_galeria_prontus_str##i##%%">
+        <!--/LOOP_GAL-->
+        <!--/CUSTOM-->
+
+        <textarea id="_txt_galeria_description_total" name="_txt_galeria_description_total" cols="110" rows="2" class="fieldform">%%_txt_galeria_description_total%%</textarea>
+        <textarea id="_txt_galeria_credito_total" name="_txt_galeria_credito_total" cols="110" rows="2" class="fieldform">%%_txt_galeria_credito_total%%</textarea>
+    </div>
+</div>
+
+<!--MODAL_EDIT_DESCCRED-->
+<div class="modal fade" tabindex="-1" role="dialog" id="modal_edit_desccred">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="txtnextgray2 close" data-dismiss="modal" aria-label="Close"><span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title">_lang_get_message('galeria_prontus_edit_data')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <div class="form-group">
+                    <label for="_galeria_desc_temporal">_lang_get_message('galeria_prontus_image_desc')_</label>
+                    <textarea id="_galeria_desc_temporal" class="noradius form-control" cols="110" rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="_galeria_credito_temporal">_lang_get_message('galeria_prontus_image_credit')_</label>
+                    <input id="_galeria_credito_temporal" type="text" class="noradius form-control" value="">
+                </div>
+<!--SEO_MV-->
+<!--LOOP_VISTAS-->
+                <div class="form-group">
+                    <label for="">Descripción de la imagen %%_mv%%</label>
+                    <textarea id="_galeria_desc_temporal_%%_mv%%" class="noradius form-control" cols="110" rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="">Crédito de la imagen %%_mv%%</label>
+                    <input id="_galeria_credito_temporal_%%_mv%%" type="text" class="noradius form-control" value="">
+                </div>
+<!--/LOOP_VISTAS-->
+<!--/SEO_MV-->
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn" data-dismiss="modal" aria-label="_lang_get_message('global_close')_">_lang_get_message('global_cancel')_</button>
+                <button type="button" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn" id="btnGuardarDescCred" data-namespace="mediamanager" data-event="click" data-method="galeria.actions.guardarDescCred" data-numfoto="" data-nomfoto="">_lang_get_message('global_save')_</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/MODAL_EDIT_DESCCRED-->
+
+<script id="_galeria_foto_tpl" type="text/template">
+    <div class="fotofija-container foto-galeria" data-numfoto="__numfoto__" data-nomfoto="__name__">
+        <div class="fotofija noborder mar-bot20">
+            <div class="foto-recuadro noradius noborder mar-lef0 "><img src="__img_src__"></div>
+            <div class="botones pad-top-bot5 noborder nobradius">
+              <button type="button" class="noborder noradius btn btn-default btn-xs pt14" data-namespace="mediamanager" data-event="click" data-method="actions.showImgViewer" data-nomfoto="__name__" data-modaltitle="_lang_get_message('global_preview')_" data-relpath="__img_src_full_"><span class="glyphicon glyphicon-zoom-in"></span></button>
+              <button type="button" class="noborder noradius btn btn-default btn-xs pt14" data-namespace="mediamanager" data-event="click" data-method="galeria.actions.showEditDescCred" data-nomfoto="__name__"><span class="glyphicon glyphicon-pencil"></span></button>
+              <button type="button" class="noborder noradius btn btn-default btn-xs pt14" data-namespace="mediamanager" data-event="click" data-method="galeria.actions.remove" data-relpath="__img_src_full_" data-nomfoto="__name__"><span class="glyphicon glyphicon-trash"></span></button>
+            </div>
+            <div class="form-group fotofija-galeria-inputs fotofija-galeria-inputs-hidden">
+                <div class="form-group">
+                    <label for="_galeria_desc_temporal__numfoto__">_lang_get_message('galeria_prontus_image_desc')_</label>
+                    <textarea id="_galeria_desc_temporal__numfoto__" data-numfoto="__numfoto__" class="noradius form-control galeria_desc_temporal_list" cols="110" rows="2"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="_galeria_cred_temporal__numfoto__">_lang_get_message('galeria_prontus_image_credit')_</label>
+                    <input id="_galeria_cred_temporal__numfoto__" data-numfoto="__numfoto__" type="text" class="noradius form-control galeria_cred_temporal_list" value="">
+                </div>
+<!--SEO_MV-->
+<!--LOOP_VISTAS-->
+                <div class="form-group">
+                    <label for="">Descripción de la imagen %%_mv%%</label>
+                    <textarea id="_galeria_desc_temporal__numfoto___%%_mv%%" data-numfoto="__numfoto__" class="noradius form-control galeria_desc_temporal_list" cols="110" rows="2"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="">Crédito de la imagen %%_mv%%</label>
+                    <input id="_galeria_cred_temporal__numfoto___%%_mv%%" data-numfoto="__numfoto__" type="text" class="noradius form-control galeria_cred_temporal_list" value="">
+                </div>
+<!--/LOOP_VISTAS-->
+<!--/SEO_MV-->
+            </div>
+        </div>
+    </div>
+</script>
+
+<script id="_galeria_foto_input_tpl" type="text/template">
+    <input type="hidden" class="fotofija-galeria name-__inputname__" name="__inputname__" value="__relfoto__">
+    <input type="hidden" name="_maxw__inputname__" value="__w__">
+    <input type="hidden" name="_maxh__inputname__" value="__h__">
+    <input type="hidden" name="chk_cuadrar___inputname__" value="__fit__">
+</script>
+
+<script id="_galeria_desccred_tpl" type="text/template">
+    <input type="hidden" id="txt_galeria_descripcion_foto__idx__" name="txt_galeria_descripcion_foto__idx__" value="__desc__">
+    <input type="hidden" id="txt_galeria_credito_foto__idx__" name="txt_galeria_credito_foto__idx__" value="__cred__">
+<!--SEO_MV-->
+<!--LOOP_VISTAS-->
+    <input type="hidden" id="txt_galeria_descripcion_foto__idx___%%_mv%%" name="txt_galeria_descripcion_foto__idx___%%_mv%%" value="__desc_%%_mv%%__">
+    <input type="hidden" id="txt_galeria_credito_foto__idx___%%_mv%%" name="txt_galeria_credito_foto__idx___%%_mv%%" value="__cred_%%_mv%%__">
+<!--/LOOP_VISTAS-->
+<!--/SEO_MV-->
+</script>
+
+<script>$(document).ready(function () { MediaManager.galeria.init(); });</script>

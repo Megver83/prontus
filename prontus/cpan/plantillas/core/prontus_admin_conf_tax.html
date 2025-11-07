@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_tax_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script>
+        // Variables globales usadas para el publicador.
+        $(document).ready(function () {
+            Opciones.validarMaxartics('%%taxport_maxartics%%');
+            Opciones.validarTaxNivCero('%%taxonomia_niveles%%');
+        });
+    </script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_tax_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+               <!-- INICIO CONTENIDO PRINCIPAL -->
+               <div class="pad-top-bot5 row rowfix">
+                <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="nextwhite">
+                                <div class="pad-top-bot10">
+                                    <form name="frmCFG-TAX" id="frmCFG-TAX" method="post">
+                                        <input type="hidden" name="_cfg" value="tax">
+                                        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                        <input type="hidden" name="TAXPORT_ORDEN" value="">
+                                        <div class="nextwhite">
+                                            <div class="pad-top-bot10">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>TAXONOMIA_NIVELES</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_niveles')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <select name="TAXONOMIA_NIVELES" class="h30px noradius pad-top-bot4 form-control">
+                                                            <option value="0" %%taxonomia_niveles_0%%>0</option>
+                                                            <option value="1" %%taxonomia_niveles_1%%>1</option>
+                                                            <option value="2" %%taxonomia_niveles_2%%>2</option>
+                                                            <option value="3" %%taxonomia_niveles_3%%>3</option>
+                                                        </select>
+                                                        <div id="msg-taxniv-cero" class="alert alert-warning hide-element">
+                                                            _lang_get_message('conf_admin_tax_niveles_msg')_
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>TAXPORT_ORDEN</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_orden')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <label>_lang_get_message('global_sort_label')_</label>
+                                                        <select name="TAXPORT_ORDEN_TIPO" class="h30px noradius pad-top-bot4 form-control">
+                                                            <option value="PUBLICACION" %%taxport_orden_pub%%>_lang_get_message('global_open_publishing')_</option>
+                                                            <option value="TITULAR" %%taxport_orden_tit%%>_lang_get_message('global_title_case')_</option>
+                                                            <option value="CREACION" %%taxport_orden_cre%%>_lang_get_message('global_creation')_</option>
+                                                        </select>
+                                                        <label>_lang_get_message('global_type_label')_</label>
+                                                        <select name="TAXPORT_ORDEN_ORD" class="h30px noradius pad-top-bot4 form-control">
+                                                            <option value="DESC" %%taxport_orden_desc%%>_lang_get_message('global_order_desc')_</option>
+                                                            <option value="ASC" %%taxport_orden_asc%%>_lang_get_message('global_order_asc')_</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>TAXPORT_MAXARTICS</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_maxartics')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="TAXPORT_MAXARTICS" value="%%taxport_maxartics%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                        <div id="msg-maxartics" class="alert alert-warning hide-element">
+                                                            _lang_get_message('conf_admin_tax_maxartics_msg')_
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>TAXPORT_MAX_WORKERS</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_max_workers_prompt')_ <a href="http://develop.prontus.cl/prontus_desarrollo_v12_0/instalacion-y-configuracion/configuracion-de-categorias-nombre-del-prontus-tax-cfg" target="_blank" rel="noopener noreferrer">_lang_get_message('conf_admin_tax_max_workers_link_text')_</a>.</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="TAXPORT_MAX_WORKERS" value="%%taxport_max_workers%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>NUM_RELAC_DEFAULT</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_num_relac_default')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="NUM_RELAC_DEFAULT" value="%%num_relac_default%%" class="h30px noradius pad-top-bot4 form-control" maxlength="3">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>TAXPORT_ARTXPAG</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_artxpag')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="TAXPORT_ARTXPAG" value="%%taxport_artxpag%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>TAXPORT_TIPO_PAGINACION</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_tipo_paginacion')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="radio" name="TAXPORT_TIPO_PAGINACION" id="TAXPORT_TIPO_PAGINACION_V0" value="0" %%taxport_tipo_paginacion_v0%%>
+                                                        <label for="TAXPORT_TIPO_PAGINACION_V0">_lang_get_message('conf_admin_global_type_pag_classic')_</label>
+                                                        <span class="help-block">_lang_get_message('conf_admin_global_type_pag_classic_msg')_</span>
+                                                        <input type="radio" name="TAXPORT_TIPO_PAGINACION" id="TAXPORT_TIPO_PAGINACION_V1" value="1" %%taxport_tipo_paginacion_v1%%>
+                                                        <label for="TAXPORT_TIPO_PAGINACION_V1">_lang_get_message('conf_admin_global_type_pag_short')_</label>
+                                                        <span class="help-block">_lang_get_message('conf_admin_global_type_pag_short_msg')_</span>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>TAXPORT_PAGCORTA_MAXPAGS</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_pagcorta_maxpags')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="TAXPORT_PAGCORTA_MAXPAGS" value="%%taxport_pagcorta_maxpags%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>TAXPORT_DINAMICAS</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_tax_dinamicas_prompt')_<br>_lang_get_message('conf_admin_tax_dinamicas_prompt2')_<br>_lang_get_message('conf_admin_tax_dinamicas_prompt3')_ <a href="https://develop.prontus.cl/prontus_desarrollo_v12_0/instalacion-y-configuracion/configuracion-del-servidor#vtxt_cuerpo_T5"><strong>_lang_get_message('conf_admin_tax_dinamicas_link_text')_</strong></a> _lang_get_message('conf_admin_tax_dinamicas_prompt4')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="radio" name="TAXPORT_DINAMICAS" id="TAXPORT_DINAMICAS_SI" value="SI" %%taxport_dinamicas_si%%>
+                                                        <label class="pad-lef-rig10" for="TAXPORT_DINAMICAS_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="TAXPORT_DINAMICAS" id="TAXPORT_DINAMICAS_NO" value="NO" %%taxport_dinamicas_no%%>
+                                                        <label class="pad-lef-rig10" for="TAXPORT_DINAMICAS_NO">_lang_get_message('global_radio_disable')_</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                                <div class="pad-top-bot10">
+                                    <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                       <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                    <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                       <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

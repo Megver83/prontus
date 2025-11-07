@@ -1,0 +1,69 @@
+<form action="/cgi-cpn/prontus_form_delete.cgi" id="backupDatos">
+    <input type="hidden" name="_prontus_id" id="prontus" value="%%_prontus_id%%">
+    <input type="hidden" name="_ts" id="ts" value="%%_ts%%">
+    <input type="hidden" name="_format" id="_format" value="csv">
+    <input type="hidden" name="_encoding" id="_encoding" value="utf-8">
+    <input type="hidden" name="_date_filter" id="_date_filter" value="0">
+    <input type="hidden" name="_date_start" id="_date_start" value="">
+    <input type="hidden" name="_date_end" id="_date_end" value="">
+</form>
+<!--RESULT_ERROR-->
+<div class="mar-top-bot10 alert alert-next-normal pad-top-bot10" role="alert" id="msg-error" display="%%show_error%%">
+    <span id="error-data">%%error_msg%%</span>
+</div>
+<!--/RESULT_ERROR-->
+<!--RESULT_SUCCESS-->
+<div class="checkbox margin-right-15 pull-left">
+    <label class="control-label"><input type="checkbox" id="_usar_rangos" value="1"> _lang_get_message('form_list_filter_by_date')_</label>
+</div>
+<div class="form-group form-group-sm input-group w320px">
+    <input type="text" id="_form_fecha_ini" placeholder="Fecha de Inicio" class="noradius form-control campo_fecha_form" maxlength="10" autocomplete="off">
+    <span class="w30px h30px mar-lef-rig5 hovgray circleradius pad-top-bot8 pad-lef-rig5 noborder int-txtnextgray2 txtnextgray2 pad-top-bot7 nobg input-group-addon glyphicon glyphicon-calendar top-0" aria-hidden="true"></span>
+    <input type="text" id="_form_fecha_fin" placeholder="Fecha Final" class="noradius form-control campo_fecha_form" maxlength="10" autocomplete="off">
+    <span class="w30px h30px mar-lef-rig5 hovgray circleradius pad-top-bot8 pad-lef-rig5 noborder int-txtnextgray2 txtnextgray2 pad-top-bot7 nobg input-group-addon glyphicon glyphicon-calendar top-0" aria-hidden="true"></span>
+</div>
+<button onclick="Fid.generarArchivoForm();" type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm">
+    <span class="fas fa-download"></span> _lang_get_message('form_list_generate_file')_
+</button>
+<!--PROFILE_GROUP_FORM_DELETE-->
+<button onclick="Fid.eliminarArchivo();" type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm">
+    <span class="glyphicon glyphicon-remove"></span> _lang_get_message('form_list_delete_all')_
+</button>
+<!--/PROFILE_GROUP_FORM_DELETE-->
+<div id="msg-loading" class="hide-element">
+    <div class="mar-top-bot10 alert alert-next-normal pad-top-bot10"> _lang_get_message('form_list_file_generated')_</div>
+    <div class="progress mar-top-bot10" >
+        <div class="noradius progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
+            <span class="sr-only">100% _lang_get_message('form_list_complete')_</span>
+        </div>
+    </div>
+</div>
+<div id="msg-link" class="hide-element">
+    <a class="mar-lef-rig0 mar-top-bot20 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 btn  btn-sm" type="button" href="#" id="link-csv">
+        <span class="txtnextgray2 fas fa-download"></span> _lang_get_message('form_list_download_file')_
+    </a>
+</div>
+<!--PROFILE_GROUP_FORM_DELETE-->
+<div class="mar-top-bot10 alert alert-next-normal pad-top-bot10"> _lang_get_message('form_list_delete_attach')_</div>
+<!--/PROFILE_GROUP_FORM_DELETE-->
+<div class="pad-top-bot20 ">
+    _lang_get_message('form_list_file_explanation')_
+</div>
+</div>
+<div class="" id="content-box">
+    <div class="row rowfix mar-top-bot0 nextgray1 pad-lef-rig10 pad-top-bot10">
+        %%loop_head%%
+        <div class="txtnextgray2 col-xs-24 col-sm-3 word-break-all">
+            %%head_name%%
+        </div>
+        %%/loop_head%%
+    </div>
+    %%loop_row%%
+    <div class="row rowfix pad-top-bot5 int-nextgray0">
+        %%loop_item%%
+        <div class="col-xs-24 col-sm-3 word-break-all">%%item_value%%</div>
+        %%/loop_item%%
+    </div>
+    %%/loop_row%%
+</div>
+<!--/RESULT_SUCCESS-->

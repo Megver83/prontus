@@ -1,0 +1,34 @@
+<div class="form-group">
+    <div class="tagname tagname_typeahead">
+        <input type="hidden" name="_tags" id="_tags" value="" >
+        <label for="_temptags4">_lang_get_message('global_tags')_</label>
+        <input type="text" name="_temptags4" class="noradius form-control"  id="_temptags4" value="%%_tags4fid%%">
+    </div>
+    <input type="hidden" name="_tags4fid" id="_tags4fid" value="">
+    <!-- BUTTON TRIGGER MODAL -->
+    <button type="button" class="int-nextgray2 mar-top-bot7 monlight nextgray2 noborder pad-lef-rig15 pad-top-bot4 pt9 radius15" data-toggle="modal" data-target="#tag_list">_lang_get_message('tags_fid_view_all')_</button>
+</div>
+<!-- MODAL -->
+<div class="modal" id="tag_list" tabindex="-1" role="dialog" aria-labelledby="tag_list_label">
+    <div class="modal-dialog" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true" class="pt30">&times;</span></button>
+                <h4 class="iblock modal-title" id="tag_list_label">_lang_get_message('global_tags')_</h4>
+                <div class="form-group mar-top-bot10">
+                    <input type="test" class="form-control noradius h35px pad-top0 pad-bot5 pad-lef-rig5" id="tags_search_input" aria-describedby="tagsSearch" placeholder="_lang_get_message('tags_fid_search')_">
+                </div>
+            </div>
+            <div class="modal-body" style="height:400px;overflow-y:auto">
+                <div class="row">
+                    <div class="mar-lef-rig0 col-md-24 col-md-offset-2">
+                        <div class="my_tag_buttons" id="my_tag_buttons"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_seo_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_seo_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-SEO" id="frmCFG-SEO" method="post">
+                                    <input type="hidden" name="_cfg" value="seo">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h4>_lang_get_message('conf_admin_seo_tit_global')_</h4>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <p class="help-block">_lang_get_message('conf_admin_seo_global_msg')_</p>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>_lang_get_message('conf_admin_seo_name_site')_</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_seo_name_site_msg')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="text" name="SEO_GLOBAL_ID" value="%%seo_global_id%%" class="h30px noradius pad-top-bot4 form-control">
+                                            </div>
+                                        </div>
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h4>_lang_get_message('conf_admin_seo_tit_rrss')_</h4>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>_lang_get_message('conf_admin_seo_tt_handle')_</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_tt_handle_msg')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_TWITTER_HANDLE" value="%%seo_twitter_handle%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>_lang_get_message('conf_admin_seo_fb_id')_</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_fb_id_msg')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_FB_ID" value="%%seo_fb_id%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h4>_lang_get_message('conf_admin_seo_tit_api_seo')_</h4>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <p class="help-block">_lang_get_message('conf_admin_seo_tit_api_seo_msg')_</p>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>_lang_get_message('conf_admin_seo_api_habilitado')_</h5>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="SEO_API_HABILITADO" id="SEO_API_HABILITADO_SI" value="SI" %%SEO_API_HABILITADO_SI%%>
+                                                    <label for="SEO_API_HABILITADO_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="SEO_API_HABILITADO" id="SEO_API_HABILITADO_NO" value="NO" %%SEO_API_HABILITADO_NO%%>
+                                                    <label for="SEO_API_HABILITADO_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_API_KEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_api_key')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_API_KEY" value="%%seo_api_key%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_API_SERVER</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_api_server')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_API_SERVER" value="%%seo_api_server%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_API_PORT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_api_port')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_API_PORT" value="%%seo_api_port%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_API_VERSION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_api_version')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_API_VERSION" value="%%seo_api_version%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h4>_lang_get_message('conf_admin_seo_field_art')_</h4>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <p class="help-block">_lang_get_message('conf_admin_seo_field_art_msg')_</p>
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h5>_lang_get_message('conf_admin_seo_field_title')_</h5>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_NAME_TITULAR</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_name_tit')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_NAME_TITULAR" value="%%seo_name_titular%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>SEO_MIN_CARACTERES_TITULAR</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_seo_min_character_tit')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="SEO_MIN_CARACTERES_TITULAR" value="%%seo_min_caracteres_titular%%" class="h30px noradius pad-top-bot4 form-control">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>SEO_MAX_CARACTERES_TITULAR</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_seo_max_character_tit')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="SEO_MAX_CARACTERES_TITULAR" value="%%seo_max_caracteres_titular%%" class="h30px noradius pad-top-bot4 form-control">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>SEO_MIN_PALABRAS_TITULAR</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_seo_min_words_tit')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="SEO_MIN_PALABRAS_TITULAR" value="%%seo_min_palabras_titular%%" class="h30px noradius pad-top-bot4 form-control">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>SEO_MAX_PALABRAS_TITULAR</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_seo_max_words_tit')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="SEO_MAX_PALABRAS_TITULAR" value="%%seo_max_palabras_titular%%" class="h30px noradius pad-top-bot4 form-control">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h5>_lang_get_message('conf_admin_seo_slug_tit')_</h5>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_NAME_SLUG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_slug_name')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_NAME_SLUG" value="%%seo_name_slug%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MIN_CARACTERES_SLUG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_slug_min_character')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MIN_CARACTERES_SLUG" value="%%seo_min_caracteres_slug%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MAX_CARACTERES_SLUG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_slug_max_character')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MAX_CARACTERES_SLUG" value="%%seo_max_caracteres_slug%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h5>_lang_get_message('conf_admin_seo_description_tit')_</h5>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_NAME_DESCRIPCION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_description_name')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_NAME_DESCRIPCION" value="%%seo_name_descripcion%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MIN_CARACTERES_DESCRIPCION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_description_min_character')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MIN_CARACTERES_DESCRIPCION" value="%%seo_min_caracteres_descripcion%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MAX_CARACTERES_DESCRIPCION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_description_max_character')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MAX_CARACTERES_DESCRIPCION" value="%%seo_max_caracteres_descripcion%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MIN_PALABRAS_DESCRIPCION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_description_min_words')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MIN_PALABRAS_DESCRIPCION" value="%%seo_min_palabras_descripcion%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MAX_PALABRAS_DESCRIPCION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_description_max_words')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MAX_PALABRAS_DESCRIPCION" value="%%seo_max_palabras_descripcion%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h5>_lang_get_message('conf_admin_seo_vtxt_tit')_</h5>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_NAME_CUERPO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_vtxt_name')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_NAME_CUERPO" value="%%seo_name_cuerpo%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MIN_CARACTERES_CUERPO</h5>
+                                                    <span class="help-block">%%_lang_get_message('conf_admin_seo_vtxt_min_character)%%</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MIN_CARACTERES_CUERPO" value="%%seo_min_caracteres_cuerpo%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MAX_CARACTERES_CUERPO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_vtxt_max_character')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MAX_CARACTERES_CUERPO" value="%%seo_max_caracteres_cuerpo%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MIN_PALABRAS_CUERPO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_vtxt_min_words')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MIN_PALABRAS_CUERPO" value="%%seo_min_palabras_cuerpo%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MAX_PALABRAS_CUERPO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_seo_vtxt_max_words')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEO_MAX_PALABRAS_CUERPO" value="%%seo_max_palabras_cuerpo%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

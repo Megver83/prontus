@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>_lang_get_message('multitag_admin_title')_ | %%_prontus_id%%</title>
+        %%macro(common/head.html)%%
+        <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_PRONTUS_VERSION_CORTA%%"></script>
+        <script src="/prontus/cpan/js-local/MantenedorMultiTag.class.js?ver=%%_prontus_version_corta%%"></script>
+    </head>
+    <body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+        <!-- NAVBAR -->
+        %%macro(common/navbar.html)%%
+        <!-- /NAVBAR -->
+        <!-- CONTAINER-FLUID -->
+        <div class="full-height monlight pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="monlight full-height row">
+                <!-- SIDEBAR -->
+                %%macro(common/sidebar.html)%%
+                <!-- /SIDEBAR -->
+                <!-- CONTENIDO -->
+                <div class="full-height pt9 monlight inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 artic-search">
+                    <div class="row">
+                        <div class="col-sm-24 col-md-24 col-lg-24"><h3 class="pull-left">_lang_get_message('multitag_admin_title')_</h3></div>
+                    </div>
+                    <div class="pad-bot5 bbordergray2 row">
+                        <div class="col-sm-24 col-md-24 col-lg-24">
+                            <div class="alert alert-next-normal hide-element" id="concurrency"></div>
+                        </div>
+                    </div>
+                    <!-- ACCIONES -->
+                    <div class="row" id="acciones-tax">
+                        <div class="mar-top-bot10 col-xs-24 col-sm-24 col-md-24 col-lg-24">
+                            <button class="actualizar-selectores mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-xs pull-left" data-tipo="secciones" title="_lang_get_message('multitag_admin_update_view_button')_">
+                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-refresh"></span> _lang_get_message('multitag_admin_update_view')_
+                            </button>
+                            <button class="btn pt9 mar-lef5 pull-right txtnextwhite int-txtnextwhite hovwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" id="importar-tags-jerarquicos">
+                                <span type="submit" class="txtnextwhite int-txtnextwhite glyphicon glyphicon-import"></span> _lang_get_message('global_import')_
+                            </button>
+                            <button class="btn mar-lef5 pull-right pt9 txtnextwhite int-txtnextwhite hovwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" id="exportar-tags-jerarquicos">
+                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-export"></span> _lang_get_message('global_export')_
+                            </button>
+                            <button id="borrar-cache-mtag" class="mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-xs pull-right" title="_lang_get_message('multitag_admin_delete_cache_button')_">
+                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-trash"></span> _lang_get_message('multitag_admin_delete_cache')_
+                            </button>
+                        </div>
+                    </div>
+                    <!-- FIN ACCIONES -->
+                    <div class="row">
+                        <div class="col-sm-24 col-md-24 col-lg-24">
+                            <!-- TABS -->
+                            <ul id="multitag-tabs" class="nav nav-tabs bbordernone nextwhite mar-bot5" role="tablist">
+                                <li role="presentation" class="w170px mar-lef1 noradius txtnextblack active"><a class="mar0 noradius nextwhite noborder int-nextwhite nextwhite txtnextblack int-txtnextblack borblack" href="#port_secciones" aria-controls="port_secciones" role="tab" data-toggle="tab">_lang_get_message('global_sections')_</a></li>
+                                <li role="presentation" class="w170px mar-lef1 noradius txtnextblack"><a class="mar0 noradius nextwhite noborder int-nextwhite nextwhite txtnextblack int-txtnextblack borblack" href="#port_temas" aria-controls="port_temas" role="tab" data-toggle="tab">_lang_get_message('global_topics')_</a></li>
+                                <li role="presentation" class="w170px mar-lef1 noradius txtnextblack"><a class="mar0 noradius nextwhite noborder int-nextwhite nextwhite txtnextblack int-txtnextblack borblack" href="#port_subtemas" aria-controls="port_subtemas" role="tab" data-toggle="tab">_lang_get_message('global_subtopics')_</a></li>
+                            </ul>
+                            <!-- FIN TABS -->
+                            <div id="tabpanels" class="autoheight1 pad-bot10 mar-bot5 tbordergray2 noborder tab-content nextwhite pad-top-bot0 pad-lef-rig0">
+                                <div role="tabpanel" class="tab-pane fade active in" class="auxi" id="port_secciones">
+                                    %%macro(admin_multitag_secciones.html)%%
+                                </div>
+                                <div role="tabpanel" class="tab-pane fade" class="auxi" id="port_temas">
+                                    %%macro(admin_multitag_temas.html)%%
+                                </div>
+                                <div role="tabpanel" class="tab-pane fade" class="auxi" id="port_subtemas">
+                                    %%macro(admin_multitag_subtemas.html)%%
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- /CONTENIDO .ADMIN-PORT -->
+            </div>
+        </div>
+        <!-- /CONTAINER-FLUID -->
+        <!-- Modal -->
+        <div class="modal fade" id="modal_tags" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content"></div>
+            </div>
+        </div>
+        <div class="modal fade" id="modal_tags_import" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                    <div class="w100 noborder modal-header">
+                        <h4 class="iblock modal-title" id="myModalLabel">_lang_get_message('multitag_admin_import_tags')_</h4>
+                    </div>
+                    <!--content-->
+                    <div class="modal-body col-xs-24">
+                        <div class="wrapper">
+                            <div class="row">
+                                <div class="col-xs-24">
+                                    <form  name="form1" id="form1" enctype="multipart/form-data">
+                                        <input type="hidden" name="prontus_id" id="prontus_id" value="%%_prontus_id%%">
+                                        <div class="row">
+                                            <div class="msg-error hide-element">
+                                                <div class="col-xs-16 col-xs-offset-4 text-center alert alert-danger">
+                                                    <p></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="alert">
+                                                <div class="form-group">
+                                                    <label for="FILE1" >_lang_get_message('global_select_file_import')_</label>
+                                                    <input type="file" class="pad-lef-rig5 pad-top-bot5 filestyle" name="FILE1" id="FILE1" accept=".xml" required>
+                                                </div>
+                                                <div class="row txtnextgray2 padding-left-20">
+                                                    <p>
+                                                        <strong>_lang_get_message('multitag_admin_format_file')_</strong>
+                                                        <ul class="margin-left-15">
+                                                            <li>_lang_get_message('multitag_admin_file_description1')_</li>
+                                                            <li>_lang_get_message('multitag_admin_file_description2')_</li>
+                                                            <li>_lang_get_message('multitag_admin_file_description3')_</li>
+                                                        </ul>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-24 alert alert-next-normal">
+                                                <span class="importante">
+                                                    <strong><span class="glyphicon glyphicon-alert"></span> _lang_get_message('global_important_upper')_:</strong>
+                                                    _lang_get_message('multitag_admin_import_msg')_
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--/content-->
+                    <div class="noborder modal-footer">
+                        <button type="button" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                        <button type="submit" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm" form="form1"><span>_lang_get_message('global_import')_</span></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+        $(document).ready(function() {
+            if(Admin.dir_cgi_cpn !== '') {
+                MantenedorMultiTag.init('%%_prontus_id%%');
+            } else {
+                MantenedorMultiTag.idInterval = setInterval(function() {
+                    if(Admin.dir_cgi_cpn !== '') {
+                        clearInterval(MantenedorMultiTag.idInterval);
+                        MantenedorMultiTag.init('%%_prontus_id%%');
+                    }
+                }, 100);
+            }
+        });
+        </script>
+
+<script id="_multitag_row_tpl" type="text/template">
+    <div class="row datos mar-bot5" id="__type_____id__">
+        <div class="col-xs-24 col-sm-2 text-center campo-id"><p>__id__</p></div>
+        <div class="col-xs-5 campo-display campo-nombre"><p>__nombre__</p></div>
+        <!--VISTA_LOOP_ROW-->
+        <div class="col-xs-5 campo-display campo-nombre-%%_nom_vista%% %%_vista_style%%"><p>__nombre_%%_nom_vista%%__</p></div>
+        <!--/VISTA_LOOP_ROW-->
+        <div class="col-xs-6 campo-display campo-friendly"><p><a href="__url__" target="_blank">__friendly__</a></p></div>
+        <div class="col-xs-4 botones acciones">
+            <a href="__url__" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs copiar-link" title="_lang_get_message('global_copy_link_label')_">
+                <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-link"></span>
+            </a>
+            <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs editar" title="_lang_get_message('global_edit')_">
+                <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-pencil"></span>
+            </a>
+            <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs borrar" title="_lang_get_message('global_label_delete')_">
+                <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-trash"></span>
+            </a>
+        </div>
+        <div class="col-xs-4 botones edicion" style="display:none">
+            <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs guardar" title="_lang_get_message('global_save')_">
+                <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-floppy-disk"></span>
+            </a>
+            <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs cancelar" title="_lang_get_message('global_cancel')_">
+                <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-remove"></span>
+            </a>
+        </div>
+        <div class="col-xs-4 loading" style="display:none">
+            <i class="fas fa-cog fa-spin fa-2x fa-fw" aria-hidden="true"></i>
+        </div>
+    </div>
+</script>
+
+<script id="_multitag_edit_tpl" type="text/template">
+    <div class="col-xs-5 campo-edit"><input type="text" name="edit-nombre" maxlength="64" value="__nombre__" class="w100"></div>
+    <!--VISTA_LOOP_ROW-->
+    <div class="col-xs-5 campo-edit campo-nombre-%%_nom_vista%% %%_vista_style%%"><input type="text" name="edit-nombre-%%_nom_vista%%" maxlength="64" class="w100" value="__nombre_%%_nom_vista%%__"></div>
+    <!--/VISTA_LOOP_ROW-->
+    <div class="col-xs-6 campo-edit campo-friendly"><input type="text" name="edit-friendly" maxlength="64" class="w100" value="__friendly__"></div>
+</script>
+
+%%macro(common/footer_prontus.html)%%
+    </body>
+</html>

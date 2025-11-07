@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('s3_browser_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <link rel="stylesheet" href="/prontus/cpan/js-local/file-explorer/file-explorer.css">
+    <link rel="stylesheet" href="/prontus/front/prontusPlayer5/css/prontusPlayer5.min.css">
+    <script src="/prontus/front/prontusPlayer5/prontusPlayer5.min.js"></script>
+</head>
+<body class="bodysite monlight pt10" data-prontus-id="%%_prontus_id%%">
+    %%macro(common/navbar.html)%%
+    <!-- container-fluid -->
+    <div class="container-fluid padding-5 over-hidden-x pad-top50">
+        <div class="row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div class="full-height pt9 inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21">
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('s3_browser_title')_</h3>
+                    </div>
+                </div>
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="col-xs-24">
+                        <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm pull-left margin-bottom-5 margin-right-5" href="#" id="feRefresh" data-userid="">
+                            <span class="glyphicon glyphicon-refresh"> </span>
+                            <span>_lang_get_message('global_refresh')_</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="col-xs-24">
+                        <div id="filemanager" style="height: 70vh; max-height: 600px; position: relative;"></div>
+                        <a href="#" id="downloadFile" download="" target="_blank" style="display: none;"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal -->
+    <div class="modal fade" id="modalPreview" tabindex="-1" role="dialog" aria-labelledby="modalPreviewLabel" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <h4 class="modal-title">_lang_get_message('global_preview')_</h4>
+                </div>
+                <div class="modal-body" id="modalPreviewContenido">
+                    <iframe src="" frameborder="0" width="100%" height="500" id="previewIframe"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalPreviewVideo" tabindex="-1" role="dialog" aria-labelledby="modalPreviewVideoLabel" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <h4 class="modal-title">_lang_get_message('global_preview')_</h4>
+                </div>
+                <div class="modal-body" id="modalPreviewVideoContenido">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/prontus/cpan/js-local/file-explorer/file-explorer.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/file-explorer/customTool_download.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/file-explorer/customTool_delete.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/s3_browser.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            s3_browser.init("%%path%%");
+        });
+    </script>
+    <script type="text/template" id="pplpayer">
+        <video id="video-pp" class="video-js vjs-prontus-skin" controls width="640" height="320" preload="none" style="margin: 0 auto;">
+            <p class="vjs-no-js">
+                To view this video please enable JavaScript, and consider upgrading to a web browser that
+                <a href="https://videojs.com/html5-video-support/" target="_blank" rel="noopener noreferrer">supports HTML5 video</a>
+            </p>
+        </video>
+    </script>
+  </body>
+</html>

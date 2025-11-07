@@ -1,0 +1,27 @@
+<div class="row">
+    <div class="col-xs-12">
+        <input type="hidden" name="_path_file" id="_path_file" value="%%path_file%%">
+        <input type="hidden" name="text_file" id="text_file" value="">
+        <div class="ruta">
+            <h3 class="mar-top-bot0">_lang_get_message('global_file')_:<br>
+            %%path_file_label%%</h3>
+        </div>
+    </div>
+    <div class="col-xs-12" id="acciones">
+        <!--CERRAR-->
+        <button type="button" class="mar-top-bot0 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-xs mar-rig5 pull-right" title="Cierra el archivo actual" data-dismiss="modal">
+            <span class="txtnextwhite int-txtnextwhite fas fa-times"></span> _lang_get_message('global_close')_
+        </button>
+    </div>
+</div>
+<div class="row mar-top15">
+    <div class="col-xs-24">
+        <div class="atributos">
+            <div class="aleft name">_lang_get_message('global_download_file')_:
+                <a target="_blank" href="%%path_file%%"> %%_file_nom%%</a>
+            </div>
+            <div class="aleft name">_lang_get_message('global_modification_date')_: %%_file_mod%%</div>
+            <div class="aleft name">_lang_get_message('global_file_size')_: %%_file_siz%%</div>
+        </div>
+    </div>
+</div>

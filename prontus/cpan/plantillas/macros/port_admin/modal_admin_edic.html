@@ -1,0 +1,106 @@
+<div class="modal fade" id="modal_admin_edic" tabindex="-1" role="dialog" aria-labelledby="admin-edic-title">
+    <div class="modal-dialog" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title" id="admin-edic-title">_lang_get_message('modal_edic_title')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <ul class="nav nav-tabs bbordernone" role="tablist">
+                    <li role="presentation" class="nodot w170px mar-lef1 noradius active">
+                        <a class="mar0 radius5 noborder int-nextwhite txtnextgray2 int-txtnextgray2 borwhite" href="#port_edic_ultimas" aria-controls="port_edic_ultimas" role="tab" data-toggle="tab">_lang_get_message('modal_edic_last_edit')_</a></li>
+                    <li role="presentation" class="nodot w170px mar-lef1 noradius">
+                        <a class="mar0 radius5 noborder int-nextwhite txtnextgray2 int-txtnextgray2 borwhite" href="#port_edic_anteriores" aria-controls="port_edic_anteriores" role="tab" data-toggle="tab">_lang_get_message('modal_edic_previous_edit')_</a></li>
+                    <li role="presentation" class="nodot w170px mar-lef1 noradius">
+                        <a class="mar0 radius5 noborder int-nextwhite txtnextgray2 int-txtnextgray2 borwhite" href="#port_edic_nueva" aria-controls="port_edic_nueva" role="tab" data-toggle="tab"><span class="glyphicon glyphicon-plus"></span> _lang_get_message('modal_edic_new_edit')_</a></li>
+                </ul>
+                <div class="mar-top1 tbordergray2 noborder tab-content nextwhite pad-top-bot30 pad-lef-rig20">
+                    <div role="tabpanel" class="tab-pane fade in active" id="port_edic_ultimas">
+                        <table class="table table-condensed" id="tabla_edic_ultimas">
+                            <thead>
+                                <tr>
+                                    <th>_lang_get_message('global_public_date')_</th>
+                                    <th>_lang_get_message('global_col_name')_</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!--PORT_EDIC_ULTIMAS-->
+                                <tr data-edic="%%_nombre_edic%%">
+                                    <td><a href="%%_ver_edic%%" target="_blank">%%_fecha_edic%%</a></td>
+                                    <td>%%_nombre_edic%%</td>
+                                    <td align="right">
+                                        <button class="btn btn-%%ed_vigente%% btn-xs edic-toogle-vigencia" data-vigencia="%%ed_vigente_status%%" title="_lang_get_message('modal_edic_edit_is')_: %%ed_vigente_status_name%%"><span class="glyphicon glyphicon-ok"></span></button>
+                                        <button class="btn btn-danger btn-xs edic-borrar"><span class="glyphicon glyphicon-trash"></span></button>
+                                    </td>
+                                </tr>
+                                <!--/PORT_EDIC_ULTIMAS-->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div role="tabpanel" class="tab-pane fade" id="port_edic_anteriores">
+                        <table class="table table-condensed" id="tabla_edic_anteriores">
+                            <thead>
+                                <tr>
+                                    <th>_lang_get_message('global_public_date')_</th>
+                                    <th>_lang_get_message('global_col_name')_</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!--PORT_EDIC_ANTERIORES-->
+                                <tr data-edic="%%_nombre_edic%%">
+                                    <td><a href="%%_ver_edic%%" target="_blank">%%_fecha_edic%%</a></td>
+                                    <td>%%_nombre_edic%%</td>
+                                    <td align="right">
+                                        <button class="btn btn-%%ed_vigente%% btn-xs edic-toogle-vigencia" data-vigencia="%%ed_vigente_status%%" title="_lang_get_message('modal_edic_edit_validity')_"><span class="glyphicon glyphicon-ok"></span></button>
+                                        <button class="btn btn-danger btn-xs edic-borrar"><span class="glyphicon glyphicon-trash"></span></button>
+                                    </td>
+                                </tr>
+                                <!--/PORT_EDIC_ANTERIORES-->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div role="tabpanel" class="tab-pane fade" id="port_edic_nueva">
+                        <form name="frmNuevaEdicion">
+                            <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                            <input type="hidden" name="ED_NOM" value="">
+                            <p>_lang_get_message('modal_edic_complete_fields')_</p>
+                            <div class="form-group">
+                                <label for="ED_FECCORTA">_lang_get_message('global_public_date')_</label>
+                                <input type="text" name="ED_FECCORTA" id="ED_FECCORTA" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control datepicker" autocomplete="off">
+                            </div>
+                            <div class="checkbox">
+                                <label>
+                                    <input type="checkbox" name="ED_VIGENTE" value="SI">
+                                    _lang_get_message('modal_edic_edit_valid')_
+                                </label>
+                            </div>
+                            <div class="form-group">
+                                <label for="edicBase">_lang_get_message('modal_edic_copy_arts')_</label>
+                                <select name="Cmb_EDIC" id="edicBase" class="form-control">
+                                    <option value="">- _lang_get_message('global_option_none_fem')_ -</option>
+                                    <!--PORT_ALL_EDICS-->
+                                    <option value="%%_nombre_edic%%">%%_fecha_edic%%</option>
+                                    <!--/PORT_ALL_EDICS-->
+                                </select>
+                            </div>
+                            <div class="form-group hide-element" id="selPortsToCopy">
+                                <span class="txtnextbold">_lang_get_message('modal_edic_select_port_copy')_</span>
+                                <ul class="list-unstyled list-inline">
+                                    <!--NOT_BASE_PORT_LIST-->
+                                    <li><input type="checkbox" name="selPorts-%%_portname%%" id="%%_portname%%" value="%%_portname%%" checked="checked"> <label for="%%_portname%%">%%_portname%%</label></li>
+                                    <!--/NOT_BASE_PORT_LIST-->
+                                </ul>
+                            </div>
+                            <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-primary" name="btnPortEdicNueva"><span class="far fa-save"></span> _lang_get_message('modal_edic_save_edit')_</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+            </div>
+        </div>
+    </div>
+</div>

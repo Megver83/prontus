@@ -1,0 +1,65 @@
+<!--MODAL_UPLOAD_MULTIMEDIA-->
+<div class="modal fade" tabindex="-1" role="dialog" id="modal_upload_multimedia">
+    <div class="modal-dialog" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_"><span aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title">_lang_get_message('multimedia_upload_attachment')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <p>_lang_get_message('multimedia_upload_attachment_help1')_ <strong class="upload-multimedia-label">_lang_get_message('multimedia_upload_attachment_label1')_</strong>:</p>
+                <div class="upload-multimedia-filename alert alert-info text-center">
+                    <strong>_lang_get_message('global_col_name')_</strong>: <span class="filename"></span> -  <strong>_lang_get_message('global_size')_</strong>: <span class="size"></span>
+                </div>
+                <input type="hidden" id="multimedia-id" value="">
+                <div class="progress">
+                    <div class="progress-bar upload-asocfile-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 0%; min-width: 25px;">
+                    0%
+                    </div>
+                </div>
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" class="btn btn-primary" data-namespace="multimedia" data-event="click" data-method="upload.actions.processQueue"><span class="glyphicon glyphicon-upload"></span> _lang_get_message('multimedia_upload_file')_</button>
+                <button type="button" class="btn btn-default" data-namespace="multimedia" data-event="click" data-method="actions.closeModal"><span class="glyphicon glyphicon-remove"></span> _lang_get_message('global_close')_</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/MODAL_UPLOAD_MULTIMEDIA-->
+
+<!--modal_upload_subtitle-->
+<div class="modal fade" tabindex="-1" role="dialog" id="modal_upload_subtitle">
+    <div class="modal-dialog" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_"><span aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title">_lang_get_message('multimedia_upload_attachment')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <p>_lang_get_message('multimedia_upload_attachment_help1')_ <strong class="upload-multimedia-label">_lang_get_message('multimedia_upload_attachment_label1')_</strong>:</p>
+                <div class="upload-multimedia-filename alert alert-info text-center">
+                    <strong>_lang_get_message('global_col_name')_</strong>: <span class="filename"></span> -  <strong>_lang_get_message('global_size')_</strong>: <span class="size"></span>
+                </div>
+                <input type="hidden" id="multimedia-id" value="">
+                <div class="progress">
+                    <div class="progress-bar upload-asocfile-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 0%; min-width: 25px;">
+                    0%
+                    </div>
+                </div>
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" class="btn btn-primary" data-namespace="multimedia" data-event="click" data-method="upload.actions.processQueue"><span class="glyphicon glyphicon-upload"></span> _lang_get_message('multimedia_upload_file')_</button>
+                <button type="button" class="btn btn-default" data-namespace="multimedia" data-event="click" data-method="actions.closeSubtitleModal"><span class="glyphicon glyphicon-remove"></span> _lang_get_message('global_close')_</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/modal_upload_subtitle-->
+
+<script id="multimedia_inputs" type="text/template">
+    <a href="__relpath_file__" target="_blank">__valor_campo__</a> (__tamano__)
+    <input type="checkbox" value="S" name="_borr___nom_campo__" id="_borr___nom_campo__" class="hide" />
+    <input type="hidden" name="_hidd___nom_campo__" value="__valor_campo__" />
+    <input type="hidden" class="bytes" name="__nom_campo__.bytes" value="__bytes__"/>
+    <input type="hidden" class="s3" name="__nom_campo__.s3" />
+</script>

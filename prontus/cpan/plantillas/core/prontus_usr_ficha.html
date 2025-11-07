@@ -1,0 +1,256 @@
+<div class="w100 noborder modal-header">
+    <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close">
+        <span aria-hidden="true" class="pt30">&times;</span>
+    </button>
+    <h4 class="iblock modal-title" id="modalUsuarioLabel">_lang_get_message('usr_ficha_new_user')_</h4>
+</div>
+<div class="modal-body nextwhite" id="modalUsuarioCuerpo">
+    <form id="frmUsrFicha" method="POST" autocomplete="off new-user">
+        <input type="hidden" name="USERS_ID" value="%%users_id%%">
+        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="nom">* _lang_get_message('usr_ficha_full_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" name="NOM" id="nom" value="%%nom%%"
+                    autocomplete="off new-name" maxlength="48">
+            </div>
+        </div>
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="email">* _lang_get_message('global_email')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" name="EMAIL" id="email" value="%%email%%"
+                    autocomplete="off new-email" maxlength="250">
+            </div>
+        </div>
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="perfil">* _lang_get_message('global_language')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <select name="CMB_LANG" id="idioma" class="noradius form-control">
+                    <option value="es" %%es_selected%%>Español</option>
+                    <option value="en" %%en_selected%%>English</option>
+                </select>
+            </div>
+        </div>
+        <!--PERFIL-->
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="perfil">* _lang_get_message('usr_ficha_profile')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <select name="CMB_PERFIL" id="perfil" class="noradius form-control">
+                    <!--PROFILE_OPTION-->
+                    <option value="%%profile_id%%" %%profile_selected%%>%%profile_name%%</option>
+                    <!--/PROFILE_OPTION-->
+                </select>
+            </div>
+        </div>
+        <!--/PERFIL-->
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">*
+                <label for="usr"> _lang_get_message('global_username')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" id="usr" name="USR" value="%%usr%%"
+                    autocomplete="off new-nickname" maxlength="32">
+            </div>
+        </div>
+
+        <!--SOLOEDIT-->
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24">
+                <span class="help-block"> _lang_get_message('usr_ficha_new_password_prompt')_</span>
+            </div>
+        </div>
+        <!--/SOLOEDIT-->
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="psw1">
+                    <!--SOLONEW-->*
+                    <!--/SOLONEW-->
+                    <!--SOLOEDIT-->_lang_get_message('global_new_password')_
+                    <!--/SOLOEDIT-->
+                    <!--SOLONEW-->_lang_get_message('global_password')_
+                    <!--/SOLONEW-->
+                </label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <div class="input-group">
+                    <input type="password" class="noradius form-control" name="PSW1" id="psw1" value=""
+                        autocomplete="off new-password">
+                    <span class="input-group-btn">
+                        <button
+                            class=" w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius noborder int-txtnextwhite txtnextwhite pad-top-bot4 btn-xs"
+                            id="show_password" type="button">
+                            <span class="txtnextwhite glyphicon glyphicon-eye-open"></span>
+                        </button>
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="psw2">
+                    <!--SOLONEW-->*
+                    <!--/SOLONEW-->_lang_get_message('global_password_confirm')_
+                </label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="password" class="noradius form-control" name="PSW2" id="psw2" value=""
+                    autocomplete="off new-password-confirm">
+            </div>
+        </div>
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <button type="button"
+                    class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 pull-right margin-right-5"
+                    id="genera_psw">_lang_get_message('usr_ficha_generate_password')_</button>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <pre id="psw_gen" class="hide-element"></pre>
+            </div>
+        </div>
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 form-group"><span id="psw_strength" class="control-label"></span></div>
+        </div>
+        <!--EXP_PSW-->
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="exp_days">* _lang_get_message('usr_ficha_password_expiration')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-4 col-md-4">
+                <div class="input-exp">
+                    <input type="text" class="noradius form-control" name="EXP_DAYS" id="exp_days" value="%%exp_days%%"
+                        autocomplete="off new-days">
+                </div>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <div id="range-slide" class="mar-top10"></div>
+            </div>
+        </div>
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label>_lang_get_message('usr_ficha_user_handles_password')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="checkbox" name="RENEW_PSW" id="renew_psw" value="1" %%renew_psw_checked%%>
+                <label for="renew_psw" title="_lang_get_message('usr_ficha_user_handles_password_title')_">_lang_get_message('usr_ficha_user_handles_password_prompt')_</label>
+            </div>
+        </div>
+        <!--/EXP_PSW-->
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label>_lang_get_message('usr_ficha_activate_2fa')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="checkbox" name="2FA" id="2fa" value="1" %%2fa_checked%%>
+            </div>
+        </div>
+        <!--OIDC_ENABLED-->
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label>_lang_get_message('usr_ficha_force_oidc')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="checkbox" name="OIDC" id="OIDC" value="1" %%oidc_checked%%>
+            </div>
+        </div>
+        <!--/OIDC_ENABLED-->
+        <!--OIDC_DISABLED-->
+        <input type="hidden" name="OIDC" id="OIDC" value=0>
+        <!--/OIDC_DISABLED-->
+
+        <div class="noborder modal-footer">
+            <button type="button" data-userid="%%users_id%%"
+                class="guardarFicha hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm pull-right ">_lang_get_message('global_save')_</button>
+            <button type="button"
+                class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm pull-right margin-right-5"
+                data-dismiss="modal">_lang_get_message('global_close')_</button>
+        </div>
+
+        <!--LISTAS-->
+        <div class="content-list">
+            <div class="row rowfix">
+                <div class="col-xs-24">
+                    <h4>_lang_get_message('usr_ficha_permissions_title')_ %%_prontus%%</h4>
+                    <div class="itemlistado">
+                        <input type="checkbox" value="1" name="access_%%_prontus%%"
+                        id="access_%%_prontus%%" %%checked_access_prontus%%>
+                        <label for="access_%%_prontus%%"
+                        title="_lang_get_message('usr_ficha_prontus_access')_ %%_prontus%%"> _lang_get_message('usr_ficha_prontus_access')_ %%_prontus%%</label>
+                    </div>
+                    <span class="help-block">_lang_get_message('usr_ficha_art_port_prompt')_</span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-xs-12">
+                    <div class="row rowfix">
+                        <div class="col-xs-24">
+                            <h4>_lang_get_message('usr_ficha_article_types')_</h4>
+                        </div>
+                        <div class="col-xs-24">
+                            <a href="#"
+                                class="mar-top-bot7 iblock noborder monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot2 pad-lef-rig10 int-nextgray2 nextgray2 btn btn-xs selectTodosArticulos"
+                                data-prontus="%%_prontus%%">_lang_get_message('global_option_all')_</a>
+                            <a href="#"
+                                class="mar-top-bot7 iblock noborder monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot2 pad-lef-rig10 int-nextgray2 nextgray2 btn btn-xs selectNingunArticulo"
+                                data-prontus="%%_prontus%%">_lang_get_message('global_option_none')_</a>
+                        </div>
+                    </div>
+                    <div class="row rowfix">
+                        <div class="col-xs-24">
+                            %%loop_artics%%
+                            <div class="itemlistado">
+                                <input type="checkbox" value="%%clave%%" name="arts_%%_prontus%%[]"
+                                    id="%%clave%%%%_prontus%%" %%checked%%>
+                                <label for="%%clave%%%%_prontus%%"
+                                    title="%%val_display%%">%%val_display_short%%</label>
+                            </div>
+                            %%/loop_artics%%
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xs-12 ">
+                    <div class="row rowfix">
+                        <div class="col-xs-24">
+                            <h4>_lang_get_message('global_homepages')_</h4>
+                        </div>
+                        <div class="col-xs-24">
+                            <a href="#"
+                                class="mar-top-bot7 iblock noborder monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot2 pad-lef-rig10 int-nextgray2 nextgray2 btn btn-xs selectTodasPortadas"
+                                data-prontus="%%_prontus%%">_lang_get_message('global_option_all_fem')_</a>
+                            <a href="#"
+                                class="mar-top-bot7 iblock noborder monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot2 pad-lef-rig10 int-nextgray2 nextgray2 btn btn-xs selectNingunaPortada"
+                                data-prontus="%%_prontus%%">_lang_get_message('global_option_none_fem')_</a>
+                        </div>
+                    </div>
+                    <div class="row rowfix">
+                        <div class="col-xs-24">
+                            %%loop_ports%%
+                            <div class="itemlistado">
+                                <input type="checkbox" value="%%clave%%" name="ports_%%_prontus%%[]"
+                                    id="%%clave%%%%_prontus%%" %%checked%%>
+                                <label for="%%clave%%%%_prontus%%" data-toggle="tooltip"
+                                    title="%%val_display%%">%%val_display_short%%</label>
+                            </div>
+                            %%/loop_ports%%
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" data-userid="%%users_id%%"
+                    class="guardarFicha hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm pull-right ">_lang_get_message('global_save')_</button>
+                <button type="button"
+                    class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm pull-right margin-right-5"
+                    data-dismiss="modal">_lang_get_message('global_close')_</button>
+            </div>
+        </div>
+        <!--/LISTAS-->
+    </form>
+</div>

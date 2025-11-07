@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+        <title>Prontus Player 5</title>
+        <link rel="stylesheet" href="/prontus/front/css/estilosEmbed.css" media="all" />
+        <link rel="stylesheet" href="/prontus/front/prontusPlayer5/css/prontusPlayer5.min.css">
+        <script src="//imasdk.googleapis.com/js/sdkloader/ima3.js"></script>
+        <script src="/prontus/front/js-local/utils.min.js"></script>
+        <script src="/prontus/front/prontusPlayer5/prontusPlayer5.min.js"></script>
+        <script src="/prontus/front/js-local/embedVideo/playerEmbed.class.js"></script>
+    </head>
+    <body class="pp5-resp-body">
+        <div class="pp5-resp-wrapper">
+            <video id="video-pp" class="video-js vjs-embed-skin" controls width="640" height="320" preload="none">
+                <p class="vjs-no-js">
+                    To view this video please enable JavaScript, and consider upgrading to a web browser that
+                    <a href="https://videojs.com/html5-video-support/" target="_blank" rel="noopener noreferrer">supports HTML5 video</a>
+                </p>
+            </video>
+        </div>
+        <script>
+            playerEmbed.init();
+        </script>
+    </body>
+</html>

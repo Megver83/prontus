@@ -1,0 +1,11 @@
+{
+    "profiles": [2],
+    "plugin": "ejemplo.html",
+    "nombre": "Plugin de Ejemplo Embebido",
+    "version": "0.2",
+    "habilitado": true,
+    "embebido": true,
+    "css": ["plugin_ejemplo.css", "plugin_ejemplo_2.css"],
+    "js": ["Plugin_ejemplo.class.js"],
+    "descripcion": "Un plugin de ejemplo para servir como base de nuevos desarrollos. Este plugin será embebido en la plantilla de la CGI prontus_admin_plugins.cgi."
+}

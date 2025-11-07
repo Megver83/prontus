@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prontus Audio Player 5</title>
+    <link rel="stylesheet" href="/prontus/front/css/estilosEmbed.css" media="all" />
+    <link rel="stylesheet" href="/prontus/front/prontusAudioPlayer5/css/prontusAudioPlayer5.min.css">
+    <script src="/prontus/front/prontusAudioPlayer5/prontusAudioPlayer5.min.js"></script>
+    <script type="text/javascript" src="/prontus/front/js-local/embedAudio/playerEmbed.class.js"></script>
+</head>
+
+<body>
+    <audio id="audio-pp" class="video-js vjs-prontus-skin" controls width="640" height="320" playsinline>
+        <p class="vjs-no-js">
+            To view this video please enable JavaScript, and consider upgrading to a web browser that
+            <a href="https://videojs.com/html5-video-support/" target="_blank" rel="noopener noreferrer">supports
+                HTML5 audio</a>
+        </p>
+    </audio>
+    <script type="text/javascript">
+        playerEmbed.init();
+    </script>
+</body>
+
+</html>

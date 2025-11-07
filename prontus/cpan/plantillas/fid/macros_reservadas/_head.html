@@ -1,0 +1,116 @@
+%%macro(common/metatags.html)%%
+  <title>&laquo; %%_txt_titular%% &laquo; %%_prontus_id%% &laquo; %%_server_name%%</title>
+  %%macro(common/core_js.html)%%
+
+  <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/player_video.css?ver=%%_prontus_version_corta%%">
+  <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/dropzone/dropzone.min.css?ver=%%_prontus_version_corta%%">
+  <link type="text/css" rel="stylesheet" href="/prontus/cpan/prontusAudioPlayer/css/prontusAudioPlayer.min.css?ver=%%_prontus_version_corta%%">
+
+  <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/codemirror/codemirror.css">
+  <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/codemirror/addon/merge.css">
+  <link type="text/css" rel="stylesheet" href="/prontus/cpan/js-local/codemirror/addon/foldgutter.css">
+
+  <script src="/prontus/cpan/js-local/codemirror/codemirror.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/addon/foldcode.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/addon/foldgutter.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/addon/brace-fold.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/addon/xml-fold.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/addon/indent-fold.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/addon/comment-fold.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/mode/xml.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/mode/css.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/mode/javascript.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/mode/htmlmixed.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/diff_match_patch/diff_match_patch.js"></script>
+  <script src="/prontus/cpan/js-local/codemirror/addon/merge.js"></script>
+
+  <script src="/prontus/cpan/editor_imag/js-local/intersection-observer/intersection-observer.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/vtxt/editor/tinymce.min.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/dropzone/dropzone.min.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/bootstrap-tagsinput/bootstrap-tagsinput.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/typeahead/typeahead.bundle.min.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/prontusAudioPlayer/js-local/defaultConfig.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/prontusAudioPlayer/js-local/prontusAudioPlayer.min.js?ver=%%_prontus_version_corta%%"></script>
+
+  <script src="/prontus/cpan/js-local/FidConfig.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/TagsFid.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/MediaManager.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/Player.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/Transcoding.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/Fid.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/MaM.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/Fechas.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/CombosTax.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/MultiTag.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/Asocfile.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/Multimedia.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/validator.min.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/BuscarRelacionados.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/BuscarURLs.class.js?ver=%%_prontus_version_corta%%"></script>
+  <script src="/prontus/cpan/js-local/seo/AnalisisSEO.class.js?ver=%%_prontus_version_corta%%"></script>
+
+  %%_facebook_post%%<script src="/prontus/cpan/facebook_post/js-local/PostingFacebook.class.js?ver=%%_prontus_version_corta%%"></script>%%/_facebook_post%%
+  %%_twitter_post%%<script src="/prontus/cpan/twitter_post/js-local/PostingTwitter.class.js?ver=%%_prontus_version_corta%%"></script>%%/_twitter_post%%
+  %%_youtube_post%%<script src="/prontus/cpan/youtube_post/js-local/PostingYoutube.class.js?ver=%%_prontus_version_corta%%"></script>%%/_youtube_post%%
+  <script>
+    var postear_a_youtube = '%%_postear_a_youtube%%';
+    var postear_a_facebook = '%%_postear_a_facebook%%';
+    var postear_a_twitter = '%%_postear_a_twitter%%';
+
+    var MAX_UPLOAD_SIZE = '%%_max_upload_size%%' * 1;
+    var mainFidJs = {
+        ID_TEMA_SELECTED: new Array('%%_tema1%%', '%%_tema2%%', '%%_tema3%%'),
+        ID_SUBTEMA_SELECTED: new Array('%%_subtema1%%', '%%_subtema2%%', '%%_subtema3%%'),
+        PRONTUS_ID: '%%_prontus_id%%',
+        DIR_CGI_PUBLIC: '%%_dir_cgi_public%%',
+        DIR_CGI_CPAN: '%%_dir_cgi_cpan%%',
+        SAVED_TITULAR: '%%_saved_titular%%',
+        TS: '%%_ts%%',
+        MODTIME: '%%_modtime%%',
+        S3: '%%_s3%%',
+        S3_SIZE: '%%_s3_size%%',
+        ALTA: '%%_alta%%'
+    };
+
+    %%_has_friendly%%Fid.friendlyVer = %%_friendly_urls_ver%%;%%/_has_friendly%%
+    Fid.vtxtImageSizeLimit = %%vtxt_image_size_limit%%;
+
+    let configSEO = {
+        nameTitular: '%%_seo_name_titular%%' || 'seo_titulo',
+        nameDescripcion: '%%_seo_name_descripcion%%' || 'seo_descripcion',
+        nameSlug: '%%_seo_name_slug%%' || '_slug',
+        nameCuerpo: '%%_seo_name_cuerpo%%' || 'VTXT_CUERPO',
+
+        // variables de config para analizar
+        // hacemos el parsing a entero por si no hay valor cargado.
+        minCaracteresTitular: parseInt('%%_seo_min_caracteres_titular%%', 10) || 25,
+        maxCaracteresTitular: parseInt('%%_seo_max_caracteres_titular%%', 10) || 60,
+        minPalabrasTitular: parseInt('%%_seo_min_palabras_titular%%', 10) || 3,
+        maxPalabrasTitular: parseInt('%%_seo_max_palabras_titular%%', 10) || 10,
+
+        minCaracteresSlug: parseInt('%%_seo_min_caracteres_slug%%', 10) || 4,
+        maxCaracteresSlug: parseInt('%%_seo_max_caracteres_slug%%', 10) || 90,
+
+        minCaracteresDescripcion: parseInt('%%_seo_min_caracteres_descripcion%%', 10) || 120,
+        maxCaracteresDescripcion: parseInt('%%_seo_max_caracteres_descripcion%%', 10) || 156,
+        minPalabrasDescripcion: parseInt('%%_seo_min_palabras_descripcion%%', 10) || 20,
+        maxPalabrasDescripcion: parseInt('%%_seo_max_palabras_descripcion%%', 10) || 26,
+
+        minPalabrasCuerpo: parseInt('%%_seo_min_palabras_cuerpo%%', 10) || 250,
+        maxPalabrasCuerpo: parseInt('%%_seo_max_palabras_cuerpo%%', 10) || 5000,
+        minCaracteresCuerpo: parseInt('%%_seo_min_caracteres_cuerpo%%', 10) || 1500,
+        maxCaracteresCuerpo: parseInt('%%_seo_max_caracteres_cuerpo%%', 10) || 3000,
+    };
+
+    $(document).ready(function () {
+        MultiTag.init();
+        Fid.init();
+        MediaManager.init();
+        Asocfile.init();
+        Multimedia.init();
+        FidConfig.cargando = false;
+
+        AnalisisSEO.init(configSEO);
+    });
+  </script>

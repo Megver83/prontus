@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_snp_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- js prontus -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- navbar -->
+    %%macro(common/navbar.html)%%
+    <!-- /navbar -->
+    <!-- container-fluid -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_snp_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+               <!-- INICIO CONTENIDO PRINCIPAL -->
+               <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <form name="frmCFG-SNP" id="frmCFG-SNP" method="post">
+                                <div class="pad-top-bot10">
+                                    <input type="hidden" name="_cfg" value="snp">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_app')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="SNP_APP" id="SNP_APP_SI" class="show_alert" value="SI" %%snp_app_si%%>
+                                                    <label for="SNP_APP_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+
+                                                    <input type="radio" name="SNP_APP" id="SNP_APP_NO" class="show_alert" value="NO" %%snp_app_no%%>
+                                                    <label for="SNP_APP_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_SERVER_KEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_app_server_key')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_SERVER_KEY" value="%%snp_app_server_key%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_API_SERVER</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_api_server')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_API_SERVER" value="%%snp_api_server%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_API_KEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_api_key')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_API_KEY" value="%%snp_api_key%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_API_APP_ID</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_api_app_id')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_API_APP_ID" value="%%snp_api_app_id%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_API_CLIENT_ID</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_api_client_id')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_API_CLIENT_ID" value="%%snp_api_client_id%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_CUSTOM_CSS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_app_custom_css')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_CUSTOM_CSS" value="%%snp_app_custom_css%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_ANALYTICS_UTM</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_app_analytics_utm')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_ANALYTICS_UTM" value="%%snp_app_analytics_utm%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nextgray2 pad-lef-rig10 pad-top-bot7">_lang_get_message('conf_admin_snp_boxmsg_title')_</div>
+                                <div class="pad-top-bot10">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_BOXMSG_BUTTON_SUBSCRIBE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_boxmsg_button_subscribe')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_BOXMSG_BUTTON_SUBSCRIBE" value="%%snp_app_boxmsg_button_subscribe%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_BOXMSG_BUTTON_UNSUBSCRIBE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_boxmsg_button_unsubscribe')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_BOXMSG_BUTTON_UNSUBSCRIBE" value="%%snp_app_boxmsg_button_unsubscribe%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_BOXMSG_SUBSCRIBE_INVITATION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_boxmsg_subscribe_invitation')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_BOXMSG_SUBSCRIBE_INVITATION" value="%%snp_app_boxmsg_subscribe_invitation%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_BOXMSG_SUBSCRIBED</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_boxmsg_subscribed')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_BOXMSG_SUBSCRIBED" value="%%snp_app_boxmsg_subscribed%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_BOXMSG_NOTIFICATION_DENIED</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_boxmsg_notification_denied')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_BOXMSG_NOTIFICATION_DENIED" value="%%snp_app_boxmsg_notification_denied%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_BOXMSG_NOT_SUPPORTED</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_boxmsg_not_supported')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_BOXMSG_NOT_SUPPORTED" value="%%snp_app_boxmsg_not_supported%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nextgray2 pad-lef-rig10 pad-top-bot7">_lang_get_message('conf_admin_snp_modal_title')_</div>
+                                <div class="pad-top-bot10">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_MODAL_SHOW</h5>
+                                                    <span class="help-block">
+                                                    _lang_get_message('conf_admin_snp_modal_show')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="SNP_APP_MODAL_SHOW" id="SNP_APP_MODAL_SHOW_SI" class="show_alert" value="SI" %%snp_app_modal_show_si%%>
+                                                    <label for="SNP_APP_MODAL_SHOW_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+
+                                                    <input type="radio" name="SNP_APP_MODAL_SHOW" id="SNP_APP_MODAL_SHOW_NO" class="show_alert" value="NO" %%snp_app_modal_show_no%%>
+                                                    <label for="SNP_APP_MODAL_SHOW_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_MODAL_DELAY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_modal_delay')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_MODAL_DELAY" value="%%snp_app_modal_delay%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_MODAL_ICON_IMG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_modal_icon_img')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_MODAL_ICON_IMG" value="%%snp_app_modal_icon_img%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_MODAL_BODY_TEXT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_modal_body_text')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_MODAL_BODY_TEXT" value="%%snp_app_modal_body_text%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_MODAL_BUTTON_ACCEPT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_modal_button_accept')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_MODAL_BUTTON_ACCEPT" value="%%snp_app_modal_button_accept%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SNP_APP_MODAL_BUTTON_CANCEL</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_snp_modal_button_cancel')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SNP_APP_MODAL_BUTTON_CANCEL" value="%%snp_app_modal_button_cancel%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /contenido .admin-port -->
+        </div>
+        <!-- /.row -->
+    </div>
+    <!-- /container-fluid -->
+    <!-- templates -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+    "packages": [
+        {
+            "name": "ferrysyahrinal/twifer",
+            "version": "v2.2",
+            "version_normalized": "2.2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/ferrysyahrinal/twifer.git",
+                "reference": "549354bc87944160450222aaea0613f53a78dd40"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/ferrysyahrinal/twifer/zipball/549354bc87944160450222aaea0613f53a78dd40",
+                "reference": "549354bc87944160450222aaea0613f53a78dd40",
+                "shasum": ""
+            },
+            "time": "2022-04-14T21:09:27+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Twifer\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ferry Syahrinal",
+                    "email": "ferrysyahrinal2@gmail.com"
+                }
+            ],
+            "description": "Simple PHP Library for Twitter REST API",
+            "support": {
+                "issues": "https://github.com/ferrysyahrinal/twifer/issues",
+                "source": "https://github.com/ferrysyahrinal/twifer/tree/v2.2"
+            },
+            "install-path": "../ferrysyahrinal/twifer"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

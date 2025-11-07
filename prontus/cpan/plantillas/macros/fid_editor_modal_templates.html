@@ -1,0 +1,378 @@
+    <!--MODAL NUEVO FID-->
+    <script type="text/template" id="modalTemplate_fid">
+        <div class="alert alert-info" id="mensaje-crear-editar-fid">
+            _lang_get_message('editor_modal_title')_
+        </div>
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_nombre" id="fid_nombre" value="" placeholder="_lang_get_message('editor_modal_general')_">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_archivo">_lang_get_message('editor_modal_internal_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_archivo" id="fid_archivo" value="" placeholder="_lang_get_message('editor_modal_fid_general')_">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix" id="div-fid-editable">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_no_editable">_lang_get_message('editor_modal_mark_not_edit')_</label><br>
+                <small class="form-text text-muted">_lang_get_message('editor_modal_mark_not_edit_msg')_</small>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="checkbox" class="form-check" name="fid_no_editable" id="fid_no_editable" value="fid_no_editable">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_plantilla">_lang_get_message('global_col_template')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <select name="fid_plantilla" id="fid_plantilla" class="form-control">
+                    <option value="_nueva_">_lang_get_message('editor_modal_create_new_tpl')_</option>
+                    <!--LOOP_PLTS--><option value="%%plantilla_file%%">%%plantilla_nombre%%</option><!--/LOOP_PLTS-->
+                </select>
+                <!--PLTS_MSG--><p class="help-block">_lang_get_message('editor_modal_not_templates')_</p><!--/PLTS_MSG-->
+            </div>
+        </div>
+    </script>
+    <!--/MODAL NUEVO FID-->
+    <!--MODAL NUEVO PANEL-->
+    <script type="text/template" id="modalTemplate_panel">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_panel_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_panel_nombre" id="fid_panel_nombre" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL NUEVO PANEL-->
+    <!--MODAL VIDEO-->
+    <script type="text/template" id="modalTemplate_video">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_video_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_video_nombre" id="fid_video_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_video_id">_lang_get_message('global_identifier')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_video_id" id="fid_video_id" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL VIDEO-->
+    <!--MODAL AUDIO-->
+    <script type="text/template" id="modalTemplate_audio">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_audio_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_audio_nombre" id="fid_audio_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_audio_id">_lang_get_message('global_identifier')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_audio_id" id="fid_audio_id" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL AUDIO-->
+    <!--MODAL NUEVO INPUT-->
+    <script type="text/template" id="modalTemplate_input">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_input_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_input_nombre" id="fid_input_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_input_marca">_lang_get_message('global_mark')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_input_marca" id="fid_input_marca" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_input_clases">_lang_get_message('editor_modal_optional_class')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_input_clases" id="fid_input_clases" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL NUEVO INPUT-->
+    <!--MODAL CHECKBOX-->
+    <script type="text/template" id="modalTemplate_checkbox">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_checkbox_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_checkbox_nombre" id="fid_checkbox_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_checkbox_marca">_lang_get_message('global_mark')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_checkbox_marca" id="fid_checkbox_marca" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_checkbox_valor">_lang_get_message('global_value')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_checkbox_valor" id="fid_checkbox_valor" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL CHECKBOX-->
+    <!--MODAL NUEVO TEXTAREA-->
+    <script type="text/template" id="modalTemplate_textarea">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_textarea_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_textarea_nombre" id="fid_textarea_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_textarea_marca">_lang_get_message('global_mark')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_textarea_marca" id="fid_textarea_marca" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL NUEVO TEXTAREA-->
+    <!--MODAL NUEVO VTXT-->
+    <script type="text/template" id="modalTemplate_vtxt">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_vtxt_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_vtxt_nombre" id="fid_vtxt_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_vtxt_id">_lang_get_message('global_identifier')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_vtxt_id" id="fid_vtxt_id" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL NUEVO VTXT-->
+    <!--MODAL NUEVO MACRO-->
+    <script type="text/template" id="modalTemplate_macro">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_macro_file">_lang_get_message('global_macro')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <select name="fid_macro_file" id="fid_macro_file" class="form-control">
+                    <!--LOOP_MACROS--><option value="%%macro_file%%">%%macro_file%%</option><!--/LOOP_MACROS-->
+                </select>
+            </div>
+        </div>
+    </script>
+    <!--/MODAL NUEVO MACRO-->
+    <!--MODAL COMBOBOX-->
+    <script type="text/template" id="modalTemplate_combobox">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_combobox_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" name="fid_combobox_nombre" id="fid_combobox_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_combobox_marca">_lang_get_message('global_mark')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" name="fid_combobox_marca" id="fid_combobox_marca" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_combobox_nombre">_lang_get_message('global_options')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>_lang_get_message('global_value')_</th>
+                            <th>_lang_get_message('global_col_name')_</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="combobox-options">
+                        <tr>
+                            <td><input type="text" name="combobox-values[]" class="form-control"></td>
+                            <td><input type="text" name="combobox-names[]" class="form-control"></td>
+                            <td><button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.combobox.actions.removeOption" data-event="click"><span class="glyphicon glyphicon-minus"></span></button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button class="btn btn-default btn-xs pull-right" data-namespace="editorfid" data-method="fields.combobox.actions.addOption" data-event="click"><span class="glyphicon glyphicon-plus"></span> _lang_get_message('global_add_option')_</button>
+            </div>
+        </div>
+    </script>
+    <!--/MODAL COMBOBOX-->
+    <!--MODAL FOTO-->
+    <script type="text/template" id="modalTemplate_foto">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_foto_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_foto_nombre" id="fid_foto_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_foto_marca">_lang_get_message('global_mark')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_foto_marca" id="fid_foto_marca" value="" placeholder="fotofija_">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_foto_ancho">_lang_get_message('global_width')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_foto_ancho" id="fid_foto_ancho" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_foto_alto">_lang_get_message('global_hight')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_foto_alto" id="fid_foto_alto" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL FOTO-->
+    <!--MODAL ADJUNTO-->
+    <script type="text/template" id="modalTemplate_adjunto">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_adjunto_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_adjunto_nombre" id="fid_adjunto_nombre" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_adjunto_marca">_lang_get_message('global_mark')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_adjunto_marca" id="fid_adjunto_marca" value="" placeholder="asocfile_">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL ADJUNTO-->
+    <!--MODAL GALERIA-->
+    <script type="text/template" id="modalTemplate_galeria">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24">
+                <h5>_lang_get_message('editor_modal_thumb_size')_</h5>
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_galeria_low_width">_lang_get_message('global_width')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" name="fid_galeria_low_width" id="fid_galeria_low_width" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_galeria_low_height">_lang_get_message('global_hight')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" name="fid_galeria_low_height" id="fid_galeria_low_height" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24">
+                <h5>_lang_get_message('editor_modal_resolution_size')_</h5>
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_galeria_high_width">_lang_get_message('global_width')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" name="fid_galeria_high_width" id="fid_galeria_high_width" value="">
+            </div>
+        </div>
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_galeria_high_height">_lang_get_message('global_hight')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-14 col-md-14">
+                <input type="text" class="noradius form-control" name="fid_galeria_high_height" id="fid_galeria_high_height" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL GALERIA-->
+    <!--MODAL TABS-->
+    <script type="text/template" id="modalTemplate_tabs">
+        <input type="hidden" name="fid_field_id" id="fid_field_id" value="">
+        <div class="mar-top-bot5 row rowfix">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <label for="fid_tabs_nombre">_lang_get_message('global_col_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <input type="text" class="noradius form-control" name="fid_tabs_nombre" id="fid_tabs_nombre" value="">
+            </div>
+        </div>
+    </script>
+    <!--/MODAL TABS-->

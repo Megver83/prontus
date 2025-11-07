@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    %%macro(_head.html)%%
+    <script>
+        // Espacio para personalizar o agregar JS custom al cargar o guardar datos
+        $(document).ready(function () {
+
+            %%macro(comun_head.html)%%
+
+            $('#_mainFidForm').prontusSubmit(function() {
+            });
+        });
+    </script>
+</head>
+%%macro(_open_body.html)%%
+
+    %%menu%%
+        __menu__
+    %%/menu%%
+
+    <div class="main-fid" id="fid">
+        %%macro(_titulo_principal.html)%%
+        <div class="content">
+            %%macro(_publicacion_directa.html)%%
+
+            <div class="panel-group">
+                __paneles__
+            </div>
+        </div>
+    </div>
+
+%%macro(_close_body.html)%%
+</html>

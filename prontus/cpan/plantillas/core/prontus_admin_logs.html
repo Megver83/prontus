@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('admin_logs_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JQUERY BASE -->
+    <!-- JS PRONTUS -->
+    <script>var fechas_con_log = %%fechas_con_log%%;</script>
+    <script src="/prontus/cpan/js-local/EventosLogs.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix">
+                    <div class="col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('admin_logs_title')_</h3>
+                    </div>
+                </div>
+                <div class="row bbordergray2 pad-top-bot5"></div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="row rowfix mar-top15">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <div class="content">
+                            <div class="pad-top-bot10 pad-lef-rig10 nextwhite">
+                                <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('admin_logs_operation')_</div>
+                                <div class="pad-top-bot10 pad-lef-rig10 nextwhite">
+                                    <p class="">_lang_get_message('admin_logs_msg')_</p>
+                                    <div class="input-group">
+                                        <input type="text" id="logs-datepicker" maxlength="12" autocomplete="off" value="" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm datetimepicker"><span class="w30px h30px mar-lef-rig5 hovgray circleradius pad-top-bot8 pad-lef-rig5 noborder int-txtnextgray2 txtnextgray2 pad-top-bot7 nobg input-group-addon glyphicon glyphicon-calendar top-0" aria-hidden="true"></span>
+                                    </div>
+                                </div>
+                                <div class="pad-top-bot10 pad-lef-rig10 nextwhite listado">
+                                    <div class="row">
+                                        <div class="col-xs-24 col-sm-24 col-md-24 col-lg-24">
+                                            <pre id="texto-log">%%texto_log%%</pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- FIN CONTENIDO PRINCIPAL -->
+        </div>
+        <!-- /CONTENIDO .ADMIN-PORT -->
+    </div>
+    <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    <div id="modal_logs" class="modal fade">
+        <div class="modal-dialog modal-lg">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="modal-header noborder">
+                    <button type="button" class="h25px iblock close" data-dismiss="modal" class="pt30" aria-hidden="true">&times;</button>
+                    <h4 class="iblock modal-title">_lang_get_message('global_action_log')_</h4>
+                </div>
+                <div class="modal-body nextwhite">
+                    <pre class="noborder noradius"></pre>
+                </div>
+                <div class="modal-footer noborder ">
+                    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

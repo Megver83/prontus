@@ -1,0 +1,8 @@
+prontus_card {
+    background-color: #d9edf7;
+    display: block;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}

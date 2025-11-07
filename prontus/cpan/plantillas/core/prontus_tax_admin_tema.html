@@ -1,0 +1,126 @@
+<li id="nuevo-item-tema-%%_secc_id%%" class="mar-top5 autoheight1 hauto noborder noradius pad-top-bot10 ui-state-disabled list-group-item grey-lighter temas">
+    <div class="row-item">
+        <div class="contenido">
+            <div class="boton-gris3 aleft">
+                <a class="mar-top-bot0 radius15 noborder pad-top-bot4 pad-lef-ri10 int-nextgray2 nextgray2 btn btn-xs mostrar-nueva" href="#" data-elid="nuevo-tema-%%_secc_id%%">
+                    <span class="glyphicon glyphicon-plus"></span>
+                    <span> _lang_get_message('tax_admin_tema_add')_</span>
+                </a>
+                <a class="mar-top-bot0 radius15 noborder pad-top-bot4 pad-lef-rig10 int-nextgray2 nextgray2 btn btn-xs refrescar-tema" href="#" data-elid="%%_secc_id%%">
+                    <span class="glyphicon glyphicon-refresh"></span>
+                    <span> _lang_get_message('global_refresh')_</span>
+                </a>
+            </div>
+        </div>
+        <div class="pad-top-bot5 row-agregar oculto" id="nuevo-tema-%%_secc_id%%">
+            <div class="col-xs-5 nueva-tema">
+                <input type="text" name="_nom" class="noradius form-control input_seccion" value="" placeholder="_lang_get_message('tax_admin_name_placeholder')_">
+            </div>
+            <!--VISTA_LOOP_NEW-->
+            <div data-vista="%%_nom_vista%%" class="col-xs-5 nueva-temaVista vista-%%_nom_vista%% %%_vista_style%%" id="vista-0-%%_nom_vista%%">
+                <input type="text" name="_nom-%%_nom_vista%%" class="noradius form-control input_seccion" value="" placeholder="_lang_get_message('tax_admin_name_placeholder')_">
+            </div>
+            <!--/VISTA_LOOP_NEW-->
+            <div class="col-xs-5 nueva-temaUrl">
+                <input type="text" name="_port" class="noradius form-control input_url" value="" placeholder="_lang_get_message('tax_admin_url_placeholder')_">
+            </div>
+            <div class="col-xs-5">
+                <div class="fila_loading"><img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18" ></div>
+                <a href="#" data-tipo="tema" data-identif="%%_secc_id%%" data-newitem="0" title="_lang_get_message('global_save')_" class="nextgray4 int-nextgray4 pad-top3 w25px h25px noborder circleradius btn btn-xs nextwhite int-nextgray0 icon-new guardar-item-nuevo">
+                    <span class="nt-txtnextwhite txtnextwhite glyphicon glyphicon-floppy-disk"></span>
+                </a>
+                <a href="#" data-tipo="tema" data-identif="%%_secc_id%%" data-newitem="1" class="nextgray4 int-nextgray4 pad-top3 w25px h25px noborder circleradius btn btn-xs nextwhite int-nextgray0 icon-new guardar-item-nuevo" title="_lang_get_message('global_save_new')_">
+                    <span class="nt-txtnextwhite txtnextwhite glyphicon glyphicon-floppy-saved"></span>
+                </a>
+                <a href="#" data-elid='nuevo-tema-%%_secc_id%%' class="nextgray4 int-nextgray4 pad-top3 w25px h25px noborder circleradius btn btn-xs nextwhite int-nextgray0 cancelar-nueva" title="_lang_get_message('global_cancel')_">
+                    <span class="nt-txtnextwhite txtnextwhite glyphicon glyphicon-remove"></span>
+                </a>
+            </div>
+        </div>
+    </div>
+</li>
+<!--ITEM_LOOP-->
+<li id="item-tema-%%_id%%" class="int-nextgray0 mar-top5 autoheight1 hauto  tbordernone lbordernone rbordernone noradius pad-top-bot10 list-group-item grey-lighter">
+    <div class="row-item" id="mostrar-tema-%%_id%%">
+        <div class="row datos mar-bot5">
+            <div class="col-xs-1 w65px pad-rig0">
+                <span class="mover iblock pt11 w20px glyphicon glyphicon-th handler" title="_lang_get_message('tax_admin_reorder')_"></span>
+                <a id="showsubtema-%%_id%%" href="#" data-elid="%%_id%%" class="iblock pad-top5 pt10 w20px showsubtema mostrar-subtema" title="_lang_get_message('tax_admin_expand')_">
+                    <span class="iblock fas fa-plus"></span>
+                </a>
+            </div>
+            <div class="col-xs-1"><strong>%%_id%%</strong></div>
+            <div class="col-xs-7 col-sm-5">
+                <strong>
+                    <a href="#" data-elid="#showsubtema-%%_id%%" class="txt_nom desplegar-subtema">%%_nombre%%</a>
+                </strong>
+            </div>
+            <input type="hidden" name="item-nom-%%_id%%" value="%%_nombre%%">
+            <!--VISTA_LOOP_ROW-->
+            <div class="col-xs-6 col-sm-5 txt_nom-%%_nom_vista%% %%_vista_style%%">%%_nom_item_vista%%&nbsp;</div>
+            <input type="hidden" name="vista-%%_id%%-%%_nom_vista%%" value="%%_nom_item_vista%%">
+            <!--/VISTA_LOOP_ROW-->
+            <div class="col-xs-6 col-sm-5 col-md-4 txt_port">%%_taxports%%%%_port%%&nbsp;</div>
+            <input type="hidden" name="port-%%_id%%" value="%%_port%%">
+            <div class="col-xs-2 col-md-1 col-lg-2 text-center">%%_num_subniveles%%</div>
+            <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4">
+                <div class="pull-right">
+                    <div class="fila_loading">
+                         <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18">
+                    </div>
+                    <a href="#" data-tipo="tema" data-elid="%%_id%%" class="habilitar" title="_lang_get_message('tax_admin_enable_disable')_">
+                        <span class="cen w25px h25px noborder circleradius nextgreen int-nextgreen int-txtnextwhite txtnextwhite iblock postop pad-top5 glyphicon glyphicon-ok habilitar %%_mostrar%%"></span>
+                    </a>
+                    <a href="#" data-tipo="tema" data-elid="%%_id%%" class="pad-top3 w25px h25px noborder circleradius btn btn-xs nextgray4 int-nextgray4 editar" title="_lang_get_message('tax_admin_edit')_">
+                        <span class="txtnextwhite glyphicon glyphicon-pencil"></span>
+                    </a>
+                    <a href="#" data-tipo="tema" data-elid="%%_id%%" class="pad-top3 w25px h25px noborder circleradius btn btn-xs nextgray4 int-nextgray4 borrar" title="_lang_get_message('tax_admin_delete')_">
+                        <span class="txtnextwhite glyphicon glyphicon-trash"></span>
+                    </a>
+<!--F5-->
+                    <a href="#" title="_lang_get_message('global_config_url')_" class="postop0 iblock mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius noborder pad-top3 pad-bot4 btn btn-xs show-f5" data-tipo="tema" data-elid="%%_id%%">
+                        <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-link"></span>
+                    </a>
+<!--/F5-->
+                    <a href="#" title="_lang_get_message('tax_admin_config_seo')_" class="postop0 iblock mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius noborder pad-top3 pad-bot4 btn btn-xs show-seo" data-tipo="tema" data-elid="%%_id%%">
+                        <span class="txtnextwhite fas fa-info"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FILA EDICION -->
+    <div class="hauto w100 pad-lef-rig5 fila1 oculto" id="edicion-tema-%%_id%%">
+        <div class="row datos mar-bot5">
+            <div class="col-xs-1 mover">&nbsp;</div>
+            <div class="col-xs-1">&nbsp;</div>
+            <div class="col-xs-7 col-sm-5">
+                <input type="text" name="_nom-tema-%%_id%%" class="input_seccion form-control" value="%%_nombre%%" maxlength="128">
+            </div>
+            <!--VISTA_EDIT_LOOP_ROW-->
+            <div data-vista="%%_nom_vista%%" class="col-xs-6 col-sm-5 vista-%%_nom_vista%% %%_vista_style%%">
+                <input type="text" name="_nom_vista-tema-%%_id%%-%%_nom_vista%%" class="input_seccion form-control" value="%%_nom_item_vista%%" maxlength="128">
+            </div>
+            <!--/VISTA_EDIT_LOOP_ROW-->
+            <div class="col-xs-6 col-sm-5 col-md-4">
+                <input type="text" name="_port-tema-%%_id%%" class="input_url form-control" value="%%_port%%" maxlength="255">
+            </div>
+            <div class="col-xs-2 col-md-1 col-lg-2"></div>
+            <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4">
+                <div class="pull-right">
+                    <div class="fila_loading">
+                        <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18">
+                    </div>
+                    <a href="#" data-tipo="tema" data-elid="%%_id%%" class="postop0 iblock mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius noborder pad-top3 pad-bot4 btn btn-xs icon-new guardar-item" title="_lang_get_message('tax_admin_save_edition')_">
+                        <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-floppy-disk"></span>
+                    </a>
+                    <a href="#" data-tipo="tema" data-elid="%%_id%%" class="postop0 iblock mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius noborder pad-top3 pad-bot4 btn btn-xs cancelar-editar" title="_lang_get_message('global_cancel')_">
+                        <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-remove"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- /FILA EDICION -->
+</li>
+<!--/ITEM_LOOP-->

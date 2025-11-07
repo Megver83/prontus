@@ -1,0 +1,23 @@
+body, html {
+color:#000;
+height: 100%;
+width: 100%;
+margin: 0px;
+border: 0px;
+}
+#prontusAudioPlayer {
+    height: 60px;
+}
+body {font-family:open_sans_lightregular, Arial, Helvetica, sans-serif;}
+.fontface, .fontface * {font-family:'open_sans_lightregular', Arial, Helvetica, sans-serif;}
+@font-face {
+    font-family: 'open_sans_lightregular';
+    src: url('/prontus/front/css/fonts/opensans-light-webfont.eot');
+    src: url('/prontus/front/css/fonts/opensans-light-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/prontus/front/css/fonts/opensans-light-webfont.woff') format('woff'),
+         url('/prontus/front/css/fonts/opensans-light-webfont.ttf') format('truetype'),
+         url('/prontus/front/css/fonts/opensans-light-webfont.svg#open_sans_lightregular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}

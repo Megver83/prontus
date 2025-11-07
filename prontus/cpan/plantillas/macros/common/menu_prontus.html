@@ -1,0 +1,442 @@
+<div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+    <i class="pt12 txtnextgray inblock w15 fas fa-tachometer-alt" aria-hidden="true"></i>
+    <a  href="/cgi-cpn/prontus_dashboard.cgi?_prontus_id=%%_prontus_id%%" class="inblock w80 noradius pt12 txtnextblack">_lang_get_message('sidebar_dashboard')_</a>
+</div>
+<!--PROFILE_GROUP_CMS_PUBLISH-->
+<div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+    <i class="pt12 fas fa-pencil-alt txtnextgray inblock w15" aria-hidden="true"></i>
+    <a data-toggle="collapse" href="###id##-publish" aria-expanded="false" aria-controls="##id##-publish" class="inblock pt10 txtnextblack collapsed w80">
+        <span class="pt12">_lang_get_message('sidebar_publish')_</span>
+        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down pull-right"></span>
+        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right pull-right"></span>
+    </a>
+</div>
+<ul class="list-items nav collapse pad-lef-rig15" id="##id##-publish">
+    <!--PROFILE_GROUP_ART_PUBLISH-->
+    <li role="presentation">
+        <a class="bbordergray2 crear-nuevo-articulo" href="/cgi-cpn/prontus_art_ficha.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10">_lang_get_message('sidebar_create_article')_</span>
+        </a>
+    </li>
+    <!--/PROFILE_GROUP_ART_PUBLISH-->
+    <!--PROFILE_GROUP_ART_LIST-->
+    <li role="presentation">
+        <a class="bbordergray2" href="/cgi-cpn/prontus_art_list.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10">_lang_get_message('sidebar_article_list')_</span>
+        </a>
+    </li>
+    <!--/PROFILE_GROUP_ART_LIST-->
+    <!--PROFILE_GROUP_PORTS-->
+    <!--USERS_CON_PORTS-->
+    <li role="presentation">
+        <a class="bbordergray2" href="/cgi-cpn/prontus_port_admin.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10">_lang_get_message('sidebar_homepages')_</span>
+        </a>
+    </li>
+    <!--/USERS_CON_PORTS-->
+    <!--/PROFILE_GROUP_PORTS-->
+    <!--PROFILE_GROUP_CATEGORY-->
+    <li role="presentation">
+        <div class="menu-heading submenu bbordergray2">
+            <i class="pt5 fas fa-circle txtnextgray3 inblock w5px" aria-hidden="true"></i>
+            <a data-toggle="collapse" href="###id##-tax" aria-expanded="false" aria-controls="##id##-tax" class="w93 pt10 txtnextblack mid collapsed">
+                <span class="txtnextgray2">_lang_get_message('sidebar_categories_tags')_</span>
+                <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down"></span>
+                <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right"></span>
+            </a>
+        </div>
+        <ul class="list-items nav collapse bbordergray2" id="##id##-tax">
+            <!--PROFILE_GROUP_TAXS-->
+            <li role="presentation">
+                <a class="bbordergray2" href="/cgi-cpn/prontus_tax_admin.cgi?_prontus_id=%%_prontus_id%%&amp;_entidad=seccion">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_categories')_</span>
+                </a>
+            </li>
+            <!--/PROFILE_GROUP_TAXS-->
+            <!--PROFILE_GROUP_TAGS-->
+            <li role="presentation">
+                <a class="bbordergray2" href="/cgi-cpn/prontus_tags_admin.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_tags')_</span>
+                </a>
+            </li>
+            <!--/PROFILE_GROUP_TAGS-->
+            <!--PROFILE_GROUP_MULTITAG-->
+            <li role="presentation">
+                <a href="/cgi-cpn/multitag/prontus_multitag_admin.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_multitags')_</span>
+                </a>
+            </li>
+            <!--/PROFILE_GROUP_MULTITAG-->
+        </ul>
+    </li>
+    <!--/PROFILE_GROUP_CATEGORY-->
+    <!--PROFILE_GROUP_SNP-->
+    <!--PUSH_NOTIF-->
+    <li role="presentation">
+        <a class="bbordergray2" href="/cgi-cpn/prontus_snp_admin.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10">_lang_get_message('sidebar_alerts')_</span>
+        </a>
+    </li>
+    <!--/PUSH_NOTIF-->
+    <!--/PROFILE_GROUP_SNP-->
+</ul>
+<!--/PROFILE_GROUP_CMS_PUBLISH-->
+<!--SEO_ACTIVO-->
+<!--PROFILE_GROUP_SEO-->
+<div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+    <i class="pt12 fas fa-pencil-alt txtnextgray inblock w15" aria-hidden="true"></i>
+    <a data-toggle="collapse" href="###id##-seo" aria-expanded="false" aria-controls="##id##-seo" class="inblock pt10 txtnextblack collapsed w80">
+        <span class="pt12">_lang_get_message('global_seo')_</span>
+        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down pull-right"></span>
+        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right pull-right"></span>
+    </a>
+</div>
+<ul class="list-items nav collapse pad-lef-rig15" id="##id##-seo">
+    <li role="presentation">
+        <a class="noradius bbordergray2" id="seo-robots" href="/cgi-cpn/prontus_seo_robots.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_seo_robots')_</span>
+        </a>
+    </li>
+    <li role="presentation">
+        <a class="noradius bbordergray2" id="seo-monitoreo" href="/cgi-cpn/prontus_seo_monitoreo.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_seo_monitoring')_</span>
+        </a>
+    </li>
+    <!--PROFILE_GROUP_CONFIG-->
+    <li role="presentation">
+        <a class="noradius bbordergray2" id="seo-configuracion" href="/cgi-cpn/prontus_admin_conf_seo.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_seo_config')_</span>
+        </a>
+    </li>
+    <!--/PROFILE_GROUP_CONFIG-->
+</ul>
+<!--/PROFILE_GROUP_SEO-->
+<!--/SEO_ACTIVO-->
+<!--PROFILE_GROUP_MANAGE-->
+<div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+    <i class="pt12 fas fa-cog txtnextgray inblock w15" aria-hidden="true"></i>
+    <a data-toggle="collapse" href="###id##-admin" aria-expanded="false" aria-controls="##id##-admin" class="w97 inblock pt10 txtnextblack collapsed w80">
+        <span class="pt12">_lang_get_message('sidebar_admin')_</span>
+        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down"></span>
+        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right"></span>
+    </a>
+</div>
+<ul class="list-items nav collapse pad-lef-rig15 bbordergray2" id="##id##-admin">
+    <!--PROFILE_GROUP_MAINTENANCE-->
+    <li role="presentation">
+        <div class="menu-heading bbordergray2">
+            <i class="pt5 fas fa-circle txtnextgray3 inblock w5px" aria-hidden="true"></i>
+        <a data-toggle="collapse" href="###id##-mantenimiento" aria-expanded="false" aria-controls="##id##-mantenimiento" class="w93 pt10 txtnextgray2 mid collapsed">_lang_get_message('sidebar_admin_maintenance')_
+            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down"></span>
+            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right"></span>
+        </a>
+        </div>
+        <ul class="list-items nav collapse" id="##id##-mantenimiento">
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_bd.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_maint_db')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_regen.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_maint_regen')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_reindex.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_maint_index')_</span>
+                </a>
+            </li>
+            <!--ELASTICSEARCH_HABILITADO-->
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_elasticsearch_reindex.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_maint_elasticsearch_regen')_</span>
+                </a>
+            </li>
+            <!--/ELASTICSEARCH_HABILITADO-->
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_purge.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_maint_cache_purge')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_calendar.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_maint_update_calendar')_</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <!--/PROFILE_GROUP_MAINTENANCE-->
+    <!--PROFILE_GROUP_SYSTEM-->
+    <li role="presentation">
+        <div class="menu-heading bbordergray2">
+            <i class="pt5 fas fa-circle txtnextgray3 inblock w5px" aria-hidden="true"></i>
+        <a data-toggle="collapse" href="###id##-sistema" aria-expanded="false" aria-controls="##id##-sistema" class="w93 pt10 txtnextgray2 mid collapsed">_lang_get_message('sidebar_admin_system')_
+            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down"></span>
+            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right"></span>
+        </a>
+        </div>
+        <ul class="list-items nav collapse" id="##id##-sistema">
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_plataforma.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_check_platform')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_crons.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_crons')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_logs.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_logs')_</span>
+                </a>
+            </li>
+            <!--ELASTICSEARCH_HABILITADO-->
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_stats_es.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_elasticsearch_stats')_</span>
+                </a>
+            </li>
+            <!--/ELASTICSEARCH_HABILITADO-->
+        </ul>
+    </li>
+    <!--/PROFILE_GROUP_SYSTEM-->
+    <!--PROFILE_GROUP_CONFIG-->
+    <li role="presentation">
+        <div class="menu-heading bbordergray2">
+            <i class="pt5 fas fa-circle txtnextgray3 inblock w5px" aria-hidden="true"></i>
+        <a data-toggle="collapse" href="###id##-configuracion" aria-expanded="false" aria-controls="##id##-configuracion" class="w93 pt10 txtnextgray2 mid collapsed">_lang_get_message('sidebar_admin_config')_
+            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down"></span>
+            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right"></span>
+        </a>
+        </div>
+        <ul class="list-items nav collapse bbordergray2" id="##id##-configuracion">
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_var.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_global')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_art.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_artics')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_port.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_ports')_</span>
+                </a>
+            </li>
+            <!--SEO_ACTIVO-->
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/seo/prontus_schema_admin.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_schema')_</span>
+                </a>
+            </li>
+            <!--/SEO_ACTIVO-->
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_tax.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_categories')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_tag.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_tags')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_list.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_lists')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_bd.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_db')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_buscador.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_search')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_elasticsearch.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_elasticsearch')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_usr.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_users')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_oidc.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_oidc')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_dropbox.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_dropbox')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_cache.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_cache')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_cloudflare.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_cloudflare')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="noradius bbordergray2" href="/cgi-cpn/prontus_admin_conf_sitemap.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_sitemap')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="bbordergray2" href="/cgi-cpn/prontus_admin_conf_xcoding.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_transcoding')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="bbordergray2" href="/cgi-cpn/prontus_admin_conf_pplayer.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_prontus_player')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="bbordergray2" href="/cgi-cpn/prontus_admin_conf_redes.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_social_networks')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="bbordergray2" href="/cgi-cpn/prontus_admin_conf_snp.cgi?_prontus_id=%%_prontus_id%%">
+                    <i class="pt3 fas fa-square txtnextgray3 inblock w5px mid" aria-hidden="true"></i>
+                    <span class="txtnextgray2 pt10 mid">_lang_get_message('sidebar_admin_conf_push_notifications')_</span>
+                </a>
+            </li>
+        </ul>
+    </li>
+    <!--/PROFILE_GROUP_CONFIG-->
+    <!--PROFILE_GROUP_USERS-->
+    <li role="presentation">
+        <div class="menu-heading bbordergray2">
+            <i class="pt5 fas fa-circle txtnextgray3 inblock w5px" aria-hidden="true"></i>
+        <a data-toggle="collapse" href="###id##-usuarios" aria-expanded="false" aria-controls="##id##-usuarios" class="w93 pt10 txtnextgray2 mid collapsed">_lang_get_message('sidebar_admin_users')_
+            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down"></span>
+            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right"></span>
+        </a>
+        </div>
+        <ul class="list-items nav collapse bbordergray2" id="##id##-usuarios">
+            <li role="presentation">
+                <div class="menu-heading bbordergray2">
+                    <i class="pt3 fas fa-circle txtnextgray3 inblock w5px" aria-hidden="true"></i>
+                    <a href="/cgi-cpn/prontus_usr_admin.cgi?_prontus_id=%%_prontus_id%%" class="w93 pt10 txtnextgray2 mid">_lang_get_message('sidebar_admin_user_accounts')_</a>
+                </div>
+            </li>
+            <!--PROFILE_GROUP_PROFILE-->
+            <li role="presentation">
+                <div class="menu-heading bbordergray2">
+                    <i class="pt3 fas fa-circle txtnextgray3 inblock w5px" aria-hidden="true"></i>
+                    <a href="/cgi-cpn/prontus_profile_admin.cgi?_prontus_id=%%_prontus_id%%" class="w93 pt10 txtnextgray2 mid">_lang_get_message('sidebar_admin_user_profiles')_</a>
+                </div>
+            </li>
+            <!--/PROFILE_GROUP_PROFILE-->
+            <li role="presentation">
+                <div class="menu-heading bbordergray2">
+                    <i class="pt3 fas fa-circle txtnextgray3 inblock w5px" aria-hidden="true"></i>
+                    <a href="/cgi-cpn/prontus_usr_reportes.cgi?_prontus_id=%%_prontus_id%%" class="w93 pt10 txtnextgray2 mid">_lang_get_message('sidebar_admin_user_reports')_</a>
+                </div>
+            </li>
+        </ul>
+    </li>
+    <!--/PROFILE_GROUP_USERS-->
+    <!--PROFILE_GROUP_FID_EDITOR-->
+    <li role="presentation">
+        <a class="bbordergray2" href="/cgi-cpn/prontus_fid_admin.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10">_lang_get_message('sidebar_admin_fid')_</span>
+        </a>
+    </li>
+    <!--/PROFILE_GROUP_FID_EDITOR-->
+    <!--FRIENDLY_V5-->
+    <!--PROFILE_GROUP_URLF5-->
+    <li role="presentation">
+        <a href="/cgi-cpn/urlf5/prontus_urlf5_admin.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10">_lang_get_message('sidebar_admin_manage_urls')_</span>
+        </a>
+    </li>
+<!--/PROFILE_GROUP_URLF5-->
+<!--/FRIENDLY_V5-->
+<!--PROFILE_GROUP_S3_EXPLORER--><!--S3-BLOCK-->
+    <li role="presentation">
+        <a href="/cgi-cpn/prontus_s3_browser.cgi?_prontus_id=%%_prontus_id%%">
+            <span class="txtnextgray2 pt10">_lang_get_message('sidebar_admin_manage_s3')_</span>
+        </a>
+    </li>
+<!--/S3-BLOCK--><!--/PROFILE_GROUP_S3_EXPLORER-->
+</ul>
+<!--/PROFILE_GROUP_MANAGE-->
+<!--PROFILE_GROUP_MULTIMEDIA-->
+<div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+    <i class="pt12 fas fa-photo-video txtnextgray inblock w15" aria-hidden="true"></i>
+    <a href="/cgi-cpn/dam/prontus_dam_search.cgi?_prontus_id=%%_prontus_id%%" class="inblock w80 noradius pt12 txtnextblack">_lang_get_message('sidebar_admin_multimedia')_</a>
+</div>
+<!--/PROFILE_GROUP_MULTIMEDIA-->
+<!--PROFILE_GROUP_EDITOR-->
+<div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+    <i class="pt12 far fa-edit txtnextgray inblock w15" aria-hidden="true"></i>
+    <a  href="/cgi-cpn/prontus_edit_main.cgi?_prontus_id=%%_prontus_id%%" class="inblock w80 noradius pt12 txtnextblack">_lang_get_message('sidebar_admin_file_explorer')_</a>
+</div>
+<!--/PROFILE_GROUP_EDITOR-->
+<!--PROFILE_GROUP_PLUGINS-->
+<!--ADMIN_PLUGINS-->
+<div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+    <i class="pt12 fas fa-wrench txtnextgray inblock w15" aria-hidden="true"></i>
+    <a data-toggle="collapse" href="###id##-plugins" aria-expanded="false" aria-controls="##id##-plugins" class="inblock pt10 txtnextblack collapsed w80">
+        <span class="pt12">_lang_get_message('sidebar_admin_plugins')_</span>
+        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down pull-right"></span>
+        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right pull-right"></span>
+    </a>
+</div>
+<ul class="list-items nav collapse pad-lef-rig15 bbordergray2" id="##id##-plugins">
+    %%plugins_lista%%
+</ul>
+<!--/ADMIN_PLUGINS-->
+<!--/PROFILE_GROUP_PLUGINS-->
+
+<div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+    <i class="pt12 fas fa-question txtnextgray inblock w15" aria-hidden="true"></i>
+    <a href="/cgi-cpn/prontus_help_main.cgi?_prontus_id=%%_prontus_id%%" class="inblock w80 noradius pt12 txtnextblack">_lang_get_message('sidebar_admin_help')_</a>
+</div>

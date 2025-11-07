@@ -1,0 +1,55 @@
+<div id="posting_youtube_si" class="youtube hide-element">
+    <div class="form-group" id="checkaYoutube">
+        <label for="chk_publicaYoutube">_lang_get_message('compartir_youtube_label')_</label>
+        <input type="checkbox" name="updateToYoutube" id="chk_publicaYoutube" value="si">
+        <span class="help-block pt8 nextita">_lang_get_message('compartir_youtube_help1')_</span>
+    </div>
+    <div class="form-group datos-youtube hide-element" id="statusYoutube">
+        <label>_lang_get_message('compartir_youtube_video_id')_</label>
+        <span id="id_value_youtube_label"><a href="%%url_youtube%%">%%url_youtube%%</a></span>
+        <input type="hidden" id="id_value_youtube" name="youtube_id_value" value="%%url_youtube%%">
+        <br>
+        <label>_lang_get_message('global_status')_:</label>
+        <span id="youtube_upload_status"></span>
+    </div>
+    <div id="datosYoutube">
+        <div class="form-group">
+            <label for="youtube_titular">_lang_get_message('compartir_youtube_title')_</label>
+            <input type="text" name="titular_youtube" id="youtube_titular" value="%%titular_youtube%%" class="form-control">
+        </div>
+        <div class="form-group">
+            <label for="youtube_bajada">_lang_get_message('compartir_youtube_description')_</label>
+            <textarea name="youtube_bajada" id="youtube_bajada" cols="50" class="form-control" rows="3" wrap="VIRTUAL">%%youtube_bajada%%</textarea>
+        </div>
+        <div class="form-group">
+            <label for="youtube_tags">_lang_get_message('compartir_youtube_tags')_</label>
+            <span class="help-block pt8 nextita">_lang_get_message('compartir_youtube_tags_help')_</span>
+            <textarea name="youtube_tags" cols="50" class="form-control" rows="1" wrap="VIRTUAL">%%youtube_tags%%</textarea>
+            <span class="help-block pt8 nextita">_lang_get_message('compartir_youtube_tags_example')_</span>
+            <input type="hidden" name="youtube_tags_default" value="">
+        </div>
+        <div class="form-group">
+            <label for="cmb_youtube_categoria">_lang_get_message('global_categorie')_:</label>
+            <select name="cmb_youtube_categoria" id="cmb_youtube_categoria" class="form-control">
+                <option value="">-- _lang_get_message('global_select_first_option')_ --</option>
+                <option value="2">_lang_get_message('compartir_youtube_opt_cars')_</option>
+                <option value="10">_lang_get_message('compartir_youtube_opt_music')_</option>
+                <option value="15">_lang_get_message('compartir_youtube_opt_pets')_</option>
+                <option value="17">_lang_get_message('compartir_youtube_opt_sports')_</option>
+                <option value="19">_lang_get_message('compartir_youtube_opt_travel')_</option>
+                <option value="20">_lang_get_message('compartir_youtube_opt_gadgets')_</option>
+                <option value="23">_lang_get_message('compartir_youtube_opt_comedy')_</option>
+                <option value="22">_lang_get_message('compartir_youtube_opt_people')_</option>
+                <option value="25">_lang_get_message('compartir_youtube_opt_news')_</option>
+                <option value="24">_lang_get_message('compartir_youtube_opt_entertainment')_</option>
+                <option value="27">_lang_get_message('compartir_youtube_opt_education')_</option>
+                <option value="26">_lang_get_message('compartir_youtube_opt_crafts')_</option>
+                <option value="29">_lang_get_message('compartir_youtube_opt_solidarity')_</option>
+                <option value="28">_lang_get_message('compartir_youtube_opt_science')_</option>
+            </select>
+        </div>
+    </div>
+</div>
+<div class="form-group" id="posting_youtube_no">
+    <p class="msg">_lang_get_message('compartir_youtube_disabled_help')_</p>
+</div>

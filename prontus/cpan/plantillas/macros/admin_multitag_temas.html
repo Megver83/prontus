@@ -1,0 +1,52 @@
+    <div class="paginas tema pad-top-bot10" data-type="tema"><strong>_lang_get_message('admin_multitag_results')_:</strong></div>
+    <div class="pad-top-bot10 pad-lef-rig0 txtnextgray3 noradius noborder nextgray3 mar-bot0 list-group list-header">
+        <div class="row rowfix txtnextwhite">
+            <div class="col-xs-24 col-sm-2 text-center campo-id">_lang_get_message('global_identifier')_</div>
+            <div class="col-xs-5 campo-nombre">_lang_get_message('admin_multitag_topic_name')_</div>
+            <!--VISTA_LOOP_NAV-->
+            <div class="col-xs-5 header vista-%%_nom_vista%% %%_vista_style%%">
+                <!--VISTA_FLECHAS-->
+                <a href="#" data-vista="%%_nom_vista%%" data-direccion="left" data-type="tema" class="ordenar-vista" title="_lang_get_message('tags_admin_prev_view')_">
+                    <i class="fa-solid fa-caret-left txtnextwhite"></i>
+                </a>
+                <!--/VISTA_FLECHAS-->
+                <span>_lang_get_message('admin_multitag_topic_name')_ &quot;%%_nom_vista%%&quot;</span>
+                <!--VISTA_FLECHAS-->
+                <a href="#" data-vista="%%_nom_vista%%" data-direccion="right" data-type="tema" class="ordenar-vista" title="_lang_get_message('tags_admin_next_view')_">
+                    <i class="fa-solid fa-caret-right txtnextwhite"></i>
+                </a>
+                <!--/VISTA_FLECHAS-->
+            </div>
+            <!--/VISTA_LOOP_NAV-->
+            <div class="col-xs-8 campo-friendly">_lang_get_message('global_slug')_</div>
+        </div>
+    </div>
+    <div class="panel-body pad-lef-rig10">
+        <ul class="pad-lef-rig0">
+            <li class="ignore-sortable form iblock mar-bot10 w100" id="form-tema">
+                <div class="fila">
+                    <div class="pad-lef0 col-xs-24 col-sm-2"></div>
+                    <div class="pad-lef0 col-xs-5 campo campo-nombre">
+                        <input type="text" class="w100" maxlength="64">
+                    </div>
+                    <!--VISTA_LOOP_NEW-->
+                    <div class="col-xs-5 campo campo-nombre-vista campo-nombre-%%_nom_vista%% %%_vista_style%%">
+                        <input type="text" name="_nom-vista-%%_nom_vista%%" class="_nom-vista-%%_nom_vista%% w100" maxlength="64">
+                    </div>
+                    <!--/VISTA_LOOP_NEW-->
+                    <div class="pad-lef0 col-xs-6 campo campo-friendly">
+                        <input type="text" class="w100" maxlength="32">
+                    </div>
+                    <div class="pad-lef0 col-xs-4 campo boton-guardar">
+                        <div class="boton-gris3 aleft">
+                            <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-xs agrega-item" data-type="tema" href="#"><span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-plus"></span> _lang_get_message('admin_multitag_topic_add')_</a>
+                        </div>
+                    </div>
+                    <div class="pad-lef-rig0 mar-top-bot30 col-xs-24 campo loading">
+                        <img src="/prontus/cpan/imag/loader/gears.svg" class="img-responsive iblock w100px" alt="_lang_get_message('global_loading')_...">
+                    </div>
+                </div>
+            </li>
+        </ul>
+        <ul id="multitag_tema" class="pad-lef-rig0"></ul>
+    </div>

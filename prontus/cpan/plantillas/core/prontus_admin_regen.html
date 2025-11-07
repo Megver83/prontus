@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('admin_regen_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/CombosTax.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/StatusRegen.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('admin_regen_title')_</h3>
+                    </div>
+                </div>
+                <div class="row bbordergray2 pad-top-bot5"></div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="row pad-top-bot20 rowfix">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <div class="nextwhite pad-top-bot15 pad-lef-rig15 col-xs-24">
+                            <h5>_lang_get_message('admin_regen_mas_art')_</h5>
+                            <div class="pad-lef-rig0 col-xs-24">
+                                %%macro(admin_regen_art.html)%%
+                            </div>
+                        </div>
+                        <div class="divider"></div>
+                        <div class="nextwhite pad-top-bot15 pad-lef-rig15 col-xs-24">
+                           <h5>_lang_get_message('admin_regen_mas_port')_</h5>
+                            <div class="pad-lef-rig0 col-xs-24">
+                                %%macro(admin_regen_port.html)%%
+                            </div>
+                        </div>
+                        <div class="divider"></div>
+                        <div class="nextwhite pad-top-bot15 pad-lef-rig15 col-xs-24">
+                            <h5>_lang_get_message('admin_regen_mas_tax')_</h5>
+                            <div class="pad-lef-rig0 col-xs-24">
+                                %%macro(admin_regen_tax.html)%%
+                            </div>
+                        </div>
+                        <div class="divider"></div>
+                        <div class="nextwhite pad-top-bot15 pad-lef-rig15 col-xs-24">
+                            <h5>_lang_get_message('admin_regen_mas_tag')_</h5>
+                             <div class="pad-lef-rig0 col-xs-24">
+                                %%macro(admin_regen_tag.html)%%
+                             </div>
+                         </div>
+                        <div class="divider"></div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    <div id="modal_logs" class="modal fade">
+        <div class="modal-dialog modal-xl">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="modal-header noborder">
+                    <button type="button" class="h25px iblock close" data-dismiss="modal" class="pt30" aria-hidden="true">&times;</button>
+                    <h4 class="iblock modal-title">_lang_get_message('global_action_log')_</h4>
+                </div>
+                <div class="modal-body nextwhite">
+                </div>
+                <div class="modal-footer noborder">
+                    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

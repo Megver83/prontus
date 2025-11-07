@@ -1,0 +1,49 @@
+<div class="monlight modal fade" id="modalCrearAlerta" tabindex="-1" role="dialog" aria-labelledby="modalCrearAlertaLabel" data-keyboard="false" data-backdrop="static">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content" id="modalCrearAlertaContenido">
+            <div class="modal-header noborder ">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close">
+                    <span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="iblock modal-title" id="modalCrearAlertaLabel">_lang_get_message('global_create_alert')_</h4>
+            </div>
+            <div class="modal-body nextwhite " id="modalCrearAlertaCuerpo">
+                <form id="frmCrearAlerta" method="POST">
+                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                    <div class="mar-top-bot5 row rowfix">
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <label for="alert_titulo">* _lang_get_message('global_alert_title')_</label>
+                        </div>
+                        <div class="col-xs-24 col-sm-14 col-md-14">
+                            <input type="text" class="noradius form-control" name="alert_titulo" id="alert_titulo">
+                        </div>
+                    </div>
+                    <div class="mar-top-bot5 row rowfix">
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <label for="alert_msg">* _lang_get_message('global_alert_message')_</label>
+                        </div>
+                        <div class="col-xs-24 col-sm-14 col-md-14">
+                            <textarea name="alert_msg" id="alert_msg" cols="30" rows="5" class="form-control"></textarea>
+                        </div>
+                    </div>
+                    <div class="mar-top-bot5 row rowfix">
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <label for="alert_prioridad">* _lang_get_message('global_alert_priority')_</label>
+                        </div>
+                        <div class="col-xs-24 col-sm-14 col-md-14">
+                            <select name="alert_prioridad" id="alert_prioridad" class="form-control">
+                                <option value="alta">_lang_get_message('global_alert_priority_high')_</option>
+                                <option value="media">_lang_get_message('global_alert_priority_medium')_</option>
+                                <option value="baja" selected="selected">_lang_get_message('global_alert_priority_low')_</option>
+                            </select>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer noborder ">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                <button type="button" id="btnCrearAlerta" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-default btn-sm">_lang_get_message('global_create_alert_button')_</button>
+            </div>
+        </div>
+    </div>
+</div>

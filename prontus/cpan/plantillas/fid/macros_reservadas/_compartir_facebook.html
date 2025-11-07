@@ -1,0 +1,23 @@
+<div id="posting_fb_si" class="hide-element">
+    <div class="form-group hide-element" id="fb_last_response">
+        <label>_lang_get_message('compartir_rrss_last_response')_ </label>
+        <span style="font-weight:normal; font-size:12px; color:#0080C0;" id="facebookResponseText"></span>
+        <br>
+        <label>_lang_get_message('compartir_rrss_last_datetime')_ </label>
+        <span style="font-weight:normal; font-size:12px; color:#0080C0;" id="facebookTimeText">%%facebookTime%%</span>
+    </div>
+    <div class="form-group">
+        <label for="txt_bajada_facebook">_lang_get_message('compartir_facebook_post_text')_</label>
+        <textarea name="txt_bajada_facebook" class="form-control" id="facebook_bajada" cols="110" rows="3" class="fieldform">%%txt_bajada_facebook%%</textarea>
+    </div>
+    <div class="form-group">
+        <label for="usarImagenArticFB">_lang_get_message('compartir_facebook_attach_image')_</label>
+        <input type="checkbox" name="usarImagenArticFB" id="facebook_usar_img" value="si"
+        >
+        <span class="help-block pt8 nextita">_lang_get_message('compartir_facebook_image_help')_</span>
+    </div>
+    <button type="button" id="post_facebook" class="pt9 mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgreen nextgreen btn btn-primary" title="_lang_get_message('compartir_facebook_post')_" role="button"><i class="pt9 fab fa-facebook" aria-hidden="true"></i> _lang_get_message('compartir_facebook_post')_</button>
+</div>
+<div class="form-group" id="posting_fb_no">
+    <p class="msg">_lang_get_message('compartir_facebook_disabled_help')_</p>
+</div>

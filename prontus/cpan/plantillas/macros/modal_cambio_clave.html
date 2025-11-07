@@ -1,0 +1,58 @@
+<div class="monlight modal fade" id="modalCambioClave" tabindex="-1" role="dialog" aria-labelledby="modalCambioClaveLabel" data-keyboard="false" data-backdrop="static">
+    <div class="modal-dialog" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content" id="modalCambioClaveContenido">
+            <div class="modal-header noborder ">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close">
+                    <span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="iblock modal-title" id="modalCambiaClaveLabel">_lang_get_message('global_change_password')_</h4>
+            </div>
+            <div class="modal-body nextwhite " id="modalCambiaClaveCuerpo">
+                <form id="frmCambiarClave" method="POST">
+                    <input type="hidden" name="USERS_ID" value="%%_prontus_user_id%%">
+                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                    <div class="mar-top-bot5 row rowfix">
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <label for="psw0">* _lang_get_message('global_current_password')_</label>
+                        </div>
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <input type="password" class="noradius form-control" name="pwd_actual" id="psw0" value="" autocomplete="new-password">
+                        </div>
+                    </div>
+                    <div class="mar-top-bot5 row rowfix">
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <label for="psw1_head">* _lang_get_message('global_new_password')_</label>
+                        </div>
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <div class="input-group">
+                                <input type="password" class="noradius mar-top-bot5 form-control" name="pwd_nuevo" id="psw1_head" value="" autocomplete="new-password">
+                                <span class="input-group-btn mar-rig5">
+                                    <button class=" w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius noborder int-txtnextwhite txtnextwhite pad-top-bot4 btn-xs" id="show_password_head" type="button">
+                                        <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-eye-open"></span>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mar-top-bot5 row rowfix">
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <label for="confirmar_pwd">* _lang_get_message('global_new_password_confirm')_</label>
+                        </div>
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <input type="password" class="noradius form-control" name="pwd_confirm" id="confirmar_pwd" value="" autocomplete="new-password">
+                        </div>
+                    </div>
+                    <div class="row rowfix">
+                        <div class="col-xs-24 col-sm-10 col-md-10 form-group">
+                            <span id="psw_strength_head" class="control-label"> </span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer noborder ">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                <button type="button" id="cambiarClave" data-userid="%%_prontus_user_id%%" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-default btn-sm">_lang_get_message('global_modify')_</button>
+            </div>
+        </div>
+    </div>
+</div>

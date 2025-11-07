@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('admin_profile_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/ProfileAdmin.class.js?ver=%%_PRONTUS_VERSION_CORTA%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- navbar -->
+    %%macro(common/navbar.html)%%
+    <!-- /navbar -->
+    <!-- container-fluid -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="full-height row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('admin_profile_title')_</h3>
+                        <h5 class="pull-right" id="lastmod"></h5>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-xs-24">
+                        <div class="alert alert-danger hide-element" id="concurrency"></div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <div class="content">
+                            <!--TITULO PRINCIPAL-->
+                            <div class="pad-top-bot10 noborder nogb  ">
+                                <div class="panel-body nobg">
+                                    <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm pull-left margin-right-5" href="#" id="fichaNuevoPerfil" data-userid="">
+                                        <span class="glyphicon glyphicon-plus"> </span>
+                                        <span>_lang_get_message('global_add_new')_</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- / TITULO PRINCIPAL-->
+                            <!--COLUMNA IZQUIERDA-->
+                            <div class="noborder nogb panel panel-primary">
+                                <div class="pad-top-bot10 pad-lef-rig0 txtnextgray3 noradius noborder nextgray3 mar-bot0  list-group list-header">
+                                    <div class="row rowfix txtnextwhite">
+                                        <div class="col-xs-24 col-sm-2 col-md-2">_lang_get_message('global_identifier')_</div>
+                                        <div class="col-xs-24 col-sm-5 col-md-5">_lang_get_message('admin_profile_name')_</div>
+                                        <div class="col-xs-24 col-sm-5 col-md-5">_lang_get_message('global_description')_</div>
+                                        <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_permissions')_</div>
+                                        <div class="col-xs-24 col-sm-4 col-md-4">_lang_get_message('global_actions')_</div>
+                                    </div>
+                                </div>
+                                <div class="panel-body">
+                                    <!--ul-->
+                                        <!--item_loop-->
+                                            <div class="row rowfix pad-top-bot10 " id="item-profile-%%_id%%">
+                                                <div class="col-xs-24 col-sm-2 col-md-2">%%_id%%</div>
+                                                <div class="col-xs-24 col-sm-5 col-md-5">%%nombre%%</div>
+                                                <div class="col-xs-24 col-sm-5 col-md-5">%%descripcion%%</div>
+                                                <div class="col-xs-24 col-sm-8 col-md-8">%%permisos%%</div>
+                                                <div class="col-xs-24 col-sm-4 col-md-4">
+                                                    %%not_admin%%
+                                                    <button href="#" data-profileid="%%_id%%" class="postop0 iblock mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius noborder  pad-top3 pad-bot4 btn  btn-xs cargarFicha"> <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-pencil"> </span>
+                                                    </button>
+                                                    <button href="#" data-profileid="%%_id%%" class="postop0 iblock mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius noborder  pad-top3 pad-bot4 btn  btn-xs borrarPerfil"><span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-remove"> </span>
+                                                    </button>
+                                                    %%/not_admin%%
+                                                </div>
+                                            </div>
+                                        <!--/item_loop-->
+                                    <!--/ul-->
+                                </div>
+                            </div>
+                            <!-- / COLUMNA IZQUIERDA-->
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /contenido .admin-port -->
+        </div>
+        <!-- /.row -->
+    </div>
+    <!-- /container-fluid -->
+    <!-- Modal -->
+    <div class="modal fade" id="modalPerfil" tabindex="-1" role="dialog" aria-labelledby="modalPerfilLabel" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content" id="modalPerfilContenido">
+            </div>
+        </div>
+    </div>
+    <!-- templates -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

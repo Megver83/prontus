@@ -1,0 +1,42 @@
+<div class="w100 noborder modal-header">
+    <h4 class="modal-title" id="titulo-modal-export-tag"> _lang_get_message('loading_tags_export_title')_</h4>
+</div>
+<div class="modal-body pad-top-bot30 noborder row">
+    <div class="wrapper">
+        <div class="col-xs-24">
+            <div id="msg-loading">
+                <div class="progress">
+                    <div class="progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
+                        <span class="sr-only">_lang_get_message('global_loading')_</span>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <p><strong>_lang_get_message('global_in_progress')_...</strong></p>
+                    <p>_lang_get_message('global_prontus_update_processing')_</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-xs-24">
+            <div id="msg-result" class="hide-element">
+                <div class="col-xs-24 text-center pad-top-bot20">
+                    <p><span class="glyphicon glyphicon-ok text-success pad-lef-rig5"></span><span class="int-txtnextgray2 txtnextgray2">_lang_get_message('multitags_export_success')_</span></p>
+                </div>
+                <div class="col-xs-24 text-center">
+                    <a href="/%%_prontus_id%%/cpan/procs/prontus_tags_export.xml" id="js_tags_descarga" class="mar-top-bot7 noborder monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs pt10 nextstr" download>
+                        <span class="fas fa-download"></span> _lang_get_message('global_export_download')_
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-xs-24 margin-top-10">
+            <div id="msg-log" class="hide-element text-center">
+                <a href="/%%_prontus_id%%/cpan/procs/prontus_tags_export_log.html" class="btn btn-default btn-lg pt10 nextstr" target="_blank" rel="noopener noreferrer">
+                    <span class="glyphicon glyphicon-eye-open"></span> _lang_get_message('global_check_log')_
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="noborder modal-footer">
+    <button type="button" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+</div>

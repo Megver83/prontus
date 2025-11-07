@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_sitemap_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/bootstrap-multiselect.css?ver=%%_prontus_version_corta%%">
+    <script src="/prontus/cpan/js-local/bootstrap/bootstrap-multiselect.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/EventosArt.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_sitemap_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-SITEMAP" id="frmCFG-SITEMAP" method="post">
+                                    <input type="hidden" name="_cfg" value="sitemap">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <input type="hidden" name="ARTICLES_SELECTED" value="">
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">_lang_get_message('conf_admin_sitemap_title_min')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>SITENAME</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_name')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="text" name="SITEMAP_SITENAME" value="%%sitemap_sitename%%" class="h30px noradius pad-top-bot4 form-control">
+                                            </div>
+                                        </div>
+
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>SITEMAP_PAGS</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_pags')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="radio" name="SITEMAP_PAGS" id="SITEMAP_PAGS_SI" class="show_alert" value="SI" %%sitemap_pags_si%%>
+                                                <label for="SITEMAP_PAGS_SI">_lang_get_message('global_radio_enable')_</label>
+                                                <br>
+
+                                                <input type="radio" name="SITEMAP_PAGS" id="SITEMAP_PAGS_NO" class="show_alert" value="NO" %%sitemap_pags_no%%>
+                                                <label for="SITEMAP_PAGS_NO">_lang_get_message('global_radio_disable')_</label>
+                                                <div class="alert alert-warning" style="text-align: left;" id="SITEMAP_PAGS_alert">
+                                                    _lang_get_message('conf_admin_sitemap_pags_help')_
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>SITEMAP_PAGS_SEPARAR</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_pags_separar')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="radio" name="SITEMAP_PAGS_SEPARAR" id="SITEMAP_PAGS_SEPARAR_SI" class="show_alert" value="SI" %%sitemap_pags_separar_si%%>
+                                                <label for="SITEMAP_PAGS_SEPARAR_SI">_lang_get_message('global_radio_enable')_</label>
+                                                <br>
+
+                                                <input type="radio" name="SITEMAP_PAGS_SEPARAR" id="SITEMAP_PAGS_SEPARAR_NO" class="show_alert" value="NO" %%sitemap_pags_separar_no%%>
+                                                <label for="SITEMAP_PAGS_SEPARAR_NO">_lang_get_message('global_radio_disable')_</label>
+                                                <div class="alert alert-warning" style="text-align: left;" id="SITEMAP_PAGS_SEPARAR_alert">
+                                                    _lang_get_message('conf_admin_sitemap_pags_separar_help')_
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>SITEMAP_NEWS</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_news')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="radio" name="SITEMAP_NEWS" id="SITEMAP_NEWS_SI" class="show_alert" value="SI" %%sitemap_news_si%%>
+                                                <label for="SITEMAP_NEWS_SI">_lang_get_message('global_radio_enable')_</label>
+                                                <br>
+
+                                                <input type="radio" name="SITEMAP_NEWS" id="SITEMAP_NEWS_NO" class="show_alert" value="NO" %%sitemap_news_no%%>
+                                                <label for="SITEMAP_NEWS_NO">_lang_get_message('global_radio_disable')_</label>
+                                                <div class="alert alert-warning" style="text-align: left;" id="SITEMAP_NEWS_alert">
+                                                    _lang_get_message('conf_admin_sitemap_news_help')_
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>NRO_MAX_NEWS</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_nro_max_news')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="number" name="SITEMAP_NRO_MAX_NEWS" value="%%sitemap_nro_max_news%%" class="h30px noradius pad-top-bot4 form-control">
+                                            </div>
+                                        </div>
+
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>NEWS_IMG_PORT</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_news_img_port')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="text" name="SITEMAP_NEWS_IMG_PORT" placeholder="_lang_get_message('conf_admin_sitemap_imag_help')_" value="%%sitemap_news_img_port%%" class="h30px noradius pad-top-bot4 form-control">
+                                            </div>
+                                        </div>
+
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>NEWS_CAPTION_PORT</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_news_caption_port')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="text" name="SITEMAP_NEWS_CAPTION_PORT" value="%%sitemap_news_caption_port%%" class="h30px noradius pad-top-bot4 form-control">
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>NEWS_IMG_ART</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_news_img_art')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="text" name="SITEMAP_NEWS_IMG_ART" placeholder="_lang_get_message('conf_admin_sitemap_imag_help')_" value="%%sitemap_news_img_art%%" class="h30px noradius pad-top-bot4 form-control">
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>NEWS_CAPTION_ART</h5>
+                                                <span class="help-block">_lang_get_message('conf_admin_sitemap_news_caption_art')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="text" name="SITEMAP_NEWS_CAPTION_ART" value="%%sitemap_news_caption_art%%" class="h30px noradius pad-top-bot4 form-control">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <h4>_lang_get_message('global_articles')_</h4>
+                                                </div>
+                                                <div class="panel-title col-xs-24 col-sm-2">
+                                                    <abbr title="_lang_get_message('conf_admin_sitemap_col_pags_help')_">_lang_get_message('conf_admin_sitemap_col_pags')_</abbr>
+                                                </div>
+                                                <div class="panel-title col-xs-24 col-sm-2">
+                                                    <abbr title="_lang_get_message('conf_admin_sitemap_col_news_help')_">_lang_get_message('conf_admin_sitemap_col_news')_</abbr>
+                                                </div>
+                                                <div class="panel-title col-xs-24 col-sm-6">_lang_get_message('global_col_name')_</div>
+                                                <div class="panel-title col-xs-24 col-sm-6">
+                                                    <abbr title="_lang_get_message('global_col_fid_long')_">_lang_get_message('global_col_fid')_</abbr>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <!--LOOP_FID_ITEM-->
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-2">
+                                                    <input type="checkbox" name="pags_article_%%num%%" id="pags_article_%%num%%" value="%%archivofid%%" %%contenido_checked%%>
+                                                </div>
+
+                                                <div class="col-xs-24 col-sm-2">
+                                                    <input type="checkbox" name="news_article_%%num%%" id="news_article_%%num%%" value="%%archivofid%%" %%news_contenido_checked%%>
+                                                </div>
+
+                                                <div class="col-xs-24 col-sm-6 over-hidden-x">%%nombrefid%%</div>
+                                                <div class="col-xs-24 col-sm-6 over-hidden-x">%%archivofid%%</div>
+                                            </div>
+                                            <div class="divider"></div>
+                                            <!--/LOOP_FID_ITEM-->
+                                            <input type="hidden" value="" name="SITEMAP_ARTICULOS">
+                                            <input type="hidden" value="" name="SITEMAP_ARTICULOS_NEWS">
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="pad-lef-rig0 col-xs-24">
+                                                    <div class="nextwhite">
+                                                        <div class="col-xs-24">
+                                                            <h4>_lang_get_message('global_homepages')_</h4>
+                                                        </div>
+
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="panel-title col-xs-24 col-sm-2">_lang_get_message('conf_admin_sitemap_col_pags')_</div>
+                                                                <div class="panel-title col-xs-24 col-sm-6">_lang_get_message('global_port_label')_</div>
+                                                                <div class="panel-title col-xs-24 col-sm-6">_lang_get_message('global_col_template')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <!--LOOP_PORT_PLTS-->
+                                                            <div class="pad-top-bot10 int-nextgray0 row rowfix">
+                                                                <div class="col-xs-24 col-sm-2">
+                                                                    <input type="checkbox" name="portada_%%numport%%" id="portada_%%numport%%" value="%%portada%%" data-multi="%%portada_multi%%" %%portada_checked%%>
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-6 over-hidden-x">%%portada_nom%%</div>
+                                                                <div class="col-xs-24 col-sm-6 over-hidden-x">%%portada%%</div>
+                                                            </div>
+                                                            <!--/LOOP_PORT_PLTS-->
+                                                            <input type="hidden" value="" name="SITEMAP_PORTADAS">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10 pad-lef-rig10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

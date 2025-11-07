@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>_lang_get_message('admin_plat_title')_ | %%_prontus_id%%</title>
+        %%macro(common/head.html)%%
+        <script src="/prontus/cpan/js-local/EventosPlataforma.class.js?ver=%%_prontus_version_corta%%"></script>
+    </head>
+    <body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+        <!-- NAVBAR -->
+        %%macro(common/navbar.html)%%
+        <!-- /NAVBAR -->
+        <!-- CONTAINER-FLUID -->
+        <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="full-height row">
+                <!-- SIDEBAR -->
+                %%macro(common/sidebar.html)%%
+                <!-- /SIDEBAR -->
+                <!-- CONTENIDO -->
+                <div class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                    <div class="row rowfix">
+                        <div class="col-xs-24"><h3 class="pull-left">_lang_get_message('admin_plat_title')_</h3></div>
+                    </div>
+                    <div class="row bbordergray2 pad-top-bot5"></div>
+                    <!-- INICIO CONTENIDO PRINCIPAL -->
+                    <div class="row rowfix mar-top15">
+                        <div class="col-xs-24">
+                            <div class="content">
+                                <div class="">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('admin_plat_msg')_</div>
+                                        <div class="">
+                                            <div class="autoheight1">
+                                                <div class="nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('admin_plat_verify_mod')_</div>
+                                                <div class="nextwhite pad-lef-rig10 pad-top-bot10">
+                                                    <p>_lang_get_message('admin_plat_verify_mod_msg')_</p>
+                                                    <button id="checkPlatform" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm mar-top-bot10" name="verificar_software" title="_lang_get_message('admin_plat_verify_sw_button')_"><span class="txtnextwhite glyphicon glyphicon-check"></span> _lang_get_message('admin_plat_verify_sw_button')_</button>
+                                                </div>
+                                                <div class="pad-top-bot10 pad-lef-rig10 nextwhite" id="resultados-verificar-modulos"></div>
+                                            </div>
+                                            <div class="autoheight1">
+                                                <div class="nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('admin_plat_verify_writing')_</div>
+                                                <div class="nextwhite pad-lef-rig10 pad-top-bot10" id="opciones-install">
+                                                    <p>_lang_get_message('admin_plat_verify_writing_msg')_</p>
+                                                    <div class="item mar-bot20">
+                                                    <input type="radio" name="accion" id="accion1" value="1" > <label for="accion1">_lang_get_message('admin_plat_action1')_ /%%_prontus_id%%</label>
+                                                    <div class="">_lang_get_message('admin_plat_action1_msg')_</div>
+                                                    </div>
+                                                    <div class="item mar-bot20">
+                                                    <input type="radio" name="accion" id="accion2" value="2" > <label for="accion2">_lang_get_message('admin_plat_action2')_</label>
+                                                    <div class="">_lang_get_message('admin_plat_action2_msg')_</div>
+                                                    </div>
+                                                    <div class="item mar-bot20">
+                                                    <input type="radio" name="accion" id="accion3" value="3" > <label for="accion3">_lang_get_message('admin_plat_action3')_</label>
+                                                    <div class="">_lang_get_message('admin_plat_action3_msg')_</div>
+                                                    </div>
+                                                    <div class="item mar-bot20">
+                                                    <input type="radio" name="accion" id="accion4" value="4" > <label for="accion4">_lang_get_message('admin_plat_action4')_</label>
+                                                    <div class="">_lang_get_message('admin_plat_action4_msg')_</div>
+                                                    </div>
+                                                    <div class="item mar-bot20">
+                                                    <input type="radio" name="accion" id="accion5" value="5" > <label for="accion5">_lang_get_message('admin_plat_action5')_</label>
+                                                    <div class="">_lang_get_message('admin_plat_action5_msg')_</div>
+                                                    </div>
+                                                    <div class="item mar-bot20">
+                                                    <input type="radio" name="accion" id="accion6" value="6" > <label for="accion6">_lang_get_message('admin_plat_action6')_</label>
+                                                    <div class="">_lang_get_message('admin_plat_action6_msg')_</div>
+                                                    </div>
+                                                    <button id="checkInstall" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm mar-top-bot10" name="verificar_escrituras" title="_lang_get_message('admin_plat_verify_writing')_"><span class="txtnextwhite glyphicon glyphicon-check"></span> _lang_get_message('admin_plat_verify_writing')_</button>
+                                                </div>
+                                                <div class="pad-top-bot10 pad-lef-rig10 nextwhite" id="resultados-verificar-instalacion"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FIN CONTENIDO PRINCIPAL -->
+                </div>
+                <!-- /CONTENIDO .ADMIN-PORT -->
+            </div><!-- /.ROW -->
+        </div><!-- /CONTAINER-FLUID -->
+        <!-- TEMPLATES -->
+        %%macro(common/footer_prontus.html)%%
+    </body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<HTML>
+<HEAD>
+    <TITLE>_lang_get_message('check_install_title')_</TITLE>
+    <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+</HEAD>
+<BODY bgColor=#ffffff leftMargin=0 topMargin=0 marginheight=0 marginwidth=0>
+    <FORM METHOD="POST" ACTION="prontus_check_install.cgi" ENCTYPE="multipart/form-data" name="f1" target="_blank">
+        <input type="hidden" name="_prontus_id" value="' . $FORM{'_prontus_id'} . '">
+        <input type="hidden" name="wizard" value="' . $FORM{'wizard'} . '">
+        <center>
+            <strong>_lang_get_message('check_install_msg')_</strong>
+        </center>
+        <br>
+        <input type="radio" name="accion" value="1">_lang_get_message('check_install_folders')_ ' . $FORM{'_prontus_id'} . '
+        <br>
+        <br>
+        <input type="radio" name="accion" value="2">_lang_get_message('check_install_create_table')_
+        <br>
+        <br>
+        <input type="radio" name="accion" value="3">_lang_get_message('check_install_write_table')_
+        <br>
+        <br>
+        <input type="radio" name="accion" value="4">_lang_get_message('check_install_write_lock_table')_
+        <br>
+        <br>
+        <input type="radio" name="accion" value="5">_lang_get_message('check_install_write_correlatives')_
+        <br>
+        <br>
+        <input type="radio" name="accion" value="6">_lang_get_message('check_install_read_list_table')_
+        <br>
+        <br>
+        <input name="ejec" type="submit" value="Ejecutar">
+    </FORM>
+</BODY>
+</HTML>

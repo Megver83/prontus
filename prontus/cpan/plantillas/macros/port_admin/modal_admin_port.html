@@ -1,0 +1,132 @@
+<div class="modal fade" id="modal_admin_port" tabindex="-1" role="dialog" aria-labelledby="myModalLabel4">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close">
+                    <span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span>
+                </button>
+                <h4 class="iblock modal-title" id="myModalLabel4">_lang_get_message('modal_port_title')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <ul class="nav nav-tabs bbordernone" role="tablist">
+                    <li role="presentation" class="nodot w170px mar-lef1 active">
+                        <a class="mar0 radius5 noborder int-nextwhite txtnextgray2 int-txtnextgray2 borwhite" href="#port_duplicar" aria-controls="port_duplicar" role="tab" data-toggle="tab">
+                            <i class="fa-regular fa-clone"></i>
+                            <span> _lang_get_message('global_duplicate')_</span>
+                        </a>
+                    </li>
+                    <li role="presentation" class="nodot w170px mar-lef1">
+                        <a class="mar0 radius5 noborder int-nextwhite txtnextgray2 int-txtnextgray2 borwhite" href="#port_intercambiar" aria-controls="port_intercambiar" role="tab" data-toggle="tab">
+                            <i class="fa-solid fa-right-left"></i>
+                            <span> _lang_get_message('modal_port_swap')_</span>
+                        </a>
+                    </li>
+                    <li role="presentation" class="nodot w170px mar-lef1">
+                        <a class="mar0 radius5 noborder int-nextwhite txtnextgray2 int-txtnextgray2 borwhite" href="#port_eliminar" aria-controls="port_eliminar" role="tab" data-toggle="tab">
+                            <i class="fa-regular fa-trash-can"></i>
+                            <span> _lang_get_message('global_delete')_</span>
+                        </a>
+                    </li>
+                    <li role="presentation" class="nodot w230px mar-lef1">
+                        <a class="mar0 radius5 noborder int-nextwhite txtnextgray2 int-txtnextgray2 borwhite" href="#port_recovery" aria-controls="port_eliminar" role="tab" data-toggle="tab">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            <span> _lang_get_message('pltport_recover_old_version_title')_</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="autoheight1 mar-top1 tbordergray2 noborder tab-content nextwhite pad-top-bot30 pad-lef-rig20">
+                    <div role="tabpanel" class="tab-pane fade in active" id="port_duplicar">
+                        <form name="frmPortDuplicar">
+                            <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                            <div class="form-group">
+                                <label for="port_duplicar_select">_lang_get_message('modal_port_select_tmp')_</label>
+                                <select id="port_duplicar_select" name="port_duplicar" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control port-edic-combo input-sm">
+                                    %%_listado_portadas%%
+                                </select>
+                                <p class="mar-bot20 nextita %%_multi_edicion%%">* _lang_get_message('modal_port_tmp_base')_</p>
+                            </div>
+                            <div class="form-group">
+                                <label for="port_duplicar_nombre">_lang_get_message('modal_port_name_new_tmp')_</label>
+                                <input type="text" name="port_duplicar_nombre" id="port_duplicar_nombre" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control" placeholder="_lang_get_message('modal_port_tmp_example')_">
+                            </div>
+                            <div class="form-group">
+                                <label for="port_duplicar_desc">_lang_get_message('modal_port_name_descriptive')_</label>
+                                <input type="text" name="port_duplicar_nombre_descriptivo" id="port_duplicar_desc" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control" placeholder="_lang_get_message('modal_port_name_example')_">
+                            </div>
+                            <div class="checkbox mar-top-bot20 %%_multi_edicion%%">
+                                <label>
+                                    <input type="checkbox" name="portada_base" value="1">
+                                    _lang_get_message('modal_port_set_base_port')_
+                                </label>
+                            </div>
+                            <div class="checkbox mar-top-bot20">
+                                <label>
+                                    <input type="checkbox" name="copiar_contenido" id="_copiar_contenido_port" value="1">
+                                    _lang_get_message('modal_port_copy_content')_
+                                </label>
+                                <input type="hidden" name="edicion_selecionada" id="_edicion_selecionada">
+                            </div>
+                            <p class="mar-bot20 nextita">_lang_get_message('modal_port_copy_content_msg')_</p>
+                            <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm btn-primary pull-left margin-right-5 btn btn-primary" name="btnPortDuplicar">
+                                <i class="fa-regular fa-clone"></i>
+                                <span> _lang_get_message('modal_port_duplicate')_</span>
+                            </button>
+                        </form>
+                    </div>
+                    <div role="tabpanel" class="tab-pane fade" id="port_intercambiar">
+                        <form name="frmPortIntercambiar">
+                            <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                            <div class="form-group">
+                                <label for="port_intercambiar_origen">_lang_get_message('modal_port_select_original')_</label>
+                                <select id="port_intercambiar_origen" name="port_intercambiar_origen" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control port-edic-combo input-sm">
+                                    %%_listado_portadas%%
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="port_intercambiar_destino">_lang_get_message('modal_port_select_destiny')_</label>
+                                <select id="port_intercambiar_destino" name="port_intercambiar_destino" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control port-edic-combo input-sm">
+                                    %%_listado_portadas%%
+                                </select>
+                            </div>
+                            <p class="mar-bot20 nextita %%_multi_edicion%%">* lang_get_message('modal_port_tmp_base')_</p>
+                            <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm btn-primary pull-left margin-right-5 mar-top-bot20" name="btnPortIntercambiar">
+                                <i class="fa-solid fa-right-left"></i>
+                                <span> _lang_get_message('modal_port_swap_ports')_</span>
+                            </button>
+                        </form>
+                    </div>
+                    <div role="tabpanel" class="tab-pane fade" id="port_eliminar">
+                        <form name="frmPortEliminar">
+                            <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                            <div class="form-group">
+                                <label for="port_eliminar_select">_lang_get_message('modal_port_select')_</label>
+                                <select id="port_eliminar_select" name="port_eliminar" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control port-edic-combo input-sm">
+                                    %%_listado_portadas%%
+                                </select>
+                            </div>
+                            <button class="mar-top-bot20 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm btn-primary pull-left margin-right-5 btn btn-primary" name="btnPortEliminar">
+                                <i class="fa-regular fa-trash-can"></i>
+                                <span> _lang_get_message('modal_port_delete')_</span>
+                            </button>
+                        </form>
+                    </div>
+                    <div role="tabpanel" class="tab-pane fade" id="port_recovery">
+                        <div class="form-group">
+                            <label for="port_recovery_version_select">_lang_get_message('pltport_recover_old_version_title')_</label>
+                            <select id="port_recovery_version_select" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control port-edic-combo input-sm">
+                            </select>
+                        </div>
+                        <p class="mar-bot20 nextita"><strong>_lang_get_message('pltport_recover_notice')_</strong></p>
+                        <button class="mar-top-bot20 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm btn-primary pull-left margin-right-5 btn btn-primary" id="revocer_port">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                            <span> _lang_get_message('pltport_recover_apply')_</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+            </div>
+        </div>
+    </div>
+</div>

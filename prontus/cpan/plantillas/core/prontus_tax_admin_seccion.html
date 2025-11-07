@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>_lang_get_message('tax_admin_seccion_title')_ &laquo; %%_prontus_id%% &laquo; %%_server_name%%</title>
+        %%macro(common/head.html)%%
+
+        <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+        <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+        <script src="/prontus/cpan/js-local/Tax.class.js?ver=%%_prontus_version_corta%%"></script>
+        <script src="/prontus/cpan/js-local/EventosTax.class.js?ver=%%_prontus_version_corta%%"></script>
+    <!--F5--><script src="/prontus/cpan/js-local/UrlF5.class.js?ver=%%_prontus_version_corta%%"></script><!--/F5-->
+
+        <script>
+            $(function () {
+                Tax.init('%%_newitem%%');
+            });
+        </script>
+    </head>
+    <body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+        <!-- NAVBAR -->
+        %%macro(common/navbar.html)%%
+        <!-- /NAVBAR -->
+        <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="monlight full-height row">
+                <!-- SIDEBAR -->
+                %%macro(common/sidebar.html)%%
+                <!-- /SIDEBAR -->
+                <!-- CONTENIDO -->
+                <div class="full-height pt9 monlight inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 artic-search">
+                    <div class="row">
+                        <div class="col-xs-24"><h3 class="pull-left">_lang_get_message('tax_admin_seccion_title')_</h3></div>
+                    </div>
+                    <div class="pad-bot5 bbordergray2 row">
+                        <div class="col-xs-24">
+                            <div class="alert alert-next-normal hide-element" id="concurrency"></div>
+                        </div>
+                    </div>
+                    <div class="row" id="acciones-tax">
+                        <div class="mar-top10 col-xs-24">
+                            <button class="mar-bot10 mar-rig10 btn pt9 pull-right txtnextwhite int-txtnextwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" id="importar-tax">
+                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-import"></span>
+                                <span> _lang_get_message('global_import')_</span>
+                            </button>
+                            <button class="mar-bot10 mar-rig10 btn pt9 pull-right txtnextwhite int-txtnextwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" id="exportar-tax">
+                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-export"></span>
+                                <span> _lang_get_message('global_export')_</span>
+                            </button>
+                            <button class="mar-bot10 mar-rig10 radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-xs pull-right" id="contraer-todo">
+                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-chevron-up"></span>
+                                <span> _lang_get_message('tax_admin_seccion_collapse_all')_</span>
+                            </button>
+                            <button class="mar-bot10 mar-rig10 radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-xs pull-right mar-rig10" id="ocultar-deshabilitadas">
+                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-eye-close"></span>
+                                <span> _lang_get_message('global_hide_disabled')_</span>
+                            </button>
+                            <!--F5-->
+                            <button class="mar-bot10 mar-rig10 btn pt9 pull-right txtnextwhite int-txtnextwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 mar-lef10" id="alltax-f5" title="Configurar URLs" data-tipo="seccion" data-elid="0">
+                                <span class="txtnextwhite glyphicon glyphicon-link"></span> _lang_get_message('tax_admin_config_url_all_tax')_
+                            </button>
+                            <!--/F5-->
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-xs-24">
+                            <ul class="pad-top-bot10 pad-lef-rig0 txtnextgray3 noradius noborder nextgray3 mar-bot0 list-group list-header" id="header-tax">
+                                <li class="nobg noradius noborder list-group-item active">
+                                    <div class="txtnextwhite row">
+                                        <div class="col-xs-1"></div>
+                                        <div class="col-xs-1">_lang_get_message('global_identifier')_</div>
+                                        <div class="col-xs-7 col-sm-5">_lang_get_message('global_col_name')_</div>
+                                        <!--VISTA_LOOP_EDIT-->
+                                        <div data-vista="%%_nom_vista%%" class="col-xs-6 col-sm-5 aleft header vista-%%_nom_vista%% %%_vista_style%%">
+                                            <!--VISTA_FLECHAS-->
+                                            <a href="#" class="ordenar-vista" data-vista="%%_nom_vista%%" data-direccion="left" title="_lang_get_message('tags_admin_prev_view')_">
+                                                <i class="fa-solid fa-caret-left txtnextwhite"></i>
+                                            </a>
+                                            <!--/VISTA_FLECHAS-->
+                                            <span>_lang_get_message('tax_admin_view_name')_ &quot;%%_nom_vista%%&quot;</span>
+                                            <!--VISTA_FLECHAS-->
+                                            <a href="#"  class="ordenar-vista" data-vista="%%_nom_vista%%" data-direccion="right" title="_lang_get_message('tags_admin_next_view')_">
+                                                <i class="fa-solid fa-caret-right txtnextwhite"></i>
+                                            </a>
+                                            <!--/VISTA_FLECHAS-->
+                                        </div>
+                                        <!--/VISTA_LOOP_EDIT-->
+                                        <div class="col-xs-6 col-sm-5 col-md-4">_lang_get_message('global_col_url')_</div>
+                                        <div class="col-xs-2 col-md-1 col-lg-2 text-center">_lang_get_message('tax_admin_sublevels')_</div>
+                                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4"></div>
+                                    </div>
+                                </li>
+                            </ul>
+                            <!-- AGREGAR NUEVA SECCION -->
+                            <ul class="noborder noradius list-group list-taxonomia mar-bot5" id="nueva-tax">
+                                <li class="int-nextgray0 pad-lef-rig0 pad-top-bot10 noborder noradius list-group-item" id="nuevo-item-seccion-0">
+                                    <div class="row-item">
+                                        <div class="pad-lef-rig10 row datos">
+                                            <div class="col-xs-12">
+                                                <a class="radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-xs mostrar-nueva" data-elid="nuevo-seccion-0" href="#">
+                                                    <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-plus"></span>
+                                                    <span> _lang_get_message('tax_admin_add_section')_</span>
+                                                </a>
+                                                <a class="radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-xs" href="#" id="refresh-window">
+                                                    <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-refresh"></span>
+                                                    <span> _lang_get_message('global_refresh')_</span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="mar-top5 autoheight1 hauto nextgray1 noborder noradius pad-top-bot10 row-agregar hide-element" id="nuevo-seccion-0">
+                                            <div class="col-xs-2"></div>
+                                            <div class="col-xs-7 col-sm-5 nueva-seccion">
+                                                <input type="text" name="_nom" class="noradius form-control input_seccion" value="" placeholder="_lang_get_message('tax_admin_name_placeholder')_">
+                                            </div>
+                                            <!--VISTA_LOOP_NEW-->
+                                            <div data-vista="%%_nom_vista%%" class="col-xs-6 col-sm-5 nueva-seccionVista vista-%%_nom_vista%% %%_vista_style%%" id="vista-0-%%_nom_vista%%">
+                                                <input type="text" name="_nom-%%_nom_vista%%" class="noradius form-control input_seccion" value="" placeholder="_lang_get_message('tax_admin_name_placeholder')_">
+                                            </div>
+                                            <!--/VISTA_LOOP_NEW-->
+                                            <div class="col-xs-6 col-sm-5 col-md-4 nueva-seccionUrl">
+                                                <input type="text" name="_port" class="noradius form-control input_url" value="" placeholder="_lang_get_message('tax_admin_url_placeholder')_">
+                                            </div>
+                                            <div class="col-xs-5">
+                                                <div class="fila_loading">
+                                                    <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18" >
+                                                </div>
+                                                <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius noborder pad-top3 btn btn-xs guardar-item-nuevo" data-tipo="seccion" data-identif="0" data-newitem="1" title="_lang_get_message('global_save_new')_">
+                                                    <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-floppy-saved"></span>
+                                                </a>
+                                                <a href="#" data-elid="nuevo-seccion-0" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius noborder pad-top3 btn btn-xs cancelar-nueva" title="_lang_get_message('global_cancel')_">
+                                                    <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-remove"></span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                            <!-- /AGREGAR NUEVA SECCION -->
+                            <!--  LISTADO DE SECCIONES -->
+                            <ul class="noborder noradius list-group" id="lista-seccion">
+                                <!--ITEM_LOOP-->
+                                <li class=" w100 hauto pad-lef-rig0 noborder pad-top-bot10 noradius int-nextgray0 list-group-item" id="item-seccion-%%_id%%">
+                                    <div class="hauto w100 pad-lef-rig5 row-item fila1" id="mostrar-seccion-%%_id%%">
+                                        <div class="row datos mar-bot5">
+                                            <div class="col-xs-1 w65px pad-rig0">
+                                                <span class="mover iblock pt11 w20px glyphicon glyphicon-th handler" title="_lang_get_message('tax_admin_reorder')_"></span>
+                                                <a id="showtema-%%_id%%" href="#" data-elid="%%_id%%" class="iblock pad-top5 pt10 w20px showtema mostrar-tema" title="_lang_get_message('tax_admin_expand')_">
+                                                    <span class="iblock fas fa-plus"></span>
+                                                </a>
+                                            </div>
+                                            <div class="col-xs-1">
+                                                <strong>%%_id%%</strong>
+                                            </div>
+                                            <div class="col-xs-7 col-sm-5">
+                                                <strong>
+                                                    <a href="#" data-elid="#showtema-%%_id%%" class="txt_nom desplegar-tema">%%_nombre%%</a>
+                                                </strong>
+                                            </div>
+                                            <input type="hidden" name="item-nom-%%_id%%" value="%%_nombre%%">
+                                            <!--VISTA_LOOP_ROW-->
+                                            <div class="col-xs-6 col-sm-5 txt_nom-%%_nom_vista%% %%_vista_style%%">%%_nom_item_vista%%&nbsp;</div>
+                                            <input type="hidden" name="vista-%%_id%%-%%_nom_vista%%" value="%%_nom_item_vista%%">
+                                            <!--/VISTA_LOOP_ROW-->
+                                            <div class="col-xs-6 col-sm-5 col-md-4 txt_port">%%_taxports%%%%_port%%&nbsp;</div>
+                                            <input type="hidden" name="port-%%_id%%" value="%%_port%%">
+                                            <div class="col-xs-2 col-md-1 col-lg-2 text-center">%%_num_subniveles%%</div>
+                                            <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4">
+                                                <div class="pull-right">
+                                                    <div class="fila_loading">
+                                                        <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18" >
+                                                    </div>
+                                                    <a href="#" href="#" data-tipo="seccion" data-elid="%%_id%%" class="habilitar" title="_lang_get_message('tax_admin_enable_disable')_">
+                                                        <span class="mar-lef-rig2 noborder w25px h25px circleradius nextgreen int-nextgreen txtnextwhite btn btn-xs pad-top4 glyphicon glyphicon-ok %%_mostrar%%"></span>
+                                                    </a>
+                                                    <a href="#" data-tipo="seccion" data-elid="%%_id%%" class="mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 circleradius pad-top3 pad-bot4 btn btn-xs editar" title="_lang_get_message('tax_admin_edit')_">
+                                                        <span class="txtnextwhite glyphicon glyphicon-pencil"></span>
+                                                    </a>
+                                                    <a href="#" data-tipo="seccion" data-elid="%%_id%%" class="mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 circleradius pad-top3 pad-bot4 btn btn-xs borrar" title="_lang_get_message('tax_admin_delete')_">
+                                                        <span class="txtnextwhite glyphicon glyphicon-trash"></span>
+                                                    </a>
+<!--F5-->
+                                                    <a href="#" title="_lang_get_message('global_config_url')_" class="mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 circleradius pad-top3 pad-bot4 btn btn-xs show-f5" data-tipo="seccion" data-elid="%%_id%%">
+                                                        <span class="txtnextwhite glyphicon glyphicon-link"></span>
+                                                    </a>
+<!--/F5-->
+                                                    <a href="#" title="_lang_get_message('tax_admin_config_seo')_" class="mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 circleradius pad-top3 pad-bot4 btn btn-xs show-seo" data-tipo="seccion" data-elid="%%_id%%">
+                                                        <span class="txtnextwhite fas fa-info"></span>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- FILA EDICION  -->
+                                    <div class="hauto w100 pad-lef-rig5 fila1 hide-element" id="edicion-seccion-%%_id%%">
+                                        <div class="row datos mar-bot5">
+                                            <div class="col-xs-1 mover">&nbsp;</div>
+                                            <div class="col-xs-1">&nbsp;</div>
+                                            <div class="col-xs-7 col-sm-5">
+                                                <input type="text" name="_nom-seccion-%%_id%%" class="h25px noradius input_seccion form-control" value="%%_nombre%%" maxlength="128">
+                                            </div>
+                                            <!--VISTA_EDIT_LOOP_ROW-->
+                                            <div data-vista="%%_nom_vista%%" class="col-xs-6 col-sm-5 vista-%%_nom_vista%% %%_vista_style%%">
+                                                <input type="text" name="_nom_vista-seccion-%%_id%%-%%_nom_vista%%" class="h25px noradius input_seccion form-control" value="%%_nom_item_vista%%" maxlength="128">
+                                            </div>
+                                            <!--/VISTA_EDIT_LOOP_ROW-->
+                                            <div class="col-xs-6 col-sm-5 col-md-4">
+                                                <input type="text" name="_port-seccion-%%_id%%" class="h25px noradius input_url form-control" value="%%_port%%" maxlength="255">
+                                            </div>
+                                            <div class="col-xs-2 col-md-1 col-lg-2"></div>
+                                            <div class="col-xs-12 col-sm-6 col-md-6 col-lg-4">
+                                                <div class="pull-right">
+                                                    <div class="fila_loading">
+                                                        <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18">
+                                                    </div>
+                                                    <a href="#" data-tipo="seccion" data-elid="%%_id%%" class="mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 circleradius noborder pad-top3 btn btn-xs guardar-item" title="_lang_get_message('tax_admin_save_edition')_">
+                                                        <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-floppy-disk"></span>
+                                                    </a>
+                                                    <a href="#" data-tipo="seccion" data-elid="%%_id%%" class="mar-lef-rig2 w25px h25px noborder cen nextgray4 int-nextgray4 circleradius noborder pad-top3 btn btn-xs cancelar-editar" title="_lang_get_message('global_cancel')_">
+                                                        <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-remove"></span>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- /FILA EDICION -->
+                                </li>
+                                <!--/ITEM_LOOP-->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- /CONTENIDO .ADMIN-PORT -->
+            </div>
+        </div>
+        <!--/FIN CONTENIDO-->
+
+        <div class="modal fade" id="modal_taxs" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content"></div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal_tax_import" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                    <div class="w100 noborder modal-header">
+                        <h4 class="iblock modal-title" id="myModalLabel">_lang_get_message('loading_tax_import_title')_</h4>
+                    </div>
+
+                    <!--content-->
+                    <div class="modal-body col-xs-24">
+                        <div class="wrapper">
+                            <div class="row">
+                                <div class="col-xs-24">
+                                    <form  name="form1" id="form1" enctype="multipart/form-data">
+                                        <input type="hidden" name="prontus_id" id="prontus_id" value="%%_prontus_id%%">
+                                        <div>
+                                            <div class="row">
+                                                <div class="hide-element msg-error">
+                                                    <div class="col-xs-16 col-xs-offset-4 text-center alert alert-danger">
+                                                        <p></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="alert">
+                                                <div class="form-group">
+                                                    <label for="FILE1" >_lang_get_message('global_select_file_import')_</label>
+                                                    <input type="file" class="filestyle pad-top-bot4 pad-lef-rig5 noborder " name="FILE1" id="FILE1" accept=".xml" required>
+                                                </div>
+                                                <div class="row txtnextgray2 padding-left-20">
+                                                    <p>
+                                                        <strong>_lang_get_message('global_file_format_desc')_</strong>
+                                                        <ul class="margin-left-15">
+                                                            <li>_lang_get_message('global_file_xml_desc')_</li>
+                                                            <li>_lang_get_message('global_file_id_desc')_</li>
+                                                            <li>_lang_get_message('global_file_format_in_out_desc')_</li>
+                                                        </ul>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-24 alert alert-next-normal">
+                                                <span class="importante">
+                                                    <strong><span class="glyphicon glyphicon-alert"></span> _lang_get_message('global_important_upper')_:</strong>
+                                                    _lang_get_message('global_import_warning_tax')_
+                                                </span>
+                                            </div>
+
+                                        </div>
+                                    </form>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!--/content-->
+                    <div class="noborder modal-footer">
+                        <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                        <button type="submit" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-default btn-sm" form="form1">
+                            <span>_lang_get_message('global_import')_</span>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+<!--F5-->
+        <div class="modal fade" id="modal_f5" tabindex="-1" role="dialog" aria-labelledby="modal_f5Label" data-keyboard="false" data-backdrop="static">
+            <div class="modal-dialog modal-lg" role="document">
+                <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content" id="modal_f5_content">
+                </div>
+            </div>
+        </div>
+<!--/F5-->
+
+    <div class="modal fade" id="modal_seo" tabindex="-1" role="dialog" aria-labelledby="modal_seoLabel" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content" id="modal_seo_content">
+            </div>
+        </div>
+    </div>
+    <script id="tpl_seo_modal" type="text/template">
+        <div class="w100 noborder modal-header">
+            <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_">
+                <span aria-hidden="true" class="pt30">&times;</span>
+            </button>
+            <h4 class="iblock modal-title" id="modal_seoLabel">_lang_get_message('global_seo_label')_ - __label__</h4>
+            <p class="txtnextgray">_lang_get_message('tax_admin_seccion_config_seo_reminder')_ <a href="/cgi-cpn/prontus_admin_conf_seo.cgi?_prontus_id=%%_prontus_id%%">_lang_get_message('tax_admin_seccion_config_seo')_</a>.</p>
+        </div>
+        <div class="modal-body nextwhite" id="modal_seoCuerpo">
+            <form id="frmSeoTax" method="POST" autocomplete="new-password">
+                <input type="hidden" id="_seo_prontus_id" name="_prontus_id" value="__prontus_id__">
+                <input type="hidden" id="_seo_entidad" name="_entidad" value="__entidad__">
+                <input type="hidden" id="_seo_id" name="_id" value="__id__">
+                <div class="form-group mar-top-bot20">
+                    <label for="_seo_title">_lang_get_message('global_alert_title')_ <span class="fas fa-question-circle" title="_lang_get_message('tax_admin_seccion_seo_title_desc')_"></span></label>
+                    <input type="text" id="_seo_title" name="seo_title" class="form-control input-sm noradius" placeholder="_lang_get_message('global_alert_title')_" value="__seo_title__">
+                    <p class="txtnextgray"><span id="tax_seo_title_charcount" class="tax_counter">0</span> _lang_get_message('tax_admin_seccion_characters')_</p>
+                </div>
+                <div class="form-group mar-top-bot20">
+                    <label for="_seo_description">_lang_get_message('global_description')_ <span class="fas fa-question-circle" title="_lang_get_message('tax_admin_seccion_seo_description_desc')_"></label>
+                    <textarea id="_seo_description" name="seo_description" class="form-control input-sm noradius" placeholder="_lang_get_message('global_description')_" >__seo_description__</textarea>
+                    <p class="txtnextgray"><span id="tax_seo_description_charcount" class="tax_counter">0</span> _lang_get_message('tax_admin_seccion_characters')_</p>
+                </div>
+<!--SEO_MV-->
+<!--LOOP_VISTAS-->
+                <div class="form-group mar-top-bot20">
+                    <label for="_seo_title_%%_mv%%">_lang_get_message('global_alert_title')_ %%_mv%% <span class="fas fa-question-circle" title="_lang_get_message('tax_admin_seccion_seo_title_desc')_"></span>
+                    </label>
+                    <input type="text" id="_seo_title_%%_mv%%" name="seo_title_%%_mv%%" class="form-control input-sm noradius" placeholder="_lang_get_message('global_alert_title')_" value="__seo_title_%%_mv%%__">
+                    <p class="txtnextgray"><span id="tax_seo_title_charcount" class="tax_counter">0</span> _lang_get_message('tax_admin_seccion_characters')_</p>
+                </div>
+                <div class="form-group mar-top-bot20">
+                    <label for="_seo_description_%%_mv%%">_lang_get_message('global_description')_ %%_mv%% <span class="fas fa-question-circle" title="_lang_get_message('tax_admin_seccion_seo_description_desc')_"></label>
+                    <textarea id="_seo_description_%%_mv%%" name="seo_description_%%_mv%%" class="form-control input-sm noradius" placeholder="_lang_get_message('global_description')_" >__seo_description_%%_mv%%__</textarea>
+                    <p class="txtnextgray"><span id="tax_seo_description_charcount" class="tax_counter">0</span> _lang_get_message('tax_admin_seccion_characters')_</p>
+                </div>
+<!--/LOOP_VISTAS-->
+<!--/SEO_MV-->
+                <div class="form-group mar-top-bot20">
+                    <label for="_seo_robots">_lang_get_message('tax_admin_seccion_config_robots')_ <span class="fas fa-question-circle" title="_lang_get_message('tax_admin_seccion_config_robots_desc')_"></span>
+                    </label>
+                    <select name="_seo_robots" id="_seo_robots" class="form-control" style="width:40%;" placeholder="_lang_get_message('tax_admin_seccion_config_robots')_">
+                        <option value="index,follow,noodp,noydir" selected="selected">_lang_get_message('tax_admin_seccion_index')_</option>
+                        <option value="noindex,nofollow">_lang_get_message('tax_admin_seccion_noindex')_</option>
+                    </select>
+                </div>
+                <div class="form-group mar-top-bot20">
+                    <label for="_seo_fotofija">_lang_get_message('tax_admin_seccion_image_path')_ <span class="fas fa-question-circle" title="_lang_get_message('tax_admin_seccion_image_path_desc')_"></span>
+                    </label>
+                    <input type="text" name="_seo_fotofija" id="_seo_fotofija" value="__seo_fotofija__" class="form-control input-sm noradius">
+                    <p class="txtnextgray">_lang_get_message('tax_admin_seccion_image_path_prompt')_ <span class="fas fa-link"></span> _lang_get_message('tax_admin_seccion_path_prompt2')_ <a href="/cgi-cpn/dam/prontus_dam_search.cgi?_prontus_id=%%_prontus_id%%" target="_blank">_lang_get_message('tax_admin_seccion_multimedia_library')_</a>.</p>
+                </div>
+                <div class="form-group mar-top-bot20">
+                    <label for="_seo_multimedia_video">_lang_get_message('tax_admin_seccion_video_path')_ <span class="fas fa-question-circle" title="_lang_get_message('tax_admin_seccion_video_path_desc')_"></span>
+                    </label>
+                    <input type="text" name="_seo_multimedia_video" id="_seo_multimedia_video" class="form-control input-sm noradius" required>
+                    <p class="txtnextgray">_lang_get_message('tax_admin_seccion_video_path_prompt')_ <span class="fas fa-link"></span> _lang_get_message('tax_admin_seccion_path_prompt2')_ <a href="/cgi-cpn/dam/prontus_dam_search.cgi?_prontus_id=%%_prontus_id%%" target="_blank">_lang_get_message('tax_admin_seccion_multimedia_library')_</a>.</p>
+                </div>
+                <div class="form-group mar-top-bot20">
+                    <label for="_seo_multimedia_audio">_lang_get_message('tax_admin_seccion_audio_path')_ <span class="fas fa-question-circle" title="_lang_get_message('tax_admin_seccion_audio_path_desc')_"></span>
+                    </label>
+                    <input type="text" name="_seo_multimedia_audio" id="_seo_multimedia_audio" class="form-control input-sm noradius" required>
+                    <p class="txtnextgray">_lang_get_message('tax_admin_seccion_audio_path_prompt')_ <span class="fas fa-link"></span> _lang_get_message('tax_admin_seccion_path_prompt2')_ <a href="/cgi-cpn/dam/prontus_dam_search.cgi?_prontus_id=%%_prontus_id%%" target="_blank">_lang_get_message('tax_admin_seccion_multimedia_library')_</a>.</p>
+                </div>
+            </form>
+        </div>
+        <div class="noborder modal-footer">
+            <div class="pull-right">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn mar-lef-rig2" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                <button type="button" id="modal_seo_save" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn margin-right-5 mar-lef-rig2">_lang_get_message('global_save')_</button>
+            </div>
+        </div>
+    </script>
+        %%macro(common/footer_prontus.html)%%
+    </body>
+</html>

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('urlf5_admin_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/validator.min.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/UrlF5.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/UrlAdmin.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- navbar -->
+    %%macro(common/navbar.html)%%
+    <!-- /navbar -->
+    <!-- container-fluid -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 artic-search">
+                <div class="row rowfix">
+                    <div class="col-xs-24 col-sm-8">
+                        <h3 class="pull-left">_lang_get_message('sidebar_admin_manage_urls')_</h3>
+                    </div>
+                    <div class="col-xs-24 col-sm-16">
+                        <div class="row">
+                            <div class="col-xs-24">
+                                <a class="noradius bbordergray2"  href="/cgi-cpn/prontus_admin_conf_port.cgi?_prontus_id=%%_prontus_id%%">
+                                    <i class="pt12 fas fa-cog txtnextgray inblock w25px" aria-hidden="true"></i>
+                                    <span class="txtnextgray2 pt10">_lang_get_message('urlf5_admin_configure_urls')_</span>
+                                </a>
+                            </div>
+                            <div class="col-xs-24">
+                                <a class="noradius bbordergray2"  href="/cgi-cpn/prontus_tax_admin.cgi?_prontus_id=%%_prontus_id%%&amp;_entidad=seccion">
+                                    <i class="pt12 fas fa-cog txtnextgray inblock w25px" aria-hidden="true"></i>
+                                    <span class="txtnextgray2 pt10">_lang_get_message('urlf5_admin_configure_urls_tax')_</span>
+                                </a>
+                            </div>
+                            <div class="col-xs-24">
+                                <a class="noradius bbordergray2"  href="/cgi-cpn/prontus_tags_admin.cgi?_prontus_id=%%_prontus_id%%">
+                                    <i class="pt12 fas fa-cog txtnextgray inblock w25px" aria-hidden="true"></i>
+                                    <span class="txtnextgray2 pt10">_lang_get_message('urlf5_admin_configure_urls_tag')_</span>
+                                </a>
+                            </div>
+                            <div class="col-xs-24">
+                                <a class="noradius bbordergray2"  href="/cgi-cpn/prontus_art_list.cgi?_prontus_id=%%_prontus_id%%">
+                                    <i class="pt12 fas fa-cog txtnextgray inblock w25px" aria-hidden="true"></i>
+                                    <span class="txtnextgray2 pt10">_lang_get_message('urlf5_admin_configure_urls_article')_</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row pad-bot5 bbordergray2"></div>
+                <div class="row rowfix pad-top-bot10">
+                    <div class="col-xs-24 col-sm-12 col-md-6">
+                        <div class="input-group">
+                            <input type="text" class="form-control input-sm noradius h35px pad-top0 pad-bot5 pad-lef-rig5"
+                                placeholder="_lang_get_message('urlf5_admin_ph_search_url')_" id="input-search">
+                             <span class="input-group-btn pad-lef-rig2">
+                                <button class="pointer mar-rig2 postop0 iblock mar-lef-rig0 w35px h35px noborder cen nextgray2 int-nextgray2 circleradius pad-top3 pad-bot4 btn button-search"
+                                    title="_lang_get_message('urlf5_admin_label_search_url')_">
+                                    <span class="iblock mid pt9 fas fa-search"></span>
+                                </button>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-xs-12 col-sm-6 col-md-4">
+                        <select id="type-url" class="noradius form-control input-sm noradius">
+                            <option value="all">_lang_get_message('urlf5_admin_opt_all')_</option>
+                            <option value="artic">_lang_get_message('urlf5_admin_opt_art')_</option>
+                            <option value="tax">_lang_get_message('urlf5_admin_opt_tax')_</option>
+                            <option value="tag">_lang_get_message('urlf5_admin_opt_tag')_</option>
+                            <option value="port">_lang_get_message('urlf5_admin_opt_port')_</option>
+                            <option value="list">_lang_get_message('urlf5_admin_opt_list')_</option>
+                            <option value="redirect">_lang_get_message('urlf5_admin_opt_redirect')_</option>
+                        </select>
+                    </div>
+                    <div class="col-xs-12 col-sm-6 col-md-3">
+                        <div class="order-by form-inline input-group">
+                            <span class="input-group-addon">
+                                <span class="fas fa-sort txtnextgray2" title="_lang_get_message('urlf5_admin_sort_articles')_"></span>
+                            </span>
+                            <select id="order-by" class="form-control input-sm noradius">
+                                <option value="u" selected>_lang_get_message('global_col_url')_</option>
+                                <option value="d">_lang_get_message('urlf5_admin_opt_destination')_</option>
+                                <option value="t">_lang_get_message('urlf5_admin_opt_type')_</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-xs-12 col-sm-12 col-md-7">
+                        <button class="hovwhite radius15 pull-left noborder txtnextwhite mar-top2 pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen  margin-right-5" id="new-redirect-urlf5">
+                            <span class="glyphicon glyphicon-plus"> </span>
+                            <span>_lang_get_message('urlf5_admin_label_add_url')_</span>
+                        </button>
+                        <button class="mar-lef5 pull-left txtnextwhite hovwhite mar-top2 radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" id="importar-uls">
+                            <span class="glyphicon glyphicon-import"></span> _lang_get_message('urlf5_admin_label_load_urls')_
+                        </button>
+                    </div>
+
+                    <div class="col-xs-24 col-sm-12 col-md-4">
+                        <!-- PAGINACION -->
+                        <nav aria-label="...">
+                            <ul class="pager pull-right">
+                                <li class="previous list_next">
+                                    <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_label_next')_">
+                                        <span aria-hidden="true" class="glyphicon glyphicon-forward"></span>
+                                    </a>
+                                </li>
+                                <li class="last previous list_last">
+                                    <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_label_last')_">
+                                        <span aria-hidden="true" class="glyphicon glyphicon-fast-forward"></span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <ul class="pager pull-right">
+                                <li class="first previous list_first">
+                                    <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_label_first')_">
+                                        <span aria-hidden="true" class="glyphicon glyphicon-fast-backward"></span>
+                                    </a>
+                                </li>
+                                <li class="previous list_prev">
+                                    <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_label_prev')_">
+                                        <span aria-hidden="true" class="glyphicon glyphicon-backward"></span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <div class="info-pagination"></div>
+                        </nav>
+                    </div>
+                    <div class="pad-lef-rig0 bordergray2 shadow panel panel-primary panel-port-areas noradius noborder col-xs-24">
+                        <ul class="list-group list-header pad-top-bot10 pad-lef-rig0 txtnextgray3 noradius noborder nextgray2 mar-bot0">
+                            <li class="nobg noradius noborder list-group-item active">
+                                <div class="row txtnextgray2">
+                                    <div class="col-xs-7">_lang_get_message('global_col_url')_</div>
+                                    <div class="col-xs-7">_lang_get_message('urlf5_admin_opt_destination')_</div>
+                                    <div class="col-xs-5">_lang_get_message('urlf5_admin_opt_type')_</div>
+                                    <div class="col-xs-5">_lang_get_message('global_actions')_</div>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="noborder noradius list-group" id="url-list"></ul>
+                    </div>
+                    <nav aria-label="...">
+                        <ul class="pager pull-right">
+                            <li class="first previous list_first">
+                                <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_label_first')_">
+                                    <span aria-hidden="true" class="glyphicon glyphicon-fast-backward"></span>
+                                </a>
+                            </li>
+                            <li class="previous list_prev">
+                                <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_label_prev')_">
+                                    <span aria-hidden="true" class="glyphicon glyphicon-backward"></span>
+                                </a>
+                            </li>
+                            <li class="previous list_next">
+                                <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_label_next')_">
+                                    <span aria-hidden="true" class="glyphicon glyphicon-forward"></span>
+                                </a>
+                            </li>
+                            <li class="last previous list_last">
+                                <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_label_last')_">
+                                    <span aria-hidden="true" class="glyphicon glyphicon-fast-forward"></span>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="info-pagination"></div>
+                    </nav>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+
+            </div>
+            <!-- /contenido .admin-port -->
+        </div>
+        <!-- /.row -->
+    </div>
+    <!-- /container-fluid -->
+
+    <!-- templates -->
+    <script id="tpl_list" type="text/template">
+    <li class="listhover bbordergray2 noradius pad-top-bot10 list-group-item">
+        <div class="row" id="{{id}}">
+            <div class="col-xs-6 over-hidden-x"><a href="{{url}}" title="{{url}}" target="_blank" rel="noopener noreferrer">{{url}}</a></div>
+            <div class="col-xs-6 over-hidden-x"><a href="{{file}}" title="{{file}}" target="_blank" rel="noopener noreferrer">{{file}}</a></div>
+            <div class="col-xs-6"><span>{{tipo}}</span></div>
+            <div class="col-xs-6">
+                <!--ARTIC--><a href="/cgi-cpn/prontus_art_ficha.cgi?_ts={{subtypeid}}&amp;_prontus_id=%%_prontus_id%%" class="btn btn-default btn-xs pad-top3 h30px w30px" target="_blank" rel="noopener noreferrer"><span class="glyphicon glyphicon-pencil"></span></a><!--/ARTIC-->
+                <!--TAX--><button type="button" class="show-f5-tax btn btn-default btn-xs pad-top3 h30px w30px" role="button" data-tipo="{{subtype}}" data-elid="{{subtypeid}}"><span class="glyphicon glyphicon-pencil"></span></button><!--/TAX-->
+                <!--TAG--><button type="button" class="show-f5-tag btn btn-default btn-xs pad-top3 h30px w30px" role="button" data-tipo="{{subtype}}" data-elid="{{subtypeid}}"><span class="glyphicon glyphicon-pencil"></span></button><!--/TAG-->
+                <!--OTHER--><button type="button" class="show-f5-url btn btn-default btn-xs pad-top3 h30px w30px" role="button" data-type="{{type}}" data-id="{{id}}" data-file="{{file}}" data-url="{{url}}" data-subtype="{{subtype}}" data-subtype-id="{{subtypeid}}">
+                    <span class="glyphicon glyphicon-pencil"></span>
+                </button><!--/OTHER-->
+                <!--REDIR-->
+                <button type="button" class="btn btn-default btn-xs pad-top3 h30px w30px urlf5-borrar" role="button" data-urlf5-type="{{type}}" data-id="{{id}}" data-urlf5-file="{{file}}" data-urlf5-subtype="{{subtype}}" data-urlf5-subtype-id="{{subtypeid}}" data-input-id="url-redir-{{id}}">
+                    <input type="hidden" id="url-redir-{{id}}" value="{{url}}">
+                    <span class="glyphicon glyphicon glyphicon-trash"></span>
+                </button>
+                <!--/REDIR-->
+            </div>
+        </div>
+    </li>
+    </script>
+
+    <div class="modal fade" id="modal_f5" tabindex="-1" role="dialog" aria-labelledby="modal_f5Label" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content" id="modal_f5_content">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal_edit_url" tabindex="-1" role="dialog" aria-labelledby="titulo-modal-edit-url" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2">
+                <div class="modal-header w100 noborder">
+                    <button type="button" class="txtnextgray2 pt30 close" data-dismiss="modal" aria-label="Close">
+                        <span class="txtnextgray2 pt30" aria-hidden="true">&times;</span>
+                    </button>
+                    <h4 class="iblock modal-title" id="titulo-modal-edit-url">_lang_get_message('urlf5_admin_configure_url')_</h4>
+                </div>
+                <div class="modal-body nextwhite nopadding">
+                    <div class="row pad-top-bot10 pad-lef-rig0 txtnextgray2 nextgray2 mar-bot0">
+                        <div class="col-xs-9"><span class="mar-lef5">_lang_get_message('urlf5_admin_opt_destination')_</span></div>
+                        <div class="col-xs-10"><span class="mar-lef5">_lang_get_message('global_col_url')_</span></div>
+                        <div class="col-xs-2 nopadding"><span>_lang_get_message('urlf5_admin_opt_destination')_</span></div>
+                    </div>
+                    <div class="row noradius pad-top10 pad-bot20 list-group-item">
+                        <div class="col-xs-9 mar-top5"><span class="word-break-all" id="file-path"></span></div>
+                        <div class="col-xs-10">
+                            <input type="hidden" id="_last_url" value="">
+                            <input type="text" class="form-control urlf5-input" id="urlf5-input">
+                            <div class="urlf5-input-help mar-top5"></div>
+                        </div>
+                        <div class="col-xs-5 nopadding">
+                            <select id="url-sub-type" class="form-control input-sm h34px w65px pull-left">
+                            </select>
+                            <div class="mar-lef5 mar-top5 pull-left w80px">
+                                <button class="btn btn-default btn-xs urlf5-guardar" title="_lang_get_message('global_save')_"><span class="glyphicon glyphicon-floppy-disk"></span></button>
+                                <button class="btn btn-default btn-xs urlf5-borrar" title="_lang_get_message('global_delete')_"><span class="glyphicon glyphicon-trash"></span></button>
+                                <button class="btn btn-default btn-xs urlf5-open" title="_lang_get_message('global_open_url')_"><span class="glyphicon glyphicon-new-window"></span></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer noborder">
+                    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  pull-right margin-right-5" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal_new_url" tabindex="-1" role="dialog" aria-labelledby="titulo-modal-new-url" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2">
+                <div class="modal-header w100 noborder">
+                    <button type="button" class="txtnextgray2 pt30 close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_">
+                        <span class="txtnextgray2 pt30" aria-hidden="true">&times;</span>
+                    </button>
+                    <h4 class="iblock modal-title" id="titulo-modal-new-url">_lang_get_message('urlf5_admin_label_new_url')_</h4>
+                </div>
+                <div class="modal-body nextwhite nopadding">
+                    <div class="row pad-top-bot10 pad-lef-rig0 txtnextgray2 nextgray2 mar-bot0">
+                        <div class="col-xs-10"><span class="mar-lef5">_lang_get_message('urlf5_admin_opt_destination')_</span></div>
+                        <div class="col-xs-10"><span class="mar-lef5">_lang_get_message('global_col_url')_</span></div>
+                        <div class="col-xs-2 nopadding"><span class="mar-lef5">_lang_get_message('urlf5_admin_opt_type')_</span></div>
+                    </div>
+                    <div class="row noradius pad-top10 pad-bot20 list-group-item">
+                        <div class="col-xs-10">
+                            <input type="text" class="form-control" id="new-path-urlf5" value="">
+                        </div>
+                        <div class="col-xs-10">
+                            <input type="text" class="form-control urlf5-input" id="new-urlf5" data-urlf5-type="redirect">
+                            <div class="urlf5-input-help mar-top5"></div>
+                        </div>
+                        <div class="col-xs-2 nopadding">
+                            <select id="new-url-sub-type" class="form-control input-sm h34px w65px pull-left">
+                                <option value="200">200</option>
+                                <option value="301"selected="selected">301</option>
+                                <option value="302">302</option>
+                            </select>
+                        </div>
+                        <div class="col-xs-2 nopadding">
+                            <button class="btn btn-default btn-xs urlf5-guardar h30px w30px" title="_lang_get_message('global_save')_"><span class="glyphicon glyphicon-floppy-disk"></span></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer noborder">
+                    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  pull-right margin-right-5" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal_urlf5_import" tabindex="-1" role="dialog" aria-labelledby="titulo-modal-import-url" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="w100 noborder modal-header">
+                    <h4 class="modal-title" id="titulo-modal-import-url">_lang_get_message('urlf5_admin_load_csv')_</h4>
+                </div>
+                <div class="modal-body col-xs-24">
+                    <div class="wrapper">
+                        <div class="row">
+                            <div class="col-xs-24">
+                                <form name="form1" id="form1" enctype="multipart/form-data">
+                                    <input type="hidden" name="prontus_id" id="prontus_id" value="%%_prontus_id%%" />
+                                    <div class="row">
+                                        <div class="msg-error hide-element">
+                                            <div class="col-xs-16 col-xs-offset-4 text-center alert alert-danger">
+                                                <p></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="alert">
+                                            <div class="form-group">
+                                                <label for="FILE1" >_lang_get_message('global_select_file_import')_</label>
+                                                <input type="file" class="pad-lef-rig5 pad-top-bot5 filestyle" name="FILE1" id="FILE1" accept=".csv" required>
+                                            </div>
+                                            <div class="checkbox">
+                                                <label class="control-label">
+                                                    <input type="checkbox" id="overwrite" name="overwrite" value="1" > _lang_get_message('urlf5_admin_overwrite_urls')_</label>
+                                            </div>
+                                            <div class="row txtnextgray2 padding-left-20">
+                                                <p>
+                                                    <strong>_lang_get_message('global_file_format')_</strong>
+                                                    <ul class="margin-right-15">
+                                                        <li>_lang_get_message('urlf5_admin_comma_separated_csv')_</li>
+                                                        <li><code>_lang_get_message('urlf5_admin_comma_separated_csv_example')_</code></li>
+                                                        <ul>
+                                                            <li>_lang_get_message('urlf5_admin_destination_desc')_</li>
+                                                            <li>_lang_get_message('urlf5_admin_url_desc')_</li>
+                                                            <li>_lang_get_message('urlf5_admin_code_desc')_</li>
+                                                        </ul>
+                                                    </ul>
+                                                    _lang_get_message('urlf5_admin_url_note')_
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="noborder modal-footer">
+                    <button type="button" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                    <button type="submit" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm" form="form1"><span>_lang_get_message('global_load')_</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    %%macro(common/loading.html)%%
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

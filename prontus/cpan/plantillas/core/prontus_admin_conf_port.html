@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_port_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/css/bootstrap-multiselect.css?ver=%%_prontus_version_corta%%">
+    <script src="/prontus/cpan/js-local/bootstrap/bootstrap-multiselect.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/EventosPort.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/UrlF5.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_port_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-PORT" id="frmCFG-PORT" method="post">
+                                    <input type="hidden" name="_cfg" value="port">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <input type="hidden" name="PORT_PLTS" value="">
+                                    <input type="hidden" name="PORT_PLTS_FRIENDLY" value="">
+                                    <input type="hidden" name="BASE_PORTS" value="">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ADMIN_PORT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_port_admin_port')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="form-group">
+                                                        <input type="radio" name="ADMIN_PORT" id="ADMIN_PORT_SI" value="SI" %%admin_port_si%%>
+                                                        <label class="pad-lef-rig10" for="ADMIN_PORT_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="ADMIN_PORT" id="ADMIN_PORT_NO" value="NO" %%admin_port_no%%>
+                                                        <label class="pad-lef-rig10" for="ADMIN_PORT_NO">_lang_get_message('global_radio_disable')_</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PUBLIC_PORT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_port_public_port')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="form-group">
+                                                        <input type="radio" name="PUBLIC_PORT" id="PUBLIC_PORT_SI" value="SI" %%public_port_si%%>
+                                                        <label class="pad-lef-rig10" for="PUBLIC_PORT_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="PUBLIC_PORT" id="PUBLIC_PORT_NO" value="NO" %%public_port_no%%>
+                                                        <label class="pad-lef-rig10" for="PUBLIC_PORT_NO">_lang_get_message('global_radio_disable')_</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PORT_INI_SELECTED</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_port_port_ini_selected')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <select class="h30px noradius pad-top-bot4 form-control pt9  shadownone " name="PORT_INI_SELECTED">
+                                                        <option value="">- _lang_get_message('global_select_first_option')_ -</option>
+                                                        <!--LOOP_PORTADAS-->
+                                                        <option value="%%value%%" %%selected%%>%%name%%</option>
+                                                        <!--/LOOP_PORTADAS-->
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PORT_HOME</h5>
+                                                    <span class="help-block">_lang_get_interpolated_message('conf_admin_port_port_home','%%_prontus_id%%')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <select class="h30px noradius pad-top-bot4 form-control pt9  shadownone " name="PORT_HOME">
+                                                        <option value="">- _lang_get_message('global_select_first_option')_ -</option>
+                                                        <!--LOOP_PORTADAS_PORT_HOME-->
+                                                        <option value="%%value%%" %%selected%%>%%name%%</option>
+                                                        <!--/LOOP_PORTADAS_PORT_HOME-->
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>MULTI_EDICION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_port_multi_edicion')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input class="toggle_multi_ed" type="radio" name="MULTI_EDICION" id="MULTIEDICION_SI" value="SI" %%multiedicion_si%%>
+                                                    <label class="pad-lef-rig10" for="MULTIEDICION_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input class="toggle_multi_ed" type="radio" name="MULTI_EDICION" id="MULTIEDICION_NO" value="NO" %%multiedicion_no%%>
+                                                    <label class="pad-lef-rig10" for="MULTIEDICION_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PORT_AREA_MAX_ARTICS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_port_port_area_max_artics')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" class="form-control" name="PORT_AREA_MAX_ARTICS" value="%%port_area_max_artics%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>EDICBASE_INI_SELECTED</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_port_edicbase_ini_selected')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="EDICBASE_INI_SELECTED" id="EDICBASE_INI_SELECTED_SI" value="SI" %%edicbase_ini_selected_si%%>
+                                                    <label class="pad-lef-rig10" for="EDICBASE_INI_SELECTED_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="EDICBASE_INI_SELECTED" id="EDICBASE_INI_SELECTED_NO" value="NO" %%edicbase_ini_selected_no%%>
+                                                    <label class="pad-lef-rig10" for="EDICBASE_INI_SELECTED_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+
+                                            <!--MULTIEDICION-->
+                                            <div class="row rowfix" id="tr_multiedicion">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>BASE_PORTS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_port_multi_base_ports')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-14">_lang_get_message('global_port_label')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-10">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <!--LOOP_BASE_PORTS-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                                    %%base_ports_name%%
+                                                                    <input class="h30px noradius pad-top-bot4 form-control pt9 shadownone INPUT_BASE_PORTS" value="%%base_ports_valor%%" type="hidden" id="baseport_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                                    <input class="pt9  shadownone  quitar_base_port" type="checkbox" name="quitar_base[]" value="%%base_ports_valor%%" data-num="%%num%%">
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_BASE_PORTS-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-8 col-md-10">_lang_get_message('conf_admin_port_multi_add_port_base')_</div>
+                                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                                    <select class="h30px noradius pad-top-bot4 form-control pt9 shadownone sel_multiples_plantillas" id="input_base_ports" multiple="multiple">
+                                                                        %%listado_baseports%%
+                                                                    </select>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!--/MULTIEDICION-->
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="pad-lef-rig0 col-xs-24 col-sm-24 col-md-24">
+                                                    <h6 class="pad-lef-rig10">PORT_PLTS</h5>
+                                                    <span class="pad-lef-rig10 help-block">_lang_get_message('conf_admin_port_port_plts')_</span>
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-10 col-md-10">_lang_get_message('global_port_label')_</div>
+                                                                <div class="col-xs-24 col-sm-10 col-md-10">_lang_get_message('global_col_templates')_</div>
+                                                                <div class="col-xs-24 col-sm-4 col-md-4">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10" id="listados_portadas">
+                                                            <!-- AGREGAR_NUEVA -->
+                                                            <div class="row rowfix mar-bot0 bbordergray2 pad-bot20" id="plt_new_port">
+                                                                <div class="col-xs-24 col-sm-10 col-md-10">
+                                                                    <h5>_lang_get_message('conf_admin_port_new_port')_</h5>
+                                                                    <select class="form-control pt9 shadownone add_port" name="portada_%%num_last_port%%" data-num-last-port="%%num_last_port%%">
+                                                                        <option value="">- _lang_get_message('global_select_first_option')_ -</option>
+                                                                        %%listado_portadas%%
+                                                                    </select>
+                                                                    <h5>_lang_get_message('conf_admin_port_descriptive_name')_</h5>
+                                                                    <input class="h30px noradius pad-top-bot4 form-control pt9 shadownone" type="text" name="nom_portada_%%num_last_port%%" maxlength="90">
+                                                                    <!--FRIENDLY_V5-->
+                                                                    <h5>URL</h5>
+                                                                    <div class="row">
+                                                                        <div class="col-xs-24">
+                                                                            <input class="h30px noradius pad-top-bot4 form-control pt9 shadownone urlf5-input" type="text" name="urlf5_port_url%%num_last_port%%" data-urlf5-type="port" maxlength="250">
+                                                                            <div class="urlf5-input-help"></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <!--/FRIENDLY_V5-->
+                                                                    <div class="botones pad-top-bot5">
+                                                                        <div class="boton-gris3 add_port">
+                                                                            <a title="_lang_get_message('global_button_add')_" class="btn btn-sm button-options hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 button_add_port" href="#">
+                                                                                <span>+ _lang_get_message('global_button_add_other')_</span>
+                                                                            </a>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-10 col-md-10">
+                                                                    <h5>_lang_get_message('global_parallels')_:</h5>
+                                                                    <select class="form-control pt9 shadownone  sel_multiples_plantillas" name="plt_paralelas_%%num_last_port%%" id="plt_paralelas_%%num_last_port%%" multiple="multiple">
+                                                                        %%listado_paralelas%%
+                                                                    </select>
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-4 col-md-4">
+                                                                </div>
+                                                            </div>
+                                                            <!--/AGREGAR_NUEVA -->
+                                                            <!--LOOP_PORT_PLTS-->
+                                                            <div class="pad-top-bot10 int-nextgray0 row rowfix">
+                                                                <div class="col-xs-24 col-sm-10 col-md-10">
+                                                                    <div>
+                                                                        <h5>_lang_get_message('global_file')_: <strong>%%portada%%</strong></h5>
+                                                                        <h5>_lang_get_message('conf_admin_port_descriptive_name')_</h5>
+                                                                        <input class="h30px noradius pad-top-bot4 form-control pt9 shadownone" type="text" name="nom_portada_%%num%%" value="%%portada_nom%%" maxlength="90">
+                                                                        <!--FRIENDLY_V5-->
+                                                                        <h5>URL</h5>
+                                                                        <div class="row">
+                                                                            <div class="col-xs-24 col-sm-19 col-md-19">
+                                                                                <input class="h30px noradius pad-top-bot4 form-control pt9 shadownone urlf5-input" type="text" id="urlf5_port_url%%num%%" name="urlf5_port_url%%num%%" value="%%urlf5_port_url%%" data-urlf5-type="port" data-urlf5-number="%%num%%" maxlength="250">
+                                                                                <input type="hidden" name="urlf5_port_old_url%%num%%" id="urlf5_port_old_url%%num%%" value="%%urlf5_port_url%%">
+                                                                                <input type="hidden" name="urlf5_port_old_url_file%%num%%" value="%%rel_port_path%%">
+                                                                                <input type="hidden" name="urlf5_port_remove%%num%%" id="urlf5_port_remove%%num%%" value="n">
+                                                                                <div class="urlf5-input-help"></div>
+                                                                            </div>
+                                                                            <div class="col-xs-24 col-sm-5 col-md-5">
+                                                                                <button class="btn btn-default btn-xs urlf5-guardar" title="_lang_get_message('global_save')_" data-input-id="urlf5_port_url%%num%%" data-urlf5-file="%%rel_port_path%%" data-urlf5-old-url="%%urlf5_port_url%%" data-urlf5-type="port" data-urlf5-subtype="port"><span class="glyphicon glyphicon-floppy-disk"></span></button>
+                                                                                <button class="btn btn-default btn-xs urlf5-borrar" title="_lang_get_message('global_label_delete')_" data-input-id="urlf5_port_url%%num%%" data-urlf5-file="%%rel_port_path%%" data-urlf5-type="port" data-urlf5-subtype="port"><span class="glyphicon glyphicon-trash"></span></button>
+                                                                                <button class="btn btn-default btn-xs urlf5-open" title="_lang_get_message('global_open_url')_" data-input-id="urlf5_port_url%%num%%" data-urlf5-file="%%rel_port_path%%"><span class="glyphicon glyphicon-new-window"></span></button>
+                                                                            </div>
+                                                                        </div>
+                                                                        <!--/FRIENDLY_V5-->
+                                                                    </div>
+                                                                    <input class="h30px noradius pad-top-bot4 form-control pt9 shadownone" type="hidden" name="portada_%%num%%" value="%%portada%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-10 col-md-10">
+                                                                    <label class="iblock w100 pad-top10 pad-bot20 mar-bot0" for="plt_paralelas_%%num%%">_lang_get_message('global_parallels')_:</label>
+
+                                                                    <select class="form-control pt9 shadownone sel_multiples_plantillas" name="plt_paralelas_%%num%%"  multiple="multiple" id="plt_paralelas_%%num%%">
+                                                                        %%paralelas%%
+                                                                    </select>
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-4 col-md-4">
+                                                                    <label class="iblock w100 pad-top10 pad-bot20 mar-bot0" for="plt_remove_%%num%%">
+                                                                        <input class="del_port" type="checkbox" name="quitar[]" value="%%portada%%" data-num-port="%%num%%" id="plt_remove_%%num%%">
+                                                                        _lang_get_message('global_checkbox_remove')_
+                                                                    </label>
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_PORT_PLTS-->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                       <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                       <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

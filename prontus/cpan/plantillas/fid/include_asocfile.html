@@ -1,0 +1,21 @@
+<div class="asocfile-container mar-bot15 noborder" id="asocfile-container-##id##" data-name="asocfile_##id##">
+    <div class="pull-left">
+        <div class="asocfile-label"><span class="glyphicon glyphicon-file"></span> ##label##</div>
+        <div class="asocfile-box">
+            <div class="asocfile-filename">%%asocfile_##id##%%</div>
+            <div class="asocfile-botones">
+                <button class="w40px h40px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 pad-top-bot7 int-nextgray2 nextgray2 btn btn-default hide-element" type="button" title="_lang_get_message('global_copy_url')_" disabled="disabled" data-namespace="asocfile" data-event="click" data-method="actions.copyUrlAsocFile"><i class="fa-solid fa-link"></i></button>
+                <button class="w40px h40px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 pad-top-bot7 int-nextgray2 nextgray2 btn btn-default" type="button" title="_lang_get_message('include_fid_download_file')_" disabled="disabled" data-namespace="asocfile" data-event="click" data-method="actions.downloadAsocFile"><span class="fas fa-download"></span></button>
+                <button class="w40px h40px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 pad-top-bot7 int-nextgray2 nextgray2 btn btn-default" type="button" title="_lang_get_message('include_fid_delete')_" disabled="disabled" data-namespace="asocfile" data-event="click" data-method="actions.deleteAsocFile"><span class="far fa-trash-alt"></span></button>
+                <button class="w40px h40px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 pad-top-bot7 int-nextgray2 nextgray2 btn btn-default selectAsocFile" type="button" title="_lang_get_message('include_fid_select_file')_"><span class="fas fa-upload"></span></button>
+            </div>
+        </div>
+    </div>
+    <!-- CUSTOM_HTML -->
+    <div class="asocfile-custom">
+    ##custom_html##
+    </div>
+    <!-- /CUSTOM_HTML -->
+    <!-- SIN ESTO SE BORRA DEL FID EL ARCHIVO ADJUNTO -->
+    <input type="file" name="asocfile_##id##" id="asocfile_##id##" class="hidden">
+</div>

@@ -1,0 +1,48 @@
+<script>
+    let vtxtCardsList = %%_vtxt_cards_pltlist%%;
+    if (!%%if_spellchecker_enabled%%) {
+        Fid.tinyConfig.toolbar2 = Fid.tinyConfig.toolbar2.replace('spellchecker','');
+        Fid.tinyConfig.plugins = Fid.tinyConfig.plugins.replace('spellchecker','');
+    }
+
+    if (Object.keys(vtxtCardsList).length == 0) {
+        Fid.tinyConfig.toolbar2 = Fid.tinyConfig.toolbar2.replace('prontus_cards','');
+        Fid.tinyConfig.plugins = Fid.tinyConfig.plugins.replace('prontus_cards','');
+    }
+
+    // configuracion base
+    let tinyVtxtConfig = Object.assign({}, Fid.tinyConfig);
+    // html o xthml, indica el formato de los tags del editor.
+    tinyVtxtConfig.element_format = '%%_formato_html_vtxt%%';
+
+    // clases para imagenes
+    tinyVtxtConfig.image_class_list = [{title: 'Ninguna', value: ''},{title: 'Imagen Responsiva', value: 'responsive-img'},{title: 'Imagen No Responsiva', value: 'no-responsive-img'},%%_custom_estilos_img%%];
+
+    // clases de tabla, celda, fila
+    tinyVtxtConfig.table_class_list = [{title: 'Ninguna', value: ''},%%_custom_estilos_table%%];
+    tinyVtxtConfig.table_row_class_list = [{title: 'Ninguna', value: ''},%%_custom_estilos_tr%%];
+    tinyVtxtConfig.table_cell_class_list = [{title: 'Ninguna', value: ''},%%_custom_estilos_td%%];
+
+    // Estilos del artículo
+    tinyVtxtConfig.style_formats = [
+        {title:"Estructura y Código", items: [
+            {title: 'Pre', block: 'pre'}, {title: 'Code', inline: 'code'}, {title: 'H2 - subtit1', block:'h2', classes:'subtit1'}, {title: 'H3 - subtit2', block:'h3', classes:'subtit2'}, {title: 'H4 - subtit3', block:'h4', classes:'subtit3'}
+        ]},
+        %%_custom_estilos%%
+    ];
+
+    // rutas a estilos del artículo
+    tinyVtxtConfig.content_css = "%%_path_css_artic%%";
+
+    tinyVtxtConfig.setup = function (ed) {
+        ed.settings.body_class = ed.id.substr(5);
+        if (ed.settings.body_class != 'CUERPO') {
+            ed.settings.body_class = ed.settings.body_class + ' CUERPO';
+        }
+        ed.on('Init', function (e) {
+            MediaManager.fotofija.methods.initDroppableVTXT(tinyVtxtConfig.selector);
+        });
+    };
+
+    tinyMCE.init(tinyVtxtConfig);
+</script>

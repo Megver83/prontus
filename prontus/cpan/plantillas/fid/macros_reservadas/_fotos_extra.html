@@ -1,0 +1,146 @@
+<!--MODAL_UPLOAD_IMG-->
+<div class="modal fade" tabindex="-1" role="dialog" id="modal_upload_img">
+    <div class="modal-dialog modal-xl" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="pad-lef-rig20 row">
+                    <button type="button" class="iblock h25 txtnextgray2 pt30 close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_"><span class="txtnextgray2 pt30" aria-hidden="true">&times;</span></button>
+                </div>
+            <div class="modal-header pad-lef-rig0 noborder">
+                <ul class="pad-lef-rig0 nav-pills" role="tablist">
+                    <li role="presentation" class="nodot active">
+                        <a class="txtnextgray2 int-txtnextgray2 nound radius5 borwhite txtnextwhite int-nextwhite pad-top-bot15 pad-lef-rig20 active" href="#upd_tab1" role="tab" data-toggle="tab" id="tab-subir-imagenes"><span class="fas fa-caret-square-down"></span> _lang_get_message('dam_upload_images')_</a>
+                    </li>
+                    <li role="presentation" class="nodot">
+                        <a class="txtnextgray2 int-txtnextgray2 nound radius5 borwhite txtnextwhite int-nextwhite pad-top-bot15 pad-lef-rig20" href="#upd_tab2" role="tab" data-toggle="tab" id="tab-carga-masiva"><span class="fas fa-caret-square-down"></span> _lang_get_message('dam_bulk_upload')_</a></li>
+                </ul>
+            </div>
+            <div class="tab-content">
+                <div role="tabpanel" class="tab-pane active" id="upd_tab1">
+                    <div class="modal-body nextwhite">
+                        <ul id="upload_img_zone" class="list-group">
+                            <li class="area-upload-fotos">
+                                <strong>_lang_get_message('dam_drag_here')_</strong>
+                                <button type="button" class="iblock pull-right radius15 noborder txtnextwhite pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm margin-right-5" id="upload_img_button_select"><span class="far fa-folder-open"></span> _lang_get_message('dam_or_search_local')_</button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer botones tbordernone">
+                        <div class="row">
+                            <div class="col-xs-24"></div>
+                        </div>
+                        <div class="row">
+                            <div class="col-xs-8">
+                                <div class="pull-left hide-element" id="upload_status_msg">
+                                    <div class="progress">
+                                        <div id="upload_progress_img" class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 0%;">
+                                        0%
+                                        </div>
+                                    </div>
+                                    <strong class="text-success"></strong>
+                                </div>
+                            </div>
+                            <div class="col-xs-16 pull-right">
+                                <button type="button" class="iblock pull-right hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm  margin-right-5" data-namespace="mediamanager" data-event="click" data-method="upload.actions.processQueue"><span class="fas fa-upload"></span> _lang_get_message('dam_upload_images')_</button>
+
+                                <button type="button" class="iblock pull-right hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn  btn-sm margin-right-5" data-namespace="mediamanager" data-event="click" data-method="upload.actions.clearQueue"><span class="fas fa-eraser"></span> _lang_get_message('dam_clear_selection')_</button>
+
+                                <button type="button" class="iblock pull-right hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn  btn-sm margin-right-5" data-namespace="mediamanager" data-event="click" data-method="upload.actions.closeModal"><span class="fas fa-times"></span> _lang_get_message('global_close')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div role="tabpanel" class="tab-pane" id="upd_tab2">
+                    <div class="modal-body nextwhite">
+                        <ul id="upload_zip_zone" class="list-group">
+                            <li class="nodot area-upload-fotos">
+                                <strong>_lang_get_message('dam_drag_file_here')_</strong>
+                                <button type="button" class="iblock pull-right hovwhite radius15 noborder txtnextwhite pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm margin-right-5" id="upload_zip_button_select"><span class="far fa-folder-open"></span> _lang_get_message('dam_or_search_local')_</button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer botones tbordernone">
+                        <div class="row asignar-fotos-galeria">
+                            <div class="col-xs-24">
+                                <div class="checkbox"><label><input type="checkbox" name="_asignar_galeria" id="_asignar_galeria" value="1"> _lang_get_message('dam_assign_images')_</label></div>
+                            </div>
+                        </div>
+                        <div class="row">
+                        <div class="col-xs-12">
+                            <div class="hide-element pull-left" id="upload_status_msg_zip">
+                                <div class="progress">
+                                    <div id="upload_progress_img_zip" class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 0%;">
+                                    0%
+                                    </div>
+                                </div>
+                                <strong class="text-success"></strong>
+                            </div>
+                        </div>
+                            <div class="col-xs-12">
+                                <button type="button" class="iblock pull-right hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm  margin-right-5" data-namespace="mediamanager" data-event="click" data-method="upload.actions.processQueueZip"><span class="fas fa-upload"></span> _lang_get_message('dam_upload_images')_</button>
+
+                                <button type="button" class="iblock pull-right hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn  btn-sm margin-right-5" data-namespace="mediamanager" data-event="click" data-method="upload.actions.closeModal"><span class="fas fa-times"></span> _lang_get_message('global_close')_ </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/MODAL_UPLOAD_IMG-->
+
+<!--MODAL_IMG_VIEWER-->
+<div class="modal fade" tabindex="-1" role="dialog" id="modal_img_viewer">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_"><span aria-hidden="true" class="pt30">&times;</span></button>
+                <h4 class="modal-title text-center over-hidden-x"></h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <img class="img_viewer" alt="imagen">
+            </div>
+        </div>
+    </div>
+</div>
+<!--/MODAL_IMG_VIEWER-->
+
+<script id="upload_queue_file" type="text/template">
+    <li class="noborder noradius list-group-item dz-preview dz-file-preview bbordergray2 mar-bot5">
+        <div class="row">
+            <div class="col-xs-3">
+                <div class="row-thumb"><img data-dz-thumbnail src="/prontus/cpan/imag/ph_60x60.png" width="60" height="60"><span class="glyphicon glyphicon-compressed hide-element"></span></div>
+            </div>
+            <div class="col-xs-8">
+                <span data-dz-name class="row-item"></span>
+            </div>
+            <div class="col-xs-2">
+                <span class="row-item" data-dz-size></span>
+            </div>
+            <div class="col-xs-9">
+                <div class="row-item fotofija-options hide-element">
+                    <select data-dz-fotofija class="noradius noborder nextgray0 form-control" multiple size="5">
+                        <option value="" disabled>_lang_get_message('dam_assign_to')_&hellip;</option>
+                        __options__
+                    </select>
+                </div>
+            </div>
+            <div class="col-xs-2 text-right">
+                <div class="row-item">
+                    <button type="button" class="mar-lef-rig0 w30px h30px noborder monlight hovgray circleradius int-txtnextwhite txtnextwhite pad-top-bot4  int-nextgray2 nextgray2 btn btn-xs" data-dz-remove><span class="fas fa-times"></span></button>
+                    <span class="glyphicon glyphicon-ok text-success hide-element" data-dz-itemok></span>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xs-24">
+                <div class="dz-progress"><span class="dz-upload" data-dz-uploadprogress></span></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xs-24">
+                <span class="text-danger" data-dz-errormessage></span>
+            </div>
+        </div>
+    </li>
+</script>

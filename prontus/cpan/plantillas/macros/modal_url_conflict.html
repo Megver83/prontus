@@ -1,0 +1,46 @@
+<div id="info_url_conflict" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="info_url_conflict_label">
+    <div class="modal-dialog" role="document">
+        <div class="nextgray pad-top-bot20 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="noborder modal-header">
+                <button type="button" class="pt30 close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="info_url_conflict_label">_lang_get_message('url_conflict_title')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <div class="box-auxi">
+                  <table id="artic_conflict" width="100%" border="0" class="tableform">
+                    <tr>
+                      <td class="nombre">_lang_get_message('global_timestamp')_:</td><td class="campo" id="url_art_ts"></td>
+                    </tr>
+                    <tr>
+                      <td class="nombre">_lang_get_message('global_identifier')_:</td><td class="campo" id="url_art_id"></td>
+                    </tr>
+                    <tr>
+                      <td class="nombre">_lang_get_message('global_title_case')_:</td><td class="campo" id="url_art_titu"></td>
+                    </tr>
+                    <tr>
+                      <td class="nombre">_lang_get_message('url_conflict_path_url')_:</td><td class="campo" id="url_art_slug"></td>
+                    </tr>
+                    <tr>
+                      <td class="nombre">_lang_get_message('global_edit')_</td>
+                      <td class="campo"><a type="button" class="mar-top-bot7 iblock noborder pt9 monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs" href="#" target="_blank" id="url_art_editar" >_lang_get_message('Click para editar el artículo en conflicto')_</a></td>
+                    </tr>
+                    <tr>
+                      <td class="nombre">_lang_get_message('url_conflict_path_art')_:</td><td class="campo" id="url_art_path"></td>
+                    </tr>
+                  </table>
+                  <table id="port_conflict" width="100%" border="0" cellpadding="3" cellspacing="3" class="tableform hide-element">
+                    <tr>
+                      <td class="nombre">_lang_get_message('global_col_type')_:</td><td class="campo" id="url_type"></td>
+                    </tr>
+                    <tr>
+                      <td class="nombre">_lang_get_message('global_col_url')_:</td><td class="campo" ><a href="#" id="url_path" target="_blank"></a></td>
+                    </tr>
+                    <tr>
+                      <td class="nombre">_lang_get_message('url_conflict_path_real')_:</td><td class="campo"><a href="#" id="url_file" target="_blank"></a></td>
+                    </tr>
+                  </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

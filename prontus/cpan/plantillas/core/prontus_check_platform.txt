@@ -1,0 +1,20 @@
+Prontus - Verificación de Software
+
+Software requerido por Prontus
+
+Sistema Operativo: %%sistema_operativo%%.
+Lenguaje Perl: %%perlv%% %%error_perl%%
+Descompresor unzip: %%unzip_status%%
+
+Módulos Perl requeridos por Prontus
+%%loop_modules%%%%module_info%%
+%%/loop_modules%%
+
+Soporte para transcodificación:
+%%results_check_xcoding%%
+%%error_ffmpeg%%
+Importante: Es posible que la transcodificación falle, aún cuando todos estos requisitos se cumplan.
+Para mayor información y ayuda frente a errores, visitar
+%%url_manual_desa%% ,
+sección "Instalación", sub-sección "Soporte para transcodificación"
+==== FIN ====

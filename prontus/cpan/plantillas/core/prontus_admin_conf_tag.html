@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_tag_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_tag_title_long')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-TAG" id="frmCFG-TAG" method="post">
+                                    <input type="hidden" name="_cfg" value="tag">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <input type="hidden" name="TAGPORT_ORDEN" value="">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TAGPORT_ORDEN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_tag_orden')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <label>_lang_get_message('global_sort_label')_</label>
+                                                    <select class="h30px noradius pad-top-bot4 form-control" name="TAGPORT_ORDEN_TIPO">
+                                                        <option value="PUBLICACION" %%tagport_orden_pub%%>_lang_get_message('global_open_publishing')_</option>
+                                                        <option value="TITULAR" %%tagport_orden_tit%%>%%_lang_get_message('global_title_case')%%</option>
+                                                        <option value="CREACION" %%tagport_orden_cre%%>_lang_get_message('global_creation')_</option>
+                                                    </select>
+                                                    <label>_lang_get_message('global_type_label')_</label>
+                                                    <select class="h30px noradius pad-top-bot4 form-control" name="TAGPORT_ORDEN_ORD">
+                                                        <option value="DESC" %%tagport_orden_desc%%>_lang_get_message('global_order_desc')_</option>
+                                                        <option value="ASC" %%tagport_orden_asc%%>_lang_get_message('global_order_asc')_</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TAGPORT_MAXARTICS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_tag_maxartics')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="TAGPORT_MAXARTICS" value="%%tagport_maxartics%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TAGPORT_ARTXPAG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_tag_artxpag')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="TAGPORT_ARTXPAG" value="%%tagport_artxpag%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- FIN CONTENIDO PRINCIPAL -->
+        </div>
+        <!-- /CONTENIDO .ADMIN-PORT -->
+    </div>
+    <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

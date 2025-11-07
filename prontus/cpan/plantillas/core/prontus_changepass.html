@@ -1,0 +1,71 @@
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-offset-5 col-sm-14 col-md-offset-8 col-md-8 col-lg-offset-9 col-lg-6">
+                <div class="text-center">
+                    <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="_lang_get_message('global_logo_prontuscms')_" title="_lang_get_message('global_prontuscms')_" >
+                </div>
+                <div class="panel bordergray2 shadow noradius bodysite">
+                    <div class="panel-heading nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius"><strong>_lang_get_message('changepass_set_passw')_</strong></div>
+                    <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                        <div>
+                            <form method="post" action="" enctype="multipart/form-data" name="FrmChangePass" id="FrmChangePass" autocomplete="new-password">
+                                <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                <input type="hidden" name="_usr" value="%%_prontus_user_name%%">
+                                <input type="hidden" name="_psw" value="%%_prontus_user_pass%%">
+                                <div class="box-login box-changepass">
+                                    <div class="alert alert-warning" role="alert">
+                                        <p><strong>_lang_get_message('global_estimated')_ %%_prontus_user_name%%:</strong></p>
+                                        _lang_get_message('changepass_firts_time')_
+                                    </div>
+                                    <div>
+                                        <div class="form-group">
+                                            <label for="_new_psw">_lang_get_message('global_new_password')_</label>
+                                            <div class="input-group">
+                                                <span class="input-group-addon">
+                                                    <i class="glyphicon glyphicon-lock" aria-hidden="true"></i>
+                                                </span>
+                                                <input type="password" id="_new_psw" name="_new_psw" class="form-control" maxlength="30" value="" autocomplete="new-password">
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="_new_psw_confirm">_lang_get_message('global_confirm_password')_</label>
+                                            <div class="input-group">
+                                                <span class="input-group-addon">
+                                                    <i class="glyphicon glyphicon-lock" aria-hidden="true"></i>
+                                                </span>
+                                                <input type="password" id="_new_psw_confirm" name="_new_psw_confirm" class="form-control" maxlength="30" value="" autocomplete="new-password">
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="_email">_lang_get_message('global_email')_</label>
+                                            <div class="input-group">
+                                                <span class="input-group-addon">
+                                                    <i class="glyphicon glyphicon-user" aria-hidden="true"></i>
+                                                </span>
+                                                <input type="text" id="_email" name="_email" class="form-control" maxlength="50" value="%%_prontus_user_email%%" autocomplete="new-password">
+                                            </div>
+                                        </div>
+                                        <div class="text-right">
+                                            <a onclick="ChangePass.enviar(); return false;" href="#" class="btn btn-primary">
+                                                <span class="glyphicon glyphicon-arrow-right" aria-hidden="true"></span> _lang_get_message('change_expired_pass_update')_
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div id="box-alert" class="alert alert-danger hide-element" role="alert">
+                                        <span class="glyphicon glyphicon-exclamation-sign" aria-hidden="true"></span>
+                                        <span class="sr-only">_lang_get_message('global_error_label')_:</span>
+                                        <span class="msg"></span>
+                                    </div>
+                                </div> <!-- BOX-LOGIN -->
+                            </form>
+                        </div>
+                    </div>
+                </div><!-- /.PANEL -->
+                <div id="box-alert" class="alert alert-danger hide-element" role="alert">
+                    <span class="glyphicon glyphicon-exclamation-sign" aria-hidden="true"></span>
+                    <span class="sr-only">_lang_get_message('global_error_label')_:</span>
+                    <span class="msg"></span>
+                </div>
+            </div>
+        </div>
+    </div><!-- /.CONTAINER-FLUID -->

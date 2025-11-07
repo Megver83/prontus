@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('art_list_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/ArticList.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 artic-search">
+                <div class="row">
+                    <div class="col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('art_list_title')_</h3>
+                    </div>
+                </div>
+                <div class="row pad-bot5 bbordergray2"></div>
+                <div class="row mar-top-bot20 search">
+                    <div class="col-xs-24">
+                        <div class="row">
+                            <div class="col-xs-23 col-md-9 pad-rig5">
+                                <div class="input-group">
+                                    <input type="text" class="form-control input-sm noradius h35px pad-top0 pad-bot5 pad-lef-rig5 input-search"
+                                        placeholder="_lang_get_message('art_list_search')_">
+                                    <span class="input-group-btn pad-lef-rig2">
+                                        <input type="hidden" name="input-visible" id="input-visible" value="">
+                                        <button class="pointer mar-rig2 postop0 iblock mar-lef-rig0 w35px h35px noborder cen nextgray2 int-nextgray2 circleradius pad-top3 pad-bot4 btn" name="button-search-visible" id="button-search-visible" title="_lang_get_message('port_admin_exclude_artics_without_view')_"><span class="iblock mid pt9 fas fa-eye"></span></button>
+                                    </span>
+                                    <span class="input-group-btn pad-lef-rig2">
+                                        <button class="pointer mar-rig2 postop0 iblock mar-lef-rig0 w35px h35px noborder cen nextgray2 int-nextgray2 circleradius pad-top3 pad-bot4 btn button-search"
+                                            title="_lang_get_message('port_admin_search_artics')_">
+                                            <span class="iblock mid pt9 fas fa-search"></span>
+                                        </button>
+                                        <button class="pointer mar-rig2 postop0 iblock mar-lef-rig0 w35px h35px noborder cen nextgray2 int-nextgray2 circleradius pad-top3 pad-bot4 btn button-refresh"
+                                            title="_lang_get_message('art_list_update')_">
+                                            <span class="iblock mid pt9 fas fa-sync"></span>
+                                        </button>
+                                        <button class="pointer mar-rig2 postop0 iblock mar-lef-rig0 w35px h35px noborder cen nextgray2 int-nextgray2 circleradius pad-top3 pad-bot4 btn"
+                                            data-toggle="modal" data-target="#modal_search" title="_lang_get_message('port_admin_adv_search_filter')_">
+                                            <span class="iblock mid pt9 fas fa-search-plus"></span>
+                                        </button>
+                                        <button class="pointer mar-rig2 postop0 iblock mar-lef-rig0 w35px h35px noborder cen nextgray2 int-nextgray2 circleradius pad-top3 pad-bot4 btn"
+                                            title="_lang_get_message('port_admin_search_view_favs')_" data-toggle="modal" data-target="#modal_favorite_search">
+                                            <span class="iblock mid pt9 fas fa-bookmark"></span>
+                                        </button>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="col-sm-12 col-md-4">
+                                <select name="filtro_fid" class="form-control input-sm noradius h35px pad-top0 pad-bot5 pad-lef-rig5">
+                                    <option value="">- _lang_get_message('art_list_type')_ -</option>
+                                    <!--LOOP_FIDS-->
+                                    <option value="%%value%%">%%name%%</option>
+                                    <!--/LOOP_FIDS-->
+                                </select>
+                            </div>
+                            <div class="col-sm-12 col-md-4">
+                                <select name="filtro_secc" class="form-control input-sm noradius h35px pad-top0 pad-bot5 pad-lef-rig5">
+                                    <option value="">- _lang_get_message('global_section')_ -</option>
+                                    <option value="SS">_lang_get_message('global_no_section')_</option>
+                                    <!--LOOP_SECCIONES-->
+                                    <option value="%%value%%">%%name%%</option>
+                                    <!--/LOOP_SECCIONES-->
+                                </select>
+                            </div>
+                            <div class="col-sm-12 col-md-4">
+                                <select name="filtro_estado" class="form-control input-sm noradius h35px pad-top0 pad-bot5 pad-lef-rig5">
+                                    <option value="">- _lang_get_message('global_status')_ -</option>
+                                    <option value="1">_lang_get_message('port_admin_published')_</option>
+                                    <option value="0">_lang_get_message('global_not_published')_</option>
+                                </select>
+                            </div>
+                            <div class="col-sm-12 col-md-3">
+                                <select name="filtro_mostrar" class="form-control input-sm noradius h35px pad-top0 pad-bot5 pad-lef-rig5">
+                                    <option value=""> _lang_get_message('global_show')_.. </option>
+                                    <option value="25" selected="selected">_lang_get_message('global_show')_ 25 _lang_get_message('global_articles_lw')_</option>
+                                    <option value="50">50 _lang_get_message('global_articles_lw')_</option>
+                                    <option value="100">100 _lang_get_message('global_articles_lw')_</option>
+                                    <option value="150">150 _lang_get_message('global_articles_lw')_</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mar-bot20">
+                    <div class="col-xs-12 col-sm-6 col-md-3 col-lg-3">
+                        <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" name="borrar-seleccion">
+                            <span class="fas fa-trash-alt"></span> _lang_get_message('art_list_delete_select')_
+                        </button>
+                    </div>
+                    <div class="col-xs-12 col-sm-11 col-md-16 col-lg-18">
+                        <!-- PAGINACION -->
+                        <nav aria-label="...">
+                            <ul class="pager pull-right">
+                                <li class="first previous" id="artic_list_first">
+                                    <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('port_admin_pagination_first')_">
+                                        <span aria-hidden="true" class="glyphicon glyphicon-fast-backward"></span>
+                                    </a>
+                                </li>
+                                <li class="previous" id="artic_list_prev">
+                                    <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('port_admin_pagination_prev')_">
+                                        <span aria-hidden="true" class="glyphicon glyphicon-backward"></span>
+                                    </a>
+                                </li>
+                                <li class="previous" id="artic_list_next">
+                                    <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('port_admin_pagination_next')_">
+                                        <span aria-hidden="true" class="glyphicon glyphicon-forward"></span>
+                                    </a>
+                                </li>
+                                <li class="last previous" id="artic_list_last">
+                                    <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2" href="#" title="_lang_get_message('global_pagination_last')_">
+                                        <span aria-hidden="true" class="glyphicon glyphicon-fast-forward"></span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <div class="info-pagination"></div>
+                        </nav>
+                    </div>
+                    <div class="col-xs-24 col-sm-7 col-md-5 col-lg-3">
+                        <div class="order-by form-group form-inline pull-right">
+                            <span class="fas fa-sort txtnextgray2 pad-rig10" title="_lang_get_message('port_admin_order_artics_by')_:"></span>
+                            <select name="articles-order-by" id="articles-order-by" class="form-control iblock wauto input-sm noradius">
+                                <option value="CD" selected>_lang_get_message('port_admin_order_creation_desc')_</option>
+                                <option value="CA">_lang_get_message('port_admin_order_creation_asc')_</option>
+                                <option value="PD">_lang_get_message('port_admin_order_pub_desc')_</option>
+                                <option value="PA">_lang_get_message('port_admin_order_pub_asc')_</option>
+                                <option value="TD">_lang_get_message('port_admin_order_headline_desc')_</option>
+                                <option value="TA">_lang_get_message('port_admin_order_headline_asc')_</option>
+                                <option value="SD">_lang_get_message('global_order_size_desc')_</option>
+                                <option value="SA">_lang_get_message('global_order_size_asc')_</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-24" id="alert-borrado"></div>
+                </div>
+                <!-- LISTADO DE ARTICULOS -->
+                <div class="pad-lef-rig0 bordergray2 shadow panel panel-primary panel-port-areas noradius noborder col-xs-24">
+                    <ul class="list-group list-header pad-top-bot10 pad-lef-rig0 txtnextgray3 noradius noborder nextgray2 mar-bot0">
+                        <li class="nobg noradius noborder list-group-item active">
+                            <div class="row txtnextgray2">
+                                <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 w35px""><span class="mar-lef5"></span></div>
+                                <div class="col-xs-19 col-sm-8 col-md-7 col-lg-7">_lang_get_message('global_art_title')_</div>
+                                <div class="col-xs-12 col-sm-3 col-md-2 col-lg-2">_lang_get_message('global_col_type')_</div>
+                                <div class="hidden-xs hidden-sm col-md-2 col-lg-2">_lang_get_message('global_size')_</div>
+                                <div class="col-xs-12 col-sm-4 col-md-3 col-lg-3">_lang_get_message('global_author')_</div>
+                                <div class="hidden-xs hidden-sm col-md-2 col-lg-2">_lang_get_message('global_section')_</div>
+                                <div class="col-xs-24 col-sm-2 col-md-2 col-lg-3">_lang_get_message('art_list_last_mod')_</div>
+                                <div class="col-xs-24 col-sm-6 col-md-5 col-lg-4"></div>
+                            </div>
+                        </li>
+                    </ul>
+                    <form name="artic-list-form">
+                        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                        <input type="hidden" name="_multiple" value="1">
+                        <div class="loading">
+                            <img src="/prontus/cpan/imag/loader/gears.svg" alt="_lang_get_message('port_admin_loading')_..." width="100">
+                        </div>
+                        <ul class="noborder noradius list-group" id="artic-list"></ul>
+                    </form>
+                </div>
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    <script id="tpl_artic_list" type="text/template">
+        <li class="listhover bbordergray2 noradius pad-top-bot10 list-group-item %%corrupto%% %%editable%%" data-ts="%%ts%%">
+            <div class="row-item">
+                <div class="row art-corrupto hide-element" >
+                    <div class="col-xs-1">
+                        <span class="glyphicon glyphicon-warning-sign"></span>
+                    </div>
+                    <div class="col-xs-1"></div>
+                    <div class="col-xs-20">_lang_get_message('global_article')_ %%ts%% _lang_get_message('port_admin_corrupt')_: %%corrupto_msg%%</div>
+                    <div class="col-xs-2">
+                        <div class="group-btns">
+                            <a href="%%edit_url%%" class="btn btn-default btn-xs btn-edit-artic %%open_newtab%%" title="_lang_get_message('port_admin_edit_article')_">
+                                <span class="glyphicon glyphicon-pencil"></span>
+                            </a>
+                            <button type="button" class="btn btn-default btn-xs btn-repair-artic" title="_lang_get_message('port_admin_repair_article')_">
+                                <span class="glyphicon glyphicon-wrench"></span>
+                            </button>
+                            <button type="button" class="btn btn-default btn-xs btn-remove-artic" title="_lang_get_message('port_admin_delete_article')_">
+                                <span class="far fa-trash-alt"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="row datos">
+                    <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 w35px">
+                        <input type="checkbox" class="noradius checkbox-inline check-borrar" name="borrar_%%ts%%" id="borrar_%%ts%%" value="%%ts%%" %%disabled%% title="%%title%%">
+                    </div>
+                    <div class="col-xs-19 col-sm-8 col-md-7 col-lg-7 over-hidden-x">
+                        <!--LINK--><a href="%%art_url%%" target="_blank" class="word-break-all">%%titulo%%</a><!--/LINK-->
+                        <!--NOLINK--><span class="word-break-all">%%titulo%%</span><!--/NOLINK-->
+                    </div>
+                    <div class="col-xs-12 col-sm-3 col-md-2 col-lg-2"><span class="word-break-all">%%fid%%</span></div>
+                    <div class="hidden-xs hidden-sm col-md-2 col-lg-2"><span title="%%disk_size%%%%s3%%%%s3_size%%%%/s3%%">%%total_size%%</span></div>
+                    <div class="col-xs-12 col-sm-4 col-md-3 col-lg-3"><span class="word-break-all">%%autor%%</span></div>
+                    <div class="hidden-xs hidden-sm col-md-2 col-lg-2"><span class="word-break-all">%%taxonomia%%</span></div>
+                    <div class="col-xs-24 col-sm-2 col-md-2 col-lg-3"><span class="word-break-all">%%ult_modif%%</span></div>
+                    <div class="col-xs-24 col-sm-6 col-md-5 col-lg-4">
+                        <div class="group-btns col-btns pull-right">
+                            <div class="pull-left">
+                                <span class="postop0 iblock mar-lef-rig0 pad-lef-rig0 w20px h25px noborder cen hovgray circleradius pad-top-bot4 pt10 icon-btn check-alta %%class_estado%%"
+                                data-toggle="tooltip" data-placement="top" title="%%title_estado%%">
+                                    <span class="txtnextgreen fas fa-%%class_estado_glyph%%"></span>
+                                </span>
+                                <span class="postop0 iblock w25px h25px noborder cen pad-top1 circleradius pad-bot4 btn btn-xs %%no_tiene_fotos%% curarrow"
+                            data-placement="top" data-toggle="tooltip" title="_lang_get_message('art_list_without_imag')_">
+                                    <span class="pt14 txtnextgray4 far fa-image"></span>
+                                </span>
+                            <span class="postop0 iblock w25px h25px noborder cen pad-top1 hovwhite circleradius pad-bot4 btn btn-xs %%tiene_fotos%% curarrow"
+                                data-placement="top" data-toggle="tooltip" title="_lang_get_message('art_list_with_imag')_">
+                                <span class="pt14 txtnextgreen far fa-image"></span>
+                            </span>
+                            <span class="postop0 iblock mar-lef-rig0 pad-lef-rig0 w20px h25px noborder cen circleradius pad-top3 pad-bot4 btn btn-xs %%tiene_portadas%%  curarrow"
+                                data-placement="top" data-toggle="tooltip" title="_lang_get_message('art_list_published_port')_: %%en_portadas%%">
+                                <span class="pt10 txtnextgreen fas fa-info"></span>
+                            </span>
+                            <span class="postop0 iblock mar-lef-rig0 pad-lef-rig0 w20px h25px noborder cen circleradius pad-top3 pad-bot4 btn btn-xs %%no_tiene_portadas%%  curarrow"
+                                data-placement="top" data-toggle="tooltip" title="_lang_get_message('art_list_not_published_port')_">
+                                <span class="pt10 txtnextgray4 fas fa-info"></span>
+                            </span>
+                            </div>
+                            <div class="pull-left">
+                            <a href="#" class="postop0 iblock mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius pad-top3 pad-bot4 btn btn-xs btn-quick-edit"
+                                title="_lang_get_message('art_list_quick_edit')_">
+                                <span class="int-txtnextwhite txtnextwhite fas fa-bolt"></span>
+                            </a>
+                            <button type="button" title="_lang_get_message('port_admin_delete_article')_" class="postop0 iblock mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius pad-top3 pad-bot4 btn btn-xs btn-remove-artic">
+                                <span class="int-txtnextwhite txtnextwhite far fa-trash-alt"></span>
+                            </button>
+                            <a href="%%edit_url%%" title="_lang_get_message('port_admin_edit_article')_" class="mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius int-txtnextwhite txtnextwhite pad-top3 pad-bot4 icon-btn btn-xs %%open_newtab%%">
+                                <span class="fas fa-pencil-alt"></span>
+                            </a>
+                            </div>
+                        </div>
+                        <div class="col-btns-fake">
+                            <div class="pull-left">
+                                <span class="postop0 iblock mar-lef-rig0 w25px h25px noborder cen hovgray circleradius pad-top-bot4 pt10 icon-btn %%class_estado%%"
+                                    title="%%title_estado%%">
+                                    <span class="txtnextgreen fas fa-%%class_estado_glyph%%"></span>
+                                </span>
+                                <span class="hidden-sm postop0 iblock w25px h25px noborder cen nextgray2 hovwhite circleradius pad-top3 pad-bot4 btn btn-xs %%no_tiene_fotos%%"
+                                    data-toggle="tooltip" data-placement="top" title="_lang_get_message('art_list_without_imag')_">
+                                    <span class="int-txtnextwhite txtnextwhite far fa-image"></span>
+                                </span>
+                                <a href="/cgi-cpn/dam/prontus_dam_search.cgi?_prontus_id=%%_prontus_id%%&amp;_ts=%%ts%%" target="_blank" class="hidden-sm postop0 iblock  w25px h25px noborder cen nextgreen hovwhite circleradius pad-top3 pad-bot4 btn btn-xs %%tiene_fotos%%"
+                                    data-toggle="tooltip" data-placement="top" title="_lang_get_message('art_list_with_imag')_">
+                                    <span class="int-txtnextwhite txtnextwhite far fa-image"></span>
+                                </a>
+                                <span class="hidden-sm postop0 iblock mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius pad-top3 pad-bot4 btn btn-xs %%tiene_portadas%%"
+                                    data-toggle="tooltip" data-placement="top" title="_lang_get_message('art_list_published_port')_: %%en_portadas%%">
+                                    <span class="int-txtnextwhite txtnextwhite fas fa-info"></span>
+                                </span>
+                                <span class="hidden-sm postop0 iblock mar-lef-rig0 w25px h25px noborder cen nextgray3 int-nextgray4 hovwhite circleradius pad-top3 pad-bot4 btn btn-xs %%no_tiene_portadas%% "
+                                    data-toggle="tooltip" data-placement="top" title="_lang_get_message('art_list_not_published_port')_">
+                                    <span class="int-txtnextwhite txtnextwhite fas fa-info"></span>
+                                </span>
+                            </div>
+                            <div class="pull-left">
+                                <span class="postop0 iblock mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius pad-top3 pad-bot4 btn btn-xs disabled"
+                                    title="_lang_get_message('port_admin_cant_edit_article')_">
+                                    <span class="int-txtnextwhite txtnextwhite fas fa-bolt"></span>
+                                </span>
+                                <span type="button" title="_lang_get_message('port_admin_cant_delete_article')_" class="postop0 iblock mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius pad-top3 pad-bot4 btn btn-xs disabled">
+                                    <span class="int-txtnextwhite txtnextwhite far fa-trash-alt"></span>
+                                </span>
+                                <span title="_lang_get_message('port_admin_cant_edit_article')_" class="mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius int-txtnextwhite txtnextwhite pad-top3 pad-bot4 icon-btn btn btn-xs disabled">
+                                    <span class="fas fa-pencil-alt"></span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="row-loading">
+                            <img src="/prontus/cpan/imag/loader/spin_warning.svg" alt="_lang_get_message('port_admin_loading')_..." height="22">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="quick-edit hide-element"></div>
+        </li>
+    </script>
+    <script id="tpl_artic_list_no_result" type="text/template">
+        <li class="list-group-item">
+            <div class="row">
+                <div class="col-xs-24 text-center">
+                    <strong>_lang_get_message('port_admin_no_results_found')_</strong>
+                </div>
+            </div>
+        </li>
+    </script>
+    <script id="tpl_filter" type="text/template">
+        <li class="">
+            <strong>%%filter_name%%</strong> [%%filter_value%%]</li>
+    </script>
+    <script id="tpl_favorite_search" type="text/template">
+        <div class="autoheight list-group-item pad-top-bot10 noradius noborder bbordergray2">
+            <a href="#" data-id="%%id%%" class="aplica-busqueda-fav">%%nombre%%</a>
+            <button class="mar-lef-rig5 w25px h25px noborder monlight  hovgray circleradius noborder int-txtnextwhite txtnextwhite pad-top-bot4  int-nextgray2 nextgray2 btn btn-xs  pull-right elimina-busqueda-fav" data-id="%%id%%" title="_lang_get_message('port_admin_delete_this_search')_">
+                <span class="glyphicon glyphicon-remove"></span>
+            </button>
+            <button class="mar-lef-rig5 w25px h25px noborder monlight  hovgray circleradius noborder int-txtnextwhite txtnextwhite pad-top-bot4  int-nextgray2 nextgray2 btn btn-xs  pull-right margin-right-5 aplica-busqueda-fav" data-id="%%id%%" title="_lang_get_message('port_admin_use_this_search')_">
+                <span class="glyphicon glyphicon-search"></span>
+            </button>
+        </div>
+    </script>
+    <script id="tpl_quick_edit" type="text/template">
+        <form name="quick-edit_form">
+            <input type="hidden" name="quick-edit_ts" value="">
+            <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+            <input type="hidden" name="friendly_urls_version" value="%%friendly_urls_version%%">
+            <div class="row">
+                <div class="col-xs-9">
+                    <div class="form-group">
+                        <label for="">_lang_get_message('global_title_case')_</label>
+                        <input type="text" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm quick-edit_titular" name="quick-edit_titular"
+                            value="%%titular%%">
+                    </div>
+                </div>
+                <div class="col-xs-4">
+                    <div class="form-group">
+                        <label for="">_lang_get_message('global_section')_</label>
+                        <select name="quick-edit_seccion1" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm">
+                            <option value="0">_lang_get_message('global_no_section')_</option>
+                            <!--LOOP_SECCIONES-->
+                            <option value="%%value%%">%%name%%</option>
+                            <!--/LOOP_SECCIONES-->
+                        </select>
+                    </div>
+                </div>
+                <div class="col-xs-4">
+                    <div class="form-group">
+                        <label for="">_lang_get_message('global_topic')_</label>
+                        <select name="quick-edit_tema1" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm"></select>
+                    </div>
+                </div>
+                <div class="col-xs-4">
+                    <div class="form-group">
+                        <label for="">_lang_get_message('global_subtopic')_</label>
+                        <select name="quick-edit_subtema1" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm"></select>
+                    </div>
+                </div>
+                <div class="col-xs-3">
+                    <div class="form-group">
+                        <label for="">_lang_get_message('global_open_publishing')_</label>
+                        <input type="text" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm datetimepicker" name="quick-edit_fechapub"
+                            readonly="readonly">
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="monlight col-xs-24 text-right">
+                    <div class="wauto pad-top10 pull-left">
+                        <span class="pointer nound pad-lef-rig10 iblock mar-lef-rig0 cen int-nextgray4 nextgray4 hovwhite radius10 noborder int-txtnextwhite txtnextwhite pad-top-bot0 icon-btn btn-xs clipboard" data-text="%%ts%%">_lang_get_message('port_admin_copy_timestamp')_</span>
+                        <!--LINK--><span class="pointer nound pad-lef-rig10 iblock mar-lef-rig0 cen int-nextgray4 nextgray4 hovwhite radius10 noborder int-txtnextwhite txtnextwhite pad-top-bot0 icon-btn btn-xs clipboard" data-text="%%art_url%%">_lang_get_message('global_copy_url')_</span><!--/LINK-->
+                    </div>
+                    <div class="radio-publicacion">
+                        <label class="radio-inline">
+                            <input type="checkbox" name="quick-edit_alta" class="pt0 noborder alta" value="1"> _lang_get_message('global_approval')_
+                        </label>
+                    </div>
+                    <button class="btn btn-sm mar-lef-rig5 hovgray radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn-quick-edit-fake hide-element"
+                        disabled="disabled">
+                        <span class="int-txtnextwhite txtnextwhite fas fa-sync-alt spinning"></span>
+                    </button>
+                    <button class="btn btn-sm mar-lef-rig5 hovgray radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen int-txtnextwhite txtnextwhite btn-quick-edit quick-edit-save-mode">
+                        <span class="int-txtnextwhite txtnextwhite fas fa-save "></span> _lang_get_message('global_save')_</button>
+                    <button class="btn btn-sm mar-lef-rig5 hovgray radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 int-txtnextwhite txtnextwhite btn-cancelar "
+                        type="button">
+                        <span class="int-txtnextwhite txtnextwhite fas fa-times"></span> _lang_get_message('global_cancel')_</button>
+                    <a href="" class="btn btn-sm mar-lef-rig5 hovgray radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 int-txtnextwhite txtnextwhite btn-quick-edit-normal">
+                        <span class="int-txtnextwhite txtnextwhite fas fa-pencil-alt"></span> _lang_get_message('art_list_full_edit')_</a>
+                </div>
+            </div>
+        </form>
+    </script>
+    %%macro(modal_url_conflict.html)%% %%macro(port_admin/modal_filtro.html)%% %%macro(port_admin/modal_favorite_search.html)%%
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

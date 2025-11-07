@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>_lang_get_message('calendar_admin_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script>
+        var anios_meses = %%anios_meses%%;
+    </script>
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/StatusRegenCalendar.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+
+<body class="full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- navbar -->
+    %%macro(common/navbar.html)%%
+    <!-- /navbar -->
+    <!-- container-fluid -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div
+                class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('calendar_admin_title')_</h3>
+                    </div>
+                </div>
+                <div class="row bbordergray2 pad-top-bot5"></div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="row pad-top-bot20 rowfix">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <div class="nextwhite pad-top-bot15 pad-lef-rig15 col-xs-24">
+                            <div class="pad-lef-rig0 col-xs-24">
+                                <div class="mensajes">
+                                    <div class="mar-top-bot15" role="group">
+                                        <button id="mostrar_log"
+                                        href="/%%_prontus_id%%/cpan/procs/prontus_update_calendar_log.html"
+                                        class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm"
+                                        title="_lang_get_message('global_open_last_log')_">
+                                            <span class="txtnextwhite fas fa-list-ul"></span> _lang_get_message('global_view_last_log')_
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="regen_avanzado">
+                                    <form name="regen_cal" id="regen_cal">
+                                        <div class="row">
+                                            <div class="col-xs-20">
+                                                <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                                                    <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2 menu-heading">
+                                                        <a class="panel-title collapsed" role="button" data-toggle="collapse" aria-expanded="false" data-target="#regen_panel" aria-controls="regen_panel">_lang_get_message('calendar_admin_regen_change_options')_ &nbsp;
+                                                            <span class="indicator glyphicon txtnextgray2 glyphicon-menu-down"></span>
+                        <span class="indicator glyphicon txtnextgray2 glyphicon-menu-right"></span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="panel-collapse collapse pad-top-bot10 pad-lef-rig10" id="regen_panel">
+                                                        <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                                            <div class="mar-top-bot10 alert alert-next-normal">
+                                                                <p>_lang_get_message('calendar_admin_regen_msg')_
+                                                                </p>
+                                                            </div>
+                                                            <h5 class="nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('calendar_admin_regen_table_type')_</h5>
+                                                            <div class="pad-lef-rig10 pad-top-bot10 ">
+                                                                <div class="row">
+                                                                    <div class="mar-top-bot5 col-xs-12">_lang_get_message('global_col_fid')_</div>
+                                                                    <div class="mar-top-bot5 pad-lef-rig0 col-xs-6">_lang_get_message('global_option_include')_</div>
+                                                                    <div class="mar-top-bot5 pad-lef-rig0 col-xs-6">_lang_get_message('global_option_exclude')_</div>
+                                                                </div>
+                                                                %%filas_tabla_radio_fids%%
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-20">
+                                                <div class="w100 hauto">
+                                                    <h5 class="nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('calendar_admin_regen_table_date')_</h5>
+                                                </div>
+                                                <div class="row daterange">
+                                                    <div class="col-xs-24 col-sm-10 col-md-10">
+                                                        <label for="anio">_lang_get_message('calendar_admin_regen_col_year')_</label>
+                                                        <select name="anio" id="anio" class="noradius form-control">
+                                                            <option value="">-- _lang_get_message('global_select_first_option')_ --</option>
+                                                            %%anios%%
+                                                        </select>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-10 col-md-10">
+                                                        <label for="mes">_lang_get_message('calendar_admin_regen_col_month')_</label>
+                                                        <select name="mes" id="mes" class="noradius form-control">
+                                                            <option value="">-- _lang_get_message('global_select_first_option')_ --</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+
+                                <div class="mar-top-bot15">
+                                    <button id="actualizar_calendarios"
+                                        class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm"
+                                        title="_lang_get_message('calendar_admin_regen_button')_">
+                                        <span class="txtnextwhite fas fa-sync"></span> _lang_get_message('calendar_admin_regen_button')_
+                                    </button>
+                                </div>
+                                <div id="regen_articulos" class="hide-element pad-top-bot20">
+                                    <h4>_lang_get_message('calendar_admin_regen_running_process')_</h4>
+                                    <div class="progress msg-progress mar-top-bot10">
+                                        <div class="pad-lef-rig0   noradius progress-bar progress-bar-info progress-bar-striped active"
+                                            role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"
+                                            style="width: 100%"> _lang_get_message('global_processing')_...
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="msg-result pad-lef-rig0 pad-top-bot5 mar-top-bot0 noborder noradius nobg alert alert-success hide-element">
+                                            <span class="txtnextgreen fas fa-check"></span> _lang_get_message('calendar_admin_regen_success_msg')_
+                                        </div>
+                                        <div_lang_get_message('calendar_admin_regen_msg')_
+                                        <div
+                                            class="msg-log pad-lef-rig0 pad-top-bot5 mar-top-bot10 noborder noradius nobg alert alert-info hide-element">
+                                            <button id="open_log_calendar"
+                                                href="/%%_prontus_id%%/cpan/procs/prontus_update_calendar_log.html"
+                                                class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm"
+                                                title="_lang_get_message('global_open_last_log')_">
+                                                <span class="txtnextwhite fas fa-list-ul"></span> _lang_get_message('global_view_last_log')_
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- FIN CONTENIDO PRINCIPAL -->
+        </div>
+        <!-- /contenido .admin-port -->
+    </div>
+    <!-- /.row -->
+    </div>
+    <!-- /container-fluid -->
+    <!-- templates -->
+    <div id="modal_logs" class="modal fade">
+        <div class="modal-dialog modal-lg modal-xl">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="modal-header noborder">
+                    <button type="button" class="h25px iblock close" data-dismiss="modal" class="pt30" aria-hidden="true">&times;</button>
+                    <h4 class="iblock modal-title">_lang_get_message('global_action_log')_</h4>
+                </div>
+                <div class="modal-body nextwhite">
+                </div>
+                <div class="modal-footer noborder">
+                    <button type="button"
+                        class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm"
+                        data-dismiss="modal">_lang_get_message('global_close')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    %%macro(common/footer_prontus.html)%%
+</body>
+
+</html>

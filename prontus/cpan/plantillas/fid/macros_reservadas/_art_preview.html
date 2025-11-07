@@ -1,0 +1,44 @@
+<!--MODAL_ART_PREVIEW-->
+<div class="modal fade" tabindex="-1" role="dialog" id="modal_art_preview">
+    <div class="modal-dialog modal-lg modal-xl" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title">_lang_get_message('art_preview_title')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <div class="row">
+                    <div class="col-md-8 col-lg-8 margin-bottom-5">
+                        <div class="btn-group" role="group" aria-label="&hellip;">
+                            <button class="btn btn-default btn-sm" name="art_preview_zoom_in" id="art_preview_zoom_in" type="button"><span class="glyphicon glyphicon-zoom-in"></span> _lang_get_message('art_preview_zoom_in')_</button>
+                            <button class="btn btn-default btn-sm" name="art_preview_zoom_out" id="art_preview_zoom_out" type="button"><span class="glyphicon glyphicon-zoom-out"></span> _lang_get_message('art_preview_zoom_out')_</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-5 margin-bottom-5">
+                        <select name="_cmb_mv" id="preview_vista" class="form-control input-sm %%_multi_vista%%">
+                            <option value="">_lang_get_message('art_preview_default_view')_</option>
+                            <!--LOOP_VISTAS--><option value="%%value%%">%%name%%</option><!--/LOOP_VISTAS-->
+                        </select>
+                    </div>
+                    <div class="col-md-5 col-lg-4 margin-bottom-5">
+                    </div>
+                    <div class="col-md-7 col-lg-7">
+                        <div class="btn-group" role="group" aria-label="&hellip;">
+                            <button class="btn btn-default btn-sm" name="art_preview_refresh" id="art_preview_refresh" type="button"><span class="glyphicon glyphicon-refresh"></span> _lang_get_message('global_update')_</button>
+                            <button class="btn btn-default btn-sm" name="art_preview_newwin" id="art_preview_newwin" type="button"><span class="glyphicon glyphicon-new-window"></span> _lang_get_message('art_preview_open_in_window')_</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-24 col-lg-24">
+                        <div id="resizable_art_preview">
+                            <div class="loading"><img src="/prontus/cpan/imag/loader/gears.svg" alt="_lang_get_message('global_loading')_&hellip;" width="100"></div>
+                            <iframe src="about:blank" frameborder="0" id="iframe_art_preview" name="iframe_art_preview"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/MODAL_ART_PREVIEW-->

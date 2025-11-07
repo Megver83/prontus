@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <title>_lang_get_message('editor_imag_title')_</title>
+    %%macro(common/head.html)%%
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/editor_imag/css/estilos.css?ver=%%_prontus_version_corta%%" >
+    <link type="text/css" rel="stylesheet" href="/prontus/cpan/editor_imag/js-local/cropperjs/cropper.min.css?ver=%%_prontus_version_corta%%" >
+    <script>
+    var EditorImagConfig = {
+        'prontus_id'    : '%%_prontus_id%%',
+        'artic_ts'      : '%%_ts%%',
+        'foto'          : '%%_foto%%',
+        'initFotofija'  : '%%_fotofija%%',
+        'width'         : '%%_wfoto%%',
+        'height'        : '%%_hfoto%%'
+    };
+    </script>
+    <script src="/prontus/cpan/editor_imag/js-local/intersection-observer/intersection-observer.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/editor_imag/js-local/cropperjs/cropper.min.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/editor_imag/js-local/EditorImag.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body>
+    <div class="editor_imag_container">
+        <div class="editor_imag_toolbox">
+            <div class="botonera_principal">
+                <div class="pull-left">
+                    <button type="button" class="pt9  mar-top-bot7 hovwhite radius15 noborder txtnextgray0 pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn btn-default over-hidden-x" title="_lang_get_message('editor_imag_resize')_" role="button" data-event="click" data-method="actions.toggleResize"><i class="pt9 fas fa-expand-arrows-alt" aria-hidden="true"></i> _lang_get_message('editor_imag_resize')_</button>
+                    <button type="button" class="pt9 mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextred nextred btn btn-default over-hidden-x active" title="_lang_get_message('editor_imag_cut')_" role="button" data-event="click" data-method="actions.toggleCrop"><i class="pt9 fas fa-crop" aria-hidden="true"></i> _lang_get_message('editor_imag_cut')_</button>
+                    <div class="options_rotate">
+                        <button type="button" class="pt9  mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn btn-default over-hidden-x" title="_lang_get_message('editor_imag_rotate_left')_" role="button" data-event="click" data-method="actions.rotateLeft"><i class="pt9 fas fa-undo" aria-hidden="true"></i></button>
+                        <button type="button" class="pt9  mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn btn-default over-hidden-x" title="_lang_get_message('editor_imag_rotate_right')_" role="button" data-event="click" data-method="actions.rotateRight"><i class="pt9 fas fa-redo" aria-hidden="true"></i></button>
+                    </div>
+                    <div class="options_zoom">
+                        <button type="button" class="pt9  mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn btn-default over-hidden-x" title="_lang_get_message('editor_imag_zoom_out')_" role="button" data-event="click" data-method="actions.zoomOut"><i class="pt9 fas fa-search-minus" aria-hidden="true"></i></button>
+                        <button type="button" class="pt9  mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn btn-default over-hidden-x" title="_lang_get_message('editor_imag_zoom_in')_" role="button" data-event="click" data-method="actions.zoomIn"><i class="pt9 fas fa-search-plus" aria-hidden="true"></i></button>
+                        <span class="noradius nextyellow txtnextyellow2 zoom_warning hide-element"><i class="pt9 fas fa-exclamation-triangle" aria-hidden="true"></i> <span class="msg"></span></span>
+                    </div>
+                </div>
+                <div class="pull-right">
+                    <button type="button" data-event="click" data-method="actions.cancel" class="mar-lef-rig5 iblock pull-right hovwhite radius15 noborder txtnextwhite int-txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn" title="_lang_get_message('global_cancel')_"><i class="pt9 glyphicon glyphicon-remove" aria-hidden="true"></i> _lang_get_message('global_cancel')_</button>
+                </div>
+                <div class="pull-right options_save hide-element">
+                    <button type="button" data-event="click" data-method="actions.apply" class="mar-lef-rig5 iblock pull-right hovwhite radius15 noborder txtnextwhite int-txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn" title="_lang_get_message('global_save')_"><i class="pt9 fas fa-check" aria-hidden="true"></i> _lang_get_message('global_save')_</button>
+                </div>
+            </div>
+            <div class="botonera_secundaria">
+                <div class="options_crop">
+                    <div class="pull-left options_item">
+                        <label for="" class="label-padding">_lang_get_message('editor_imag_assign_imag')_</label>
+                    </div>
+                    <div class="pull-left options_item">
+                        <select name="_fotosfijas" id="_fotosfijas" class="form-control select-fotofijas">
+                            <option value="">- _lang_get_message('editor_imag_free_clipping')_ -</option>
+                        </select>
+                    </div>
+                    <div class="pull-left options_item">
+                        <span class="label-padding"><strong>_lang_get_message('editor_imag_crop_width')_</strong>: <span id="crop_width"></span> x <span id="crop_height"></span> px</span>
+                    </div>
+                    <div class="pull-right">
+                        <span class="label-padding"><strong>_lang_get_message('editor_imag_foto_height')_</strong>: <span class="foto_width"></span> x <span class="foto_height"></span> px</span>
+                    </div>
+                </div>
+                <div class="options_resize hide-element">
+                    <div class="pull-left options_item">
+                        <label for="" class="label-padding">_lang_get_message('editor_imag_width_height')_</label>
+                    </div>
+                    <div class="pull-left options_item">
+                        <input type="text" class="form-control" id="resize_width" maxlength="4"> x <input type="text" class="form-control" id="resize_height" maxlength="4"> px
+                    </div>
+                    <div class="pull-left options_item">
+                        <label class="checkbox-inline label-padding"><input type="checkbox" value="1" checked="checked" id="resize_chain">_lang_get_message('editor_imag_resize_chain')_</label>
+                    </div>
+                    <div class="pull-right">
+                        <span class="label-padding"><strong>_lang_get_message('editor_imag_foto_height')_</strong>: <span class="foto_width"></span> x <span class="foto_height"></span> px</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="editor_imag_workspace">
+            <div class="editor_imag_galeria hide-element">
+                <div class="galeria_listado" id="galeria_listado">
+                    <!--LOOP_GALERIA-->
+                    <div class="galeria_foto %%_galeria_foto_active%%" data-fotoname="%%_galeria_fotonom%%" data-fotow="%%_galeria_fotow%%" data-fotoh="%%_galeria_fotow%%" data-foto="%%_galeria_foto%%" data-event="click" data-method="actions.useGalleryImage">
+                        <img data-src="%%_galeria_foto%%" alt="Foto: %%_galeria_fotonom%%" src="/prontus/cpan/imag/logo/prontus-logo-260x100.png">
+                        <div class="galeria_foto_info">%%_galeria_fotow%%x%%_galeria_fotoh%%</div>
+                    </div>
+                    <!--/LOOP_GALERIA-->
+                </div>
+                <div class="galeria_layer"></div>
+            </div>
+            <div class="loading"><img src="/prontus/cpan/imag/loader/gears.svg" alt="_lang_get_message('global_loading')_..." width="100"></div>
+            <img src="%%_foto%%" alt="" id="image">
+        </div>
+        <div class="editor_imag_barra_inferior">
+            <button class="btn btn-default btn-xs btn-galeria" role="button" data-event="click" data-method="actions.toggleGallery" title="_lang_get_message('editor_imag_gallery')_"><i class="fas fa-images" aria-hidden="true"></i> _lang_get_message('editor_imag_select_imag')_</button>
+            <div class="options_crop">
+                <div class="text-center">
+                    <a href="#" type="button" class="pt9 mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextred nextred btn btn-default over-hidden-x" title="_lang_get_message('editor_imag_reset')_" data-event="click" data-method="actions.resetCrop"><i class="pt9 fas fa-crop" aria-hidden="true"></i> _lang_get_message('editor_imag_reset_crop')_</a>
+                </div>
+            </div>
+            <div class="options_resize hide-element">
+                <div class="text-center">
+                    <a href="#" type="button" class="pt9 mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextred nextred btn btn-default over-hidden-x" title="_lang_get_message('editor_imag_reset')_" data-event="click" data-method="actions.resetResize"><i class="pt9 fas fa-resize" aria-hidden="true"></i> _lang_get_message('editor_imag_reset_resize')_</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

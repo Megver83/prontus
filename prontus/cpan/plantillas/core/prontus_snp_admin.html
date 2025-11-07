@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('snp_admin_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/validator.min.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/PushNotif.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- navbar -->
+    %%macro(common/navbar.html)%%
+    <!-- /navbar -->
+    <!-- container-fluid -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 artic-search">
+                <div class="row">
+                    <div class="col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('snp_admin_title')_</h3>
+                    </div>
+                </div>
+                <div class="row pad-bot5 bbordergray2"></div>
+                <div class="row rowfix">
+                    <div class="col-xs-24 pad-top-bot10">
+                        <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm pull-right margin-right-5" data-namespace="pushnotif" data-method="actions.newNotif" data-event="click">
+                            <span class="glyphicon glyphicon-plus"> </span>
+                            <span>_lang_get_message('snp_admin_send_new')_</span>
+                        </button>
+                        <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm pull-right margin-right-5" data-namespace="pushnotif" data-method="actions.refreshNotifList" data-event="click">
+                            <span class="glyphicon glyphicon-refresh"> </span>
+                            <span>_lang_get_message('snp_admin_reload_list')_</span>
+                        </button>
+                    </div>
+                    <div class="pad-lef-rig0 bordergray2 shadow panel panel-primary panel-port-areas noradius noborder col-xs-24">
+                        <ul class="list-group list-header pad-top-bot10 pad-lef-rig0 txtnextgray3 noradius noborder nextgray2 mar-bot0">
+                            <li class="nobg noradius noborder list-group-item active">
+                                <div class="row txtnextgray2">
+                                    <div class="col-xs-5">_lang_get_message('global_alert_title')_</div>
+                                    <div class="col-xs-6">_lang_get_message('snp_admin_label_message')_</div>
+                                    <div class="col-xs-4">_lang_get_message('snp_admin_label_date')_</div>
+                                    <div class="col-xs-3">_lang_get_message('snp_admin_label_sent')_</div>
+                                    <div class="col-xs-3">_lang_get_message('snp_admin_label_clicked')_</div>
+                                    <div class="col-xs-3">_lang_get_message('snp_admin_label_failed')_</div>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="noborder noradius list-group autoscrollver over-hidden-x" id="notif-list"></ul>
+                    </div>
+                </div>
+            </div>
+            <!-- /contenido .admin-port -->
+        </div>
+        <!-- /.row -->
+    </div>
+    <!-- /container-fluid -->
+
+    <!--modal_generico-->
+    <div class="modal fade" id="modalNewNotif" tabindex="-1" role="dialog" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="modal-header noborder ">
+                    <h4 class="iblock modal-title">_lang_get_message('snp_admin_send_title')_</h4>
+                </div>
+                <div class="modal-body nextwhite">
+                    <form id="formModal">
+                        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                        <div class="mar-top-bot5 row rowfix">
+                            <div class="col-xs-24 col-sm-6">
+                                <label for="fid_nombre">_lang_get_message('global_alert_title')_</label>
+                            </div>
+                            <div class="col-xs-24 col-sm-18">
+                                <input type="text" class="noradius form-control" name="push_title" id="push_title" value="" placeholder="_lang_get_message('snp_admin_desc_title')_">
+                            </div>
+                        </div>
+                        <div class="mar-top-bot5 row rowfix">
+                            <div class="col-xs-24 col-sm-6">
+                                <label for="fid_nombre">_lang_get_message('snp_admin_label_message')_</label>
+                            </div>
+                            <div class="col-xs-24 col-sm-18">
+                                <textarea name="push_msg" id="push_msg" class="noradius form-control" cols="30" rows="5"></textarea>
+                            </div>
+                        </div>
+                        <div class="mar-top-bot5 row rowfix">
+                            <div class="col-xs-24 col-sm-6">
+                                <label for="fid_nombre">_lang_get_message('snp_admin_label_url')_</label>
+                            </div>
+                            <div class="col-xs-24 col-sm-18">
+                                <input type="text" class="noradius form-control" name="push_url" id="push_url" value="" placeholder="">
+                            </div>
+                        </div>
+                        <div class="mar-top-bot5 row rowfix">
+                            <div class="col-xs-24 col-sm-6">
+                                <label for="fid_nombre">_lang_get_message('snp_admin_label_image_url')_</label>
+                            </div>
+                            <div class="col-xs-24 col-sm-18">
+                                <input type="text" class="noradius form-control" name="push_url_image" id="push_url_image" value="" placeholder="">
+                            </div>
+                        </div>
+                        <div class="row rowfix">
+                            <div class="col-xs-24 col-sm-8">
+                                <div class="checkbox">
+                                    <label class="control-label"><input type="checkbox" id="snp_web" checked="checked"> _lang_get_message('snp_admin_label_send_web')_</label>
+                                </div>
+                            </div>
+                            <div class="col-xs-24 col-sm-8">
+                                <div class="checkbox">
+                                    <label class="control-label"><input type="checkbox" id="snp_android" checked="checked"> _lang_get_message('snp_admin_label_send_android')_</label>
+                                </div>
+                            </div>
+                            <div class="col-xs-24 col-sm-8">
+                                <div class="checkbox">
+                                    <label class="control-label"><input type="checkbox" id="snp_ios" checked="checked"> _lang_get_message('snp_admin_label_send_ios')_</label>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer noborder ">
+                    <button type="button" data-namespace="pushnotif" data-event="click" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                    <button type="button" data-namespace="pushnotif" data-method="actions.enviarPushNotif" data-event="click" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm">_lang_get_message('global_send')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--/modal_generico-->
+
+    <!-- templates -->
+    <script id="tpl_list" type="text/template">
+    <li class="listhover bbordergray2 noradius pad-top-bot10 list-group-item">
+        <div class="row rowfix pad-top-bot5" id="{{notif_id}}">
+            <div class="col-xs-5 word-break-all">{{title}}</div>
+            <div class="col-xs-6 word-break-all">{{msg}}</div>
+            <div class="col-xs-4">{{created_date}}</div>
+            <div class="col-xs-3">{{sent}}</div>
+            <div class="col-xs-3">{{clicked}}</div>
+            <div class="col-xs-3">{{failed}}</div>
+            </div>
+        </div>
+    </li>
+    </script>
+
+    %%macro(common/loading.html)%%
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

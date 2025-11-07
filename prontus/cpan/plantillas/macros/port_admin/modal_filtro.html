@@ -1,0 +1,164 @@
+                <div class="modal fade" id="modal_search" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+                    <div class="modal-dialog" role="document">
+                        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                            <div class="w100 noborder modal-header">
+                                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span></button>
+                                <h4 class="iblock modal-title" id="myModalLabel">_lang_get_message('modal_filter_title')_</h4>
+                            </div>
+                            <div class="modal-body nextgray pad-top-bot20 pad-lef-rig20 ">
+                                <form>
+                                    <div class="form-group mar-top-bot20">
+                                        <div class="row">
+                                            <div class="col-xs-8">
+                                                <select name="filter_tipart" id="" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('modal_filter_art_type')_</option>
+                                                    <!--LOOP_FIDS-->
+                                                    <option value="%%value%%">%%name%%</option>
+                                                    <!--/LOOP_FIDS-->
+                                                </select>
+                                            </div>
+                                            <div class="col-xs-8">
+                                                <select name="filter_alta" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('global_status')_</option>
+                                                    <option value="1">_lang_get_message('port_admin_published')_</option>
+                                                    <option value="0">_lang_get_message('global_not_published')_</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-xs-8">
+                                                <select name="filter_visibilidad" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('global_visibility')_</option>
+                                                    <option value="1">_lang_get_message('modal_filter_view_arts')_</option>
+                                                    <option value="0">_lang_get_message('modal_filter_all_arts')_</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group mar-top-bot20">
+                                        <div class="row">
+                                            <div class="col-xs-8">
+                                                <select name="filter_seccion" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('global_section')_</option>
+                                                    <option value="SS">_lang_get_message('global_no_section')_</option>
+                                                    <!--LOOP_SECCIONES-->
+                                                    <option value="%%value%%">%%name%%</option>
+                                                    <!--/LOOP_SECCIONES-->
+                                                </select>
+                                            </div>
+                                            <div class="col-xs-8">
+                                                <select name="filter_tema" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('global_topic')_</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-xs-8">
+                                                <select name="filter_subtema" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('global_subtopic')_</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group mar-top-bot20">
+                                        <div class="row">
+                                            <div class="col-xs-8">
+                                                <select name="filter_multitag_s" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('modal_filter_tag_section')_</option>
+                                                    <!--LOOP_MULTITAG_S-->
+                                                    <option value="%%value%%">%%name%%</option>
+                                                    <!--/LOOP_MULTITAG_S-->
+                                                </select>
+                                            </div>
+                                            <div class="col-xs-8">
+                                                <select name="filter_multitag_t" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('modal_filter_tag_topic')_</option>
+                                                    <!--LOOP_MULTITAG_T-->
+                                                    <option value="%%value%%">%%name%%</option>
+                                                    <!--/LOOP_MULTITAG_T-->
+                                                </select>
+                                            </div>
+                                            <div class="col-xs-8">
+                                                <select name="filter_multitag_st" class="noradius form-control input-sm noradius">
+                                                    <option value="">_lang_get_message('modal_filter_tag_subtopic')_</option>
+                                                    <!--LOOP_MULTITAG_ST-->
+                                                    <option value="%%value%%">%%name%%</option>
+                                                    <!--/LOOP_MULTITAG_ST-->
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group mar-top-bot20">
+                                        <div class="row">
+                                            <div class="col-xs-24">
+                                                <input type="text" name="filter_autor" class="form-control input-sm noradius" placeholder="_lang_get_message('global_author')_">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group mar-top-bot20">
+                                        <input type="text" name="filter_titu" class="form-control input-sm noradius" placeholder="_lang_get_message('global_title_case')_">
+                                    </div>
+                                    <div class="form-group mar-top-bot20">
+                                        <input type="text" name="filter_bajada" class="form-control input-sm noradius" placeholder="_lang_get_message('global_bajada')_">
+                                    </div>
+                                    <div class="form-group mar-top-bot20">
+                                        <div class="row">
+                                            <div class="col-xs-12">
+                                                <div class="input-group">
+                                                    <div class="input-group-addon noradius">_lang_get_message('global_range_from')_</div>
+                                                    <input type="text" class="form-control pull-left noradius input-sm datepicker" autocomplete="off" placeholder="_lang_get_message('global_creation_date')_" name="filter_dia">
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <div class="input-group">
+                                                    <div class="input-group-addon noradius">_lang_get_message('global_range_until')_</div>
+                                                    <input type="text" class="form-control pull-right input-sm datepicker" autocomplete="off" placeholder="_lang_get_message('global_creation_date')_" name="filter_diahasta">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group mar-top-bot20">
+                                        <div class="row">
+                                            <div class="col-xs-12">
+                                                <div class="input-group">
+                                                    <div class="input-group-addon noradius">_lang_get_message('global_range_from')_</div>
+                                                    <input type="text" class="form-control pull-left noradius input-sm datepicker" autocomplete="off" placeholder="_lang_get_message('global_publication_date')_" name="filter_diapub">
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <div class="input-group">
+                                                    <div class="input-group-addon noradius">_lang_get_message('global_range_until')_</div>
+                                                    <input type="text" class="form-control pull-right input-sm datepicker" autocomplete="off" placeholder="_lang_get_message('global_publication_date')_" name="filter_diapubhasta">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group mar-top-bot20 %%_control_fecha%%">
+                                        <div class="row">
+                                            <div class="col-xs-12">
+                                                <div class="input-group">
+                                                    <div class="input-group-addon noradius">_lang_get_message('global_range_from')_</div>
+                                                    <input type="text" class="form-control pull-left noradius input-sm datepicker" autocomplete="off" placeholder="_lang_get_message('global_expiration_date')_" name="filter_diaexp">
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-12">
+                                                <div class="input-group">
+                                                    <div class="input-group-addon noradius">_lang_get_message('global_range_until')_</div>
+                                                    <input type="text" class="form-control pull-right input-sm datepicker" autocomplete="off" placeholder="_lang_get_message('global_expiration_date')_" name="filter_diaexphasta">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <label for="filter_save" class="margin-top-10"><span class="glyphicon glyphicon-star"></span> _lang_get_message('modal_filter_favorite_search')_</label>
+                                    <div class="input-group">
+                                        <span class="input-group-addon noradius">
+                                            <input type="checkbox" aria-label="..." name="filter_save" id="filter_save" value="si">
+                                        </span>
+                                        <input type="text" class="form-control noradius" aria-label="..." placeholder="_lang_get_message('modal_filter_search_name')_" disabled="disabled" name="filter_name" id="filter_name" data-ignore="yes">
+                                    </div>
+
+                                </form>
+                            </div>
+                            <div class="noborder modal-footer">
+                                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-primary btn-sm" name="aplicar_filter">_lang_get_message('modal_filter_apply')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>

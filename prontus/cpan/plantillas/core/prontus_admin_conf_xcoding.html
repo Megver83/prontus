@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_xcod_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/CfgXcoding.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_xcod_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="nextwhite">
+                                <div class="pad-top-bot10">
+                                    <form name="frmCFG-XCODING" id="frmCFG-XCODING" method="post">
+                                        <input type="hidden" name="_cfg" value="xcoding">
+                                        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                        <input type="hidden" name="N_THREADS" value="%%n_threads%%">
+                                        <input type="hidden" name="XCODING_PPROC" value="%%xcoding_pproc%%">
+                                        <div class="nextwhite">
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24">_lang_get_message('conf_admin_xcod_gral_options_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot10">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>MAX_XCODING</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_max_xcoding')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="MAX_XCODING" class="h30px noradius pad-top-bot4 form-control" value="%%max_xcoding%%">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>DIR_FFMPEG</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_dir_ffmpeg')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="DIR_FFMPEG" id="DIR_FFMPEG" class="h30px noradius pad-top-bot4 form-control" value="%%dir_ffmpeg%%">
+
+                                                        <div class="boton-gris3">
+                                                        <button type="button" class="mar-top-bot7 iblock noborder pt9 monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 button test_ffmpeg">_lang_get_message('global_check_dir')_</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>USAR_LIB_FDK</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_usar_lib_fdk')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="radio" name="USAR_LIB_FDK" id="USAR_LIB_FDK_SI" value="SI" %%usar_lib_fdk_si%%>
+                                                        <label for="USAR_LIB_FDK_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="USAR_LIB_FDK" id="USAR_LIB_FDK_NO" value="NO" %%usar_lib_fdk_no%%>
+                                                        <label for="USAR_LIB_FDK_NO">_lang_get_message('global_radio_disable')_</label>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>LIMIT_BITRATE</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_limit_bitrate')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="radio" name="LIMIT_BITRATE" id="LIMIT_BITRATE_SI" value="SI" %%limit_bitrate_si%%>
+                                                        <label for="LIMIT_BITRATE_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="LIMIT_BITRATE" id="LIMIT_BITRATE_NO" value="NO" %%limit_bitrate_no%%>
+                                                        <label for="LIMIT_BITRATE_NO">_lang_get_message('global_radio_disable')_</label>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>MAX_VIDEO_BITRATE</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_max_video_bitrate')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="MAX_VIDEO_BITRATE" value="%%max_video_bitrate%%" class="form-control xcoding_param">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>MAX_AUDIO_BITRATE</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_max_audio_bitrate')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="MAX_AUDIO_BITRATE" value="%%max_audio_bitrate%%" class="form-control xcoding_param">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>XCODE_MAX_PIXEL</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_xcode_max_pixel')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="XCODE_MAX_PIXEL" value="%%xcode_max_pixel%%" class="form-control xcoding_param">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>GEN_HLS</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_gen_hls')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="radio" name="GEN_HLS" id="GEN_HLS_SI" value="SI" %%gen_hls_si%%>
+                                                        <label for="GEN_HLS_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="GEN_HLS" id="GEN_HLS_NO" value="NO" %%gen_hls_no%%>
+                                                        <label for="GEN_HLS_NO">_lang_get_message('global_radio_disable')_</label>
+                                                        <div class="alert alert-warning hide-element" id="GEN_HLS_alert">_lang_get_message('conf_admin_xcod_gen_hls_help')_</div>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>PRECISION_HLS</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_precision_hls')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="radio" name="PRECISION_HLS" id="PRECISION_HLS_SI" value="SI" %%precision_hls_si%%>
+                                                        <label for="PRECISION_HLS_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="PRECISION_HLS" id="PRECISION_HLS_NO" value="NO" %%precision_hls_no%%>
+                                                        <label for="PRECISION_HLS_NO">_lang_get_message('global_radio_disable')_</label>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>MODO_PARALELO</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_modo_paralelo')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="radio" name="MODO_PARALELO" id="MODO_PARALELO_SI" value="SI" %%modo_paralelo_si%%>
+                                                        <label for="MODO_PARALELO_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="MODO_PARALELO" id="MODO_PARALELO_NO" value="NO" %%modo_paralelo_no%%>
+                                                        <label for="MODO_PARALELO_NO">_lang_get_message('global_radio_disable')_</label>
+                                                        <div class="alert alert-warning hide-element" id="MODO_PARALELO_alert">_lang_get_message('conf_admin_xcod_modo_paralelo_help')_</div>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>XCODE_MAX_PARALELO</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_max_paralelo')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="XCODE_MAX_PARALELO" class="h30px noradius pad-top-bot4 form-control" value="%%xcode_max_paralelo%%">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>RUTA_TEMPORAL_XCODING</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_ruta_temp_xcoding')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="RUTA_TEMPORAL_XCODING" class="h30px noradius pad-top-bot4 form-control" value="%%ruta_temporal_xcoding%%">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="nextwhite">
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">_lang_get_message('conf_admin_xcod_externo_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot10">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>USAR_XCODER_EXTERNO</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_use_externo')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="radio" name="USAR_XCODER_EXTERNO" id="USAR_XCODER_EXTERNO_SI" value="SI" %%usar_xcoder_externo_si%%>
+                                                        <label for="USAR_XCODER_EXTERNO_SI">_lang_get_message('global_radio_enable')_</label>
+                                                        <br>
+                                                        <input type="radio" name="USAR_XCODER_EXTERNO" id="USAR_XCODER_EXTERNO_NO" value="NO" %%usar_xcoder_externo_no%%>
+                                                        <label for="USAR_XCODER_EXTERNO_NO">_lang_get_message('global_radio_disable')_</label>
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5>XCODER_HOST</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_host')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="XCODER_HOST" class="h30px noradius pad-top-bot4 form-control" value="%%xcoder_host%%">
+                                                    </div>
+                                                </div>
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <h5> XCODER_PORT</h5>
+                                                        <span class="help-block">_lang_get_message('conf_admin_xcod_port')_</span>
+                                                    </div>
+                                                    <div class="col-xs-24 col-sm-8 col-md-10">
+                                                        <input type="text" name="XCODER_PORT" class="h30px noradius pad-top-bot4 form-control" value="%%xcoder_port%%">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                                <div class="pad-top-bot10">
+                                    <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                       <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                    <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                       <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                                </div>
+                            </div>
+                            <div class="nextwhite">
+                                <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                    <div class="pad-top-bot5 row rowfix">
+                                        <div class="col-xs-24"><h5>_lang_get_message('conf_admin_xcod_video_format_title')_</h5></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pad-top-bot5 row rowfix">
+                                <div class="col-xs-24 mar-top-bot15 alert-next-normal hide-element" id="msg-xcoding"></div>
+                                <div class="col-xs-24 col-sm-12">
+                                    <h5>_lang_get_message('conf_admin_xcod_mark_video_title')_</h5>
+                                    <span class="help-block">_lang_get_message('conf_admin_xcod_mark_video_msg')_</span>
+                                    <div class="col-xs-24">
+                                        <div class="col-xs-24 col-sm-12">
+                                            <select class="form-control pt9 shadownone" id="marca_prontus">
+                                                <option value="multimedia_video1">multimedia_video1</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-xs-24 col-sm-12">
+                                            <button type="button" id="borrarMarca" class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 "title="_lang_get_message('global_label_delete')_">
+                                                <span>_lang_get_message('global_label_delete')_</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <span class="help-block">_lang_get_message('conf_admin_xcod_mark_video_msg2')_</span>
+                                </div>
+                                <div class="col-xs-24 col-sm-12">
+                                    <h5>_lang_get_message('conf_admin_xcod_orig_video_ver')_</h5>
+                                    <span class="help-block">_lang_get_message('conf_admin_xcod_orig_video_ver_msg')_</span>
+                                    <div class="col-xs-24">
+                                        <div class="col-xs-24 col-sm-12">
+                                            <select class="form-control pt9 shadownone" id="format">
+                                                <option value="">_lang_get_message('global_default')_</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-xs-24 col-sm-12">
+                                            <button type="button" id="borrarFormato" class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 "title="_lang_get_message('global_label_delete')_">
+                                                <span>_lang_get_message('global_label_delete')_</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pad-top-bot5 row rowfix">
+                                <div class="col-xs-24 col-sm-12">
+                                    <h5>_lang_get_message('conf_admin_xcod_add_id')_</h5>
+                                    <span class="help-block">_lang_get_message('conf_admin_xcod_add_id_msg')_</span>
+                                    <div class="col-xs-24">
+                                        <div class="col-xs-24 col-sm-12">
+                                            <div class="input-group">
+                                                <span class="noborder noradius nobg input-group-addon pad-lef0"><strong>multimedia_video</strong></span>
+                                                <input type="text" class="h25px noradius pad-top-bot4 form-control xc_numero" id="nueva_marca_xcoding" value="">
+                                                <span class="input-group-btn">
+                                                    <button type="button" class="mar-lef-rig0 w25px h25px noborder monlight  hovgray circleradius noborder int-txtnextgray2 txtnextgray2 pad-top-bot4  int-nextgray2 nextgray2 btn btn-default btn-xs" id="agregarMarca" title="_lang_get_message('conf_admin_xcod_add_id_msg2')_" >
+                                                        <span class="int-txtnextgray2 txtnextgray2 glyphicon glyphicon-plus"></span>
+                                                    </button>
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-xs-24 col-sm-12">
+                                    <h5>_lang_get_message('conf_admin_xcod_add_format')_</h5>
+                                    <span class="help-block">_lang_get_message('conf_admin_xcod_add_format_msg')_</span>
+                                    <div class="col-xs-24">
+                                        <div class="col-xs-24 col-sm-12">
+                                            <div class="input-group">
+                                                <input type="text" class="h25px noradius pad-top-bot4 form-control xc_letra" id="nuevo_formato_xcoding" value="">
+                                                <span class="input-group-btn">
+                                                    <button type="button" class="mar-lef-rig0 w25px h25px noborder monlight  hovgray circleradius noborder int-txtnextgray2 txtnextgray2 pad-top-bot4  int-nextgray2 nextgray2 btn btn-default btn-xs" id="agregarFormato" title="_lang_get_message('conf_admin_xcod_add_format_msg2')_">
+                                                        <span class="int-txtnextgray2 txtnextgray2 glyphicon glyphicon-plus"></span>
+                                                    </button>
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pad-top-bot5 row rowfix">
+                                <div class="col-xs-24 col-sm-12">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-16">_lang_get_message('global_parameter')_</div>
+                                            <div class="col-xs-8">_lang_get_message('global_value')_</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xs-16">
+                                        <h5>VIDEOSIZE</h5>
+                                        <span class="help-block">_lang_get_message('conf_admin_xcod_videosize')_</span>
+                                    </div>
+                                    <div class="col-xs-8">
+                                        <select id="videosize" class="form-control pt9 shadownone xcoding_param">
+                                            <option value="">Original</option>
+                                            <option value="160">160 px</option>
+                                            <option value="256">256 px</option>
+                                            <option value="320">320 px</option>
+                                            <option value="360">360 px</option>
+                                            <option value="384">384 px</option>
+                                            <option value="426">426 px</option>
+                                            <option value="480">480 px</option>
+                                            <option value="640">640 px</option>
+                                            <option value="854">854 px</option>
+                                            <option value="960">960 px</option>
+                                            <option value="1280">1280 px</option>
+                                            <option value="1366">1366 px</option>
+                                            <option value="1600">1600 px</option>
+                                            <option value="1920">1920 px</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-xs-16">
+                                        <h5>VIDEOBITRATE</h5>
+                                        <span class="help-block">_lang_get_message('conf_admin_xcod_videobitrate')_</span>
+                                    </div>
+                                    <div class="col-xs-8">
+                                        <select id="videobitrate" class="form-control pt9 shadownone xcoding_param">
+                                            <option value="">Original</option>
+                                            <option value="200">200 kbps</option>
+                                            <option value="250">250 kbps</option>
+                                            <option value="300">300 kbps</option>
+                                            <option value="400">400 kbps</option>
+                                            <option value="500">500 kbps</option>
+                                            <option value="600">600 kbps</option>
+                                            <option value="700">700 kbps</option>
+                                            <option value="800">800 kbps</option>
+                                            <option value="900">900 kbps</option>
+                                            <option value="1000">1000 kbps</option>
+                                            <option value="1100">1100 kbps</option>
+                                            <option value="1200">1200 kbps</option>
+                                            <option value="1500">1500 kbps</option>
+                                            <option value="1800">1800 kbps</option>
+                                            <option value="2000">2000 kbps</option>
+                                            <option value="2500">2500 kbps</option>
+                                            <option value="3000">3000 kbps</option>
+                                            <option value="3500">3500 kbps</option>
+                                            <option value="4000">4000 kbps</option>
+                                            <option value="4500">4500 kbps</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-xs-16">
+                                        <h5>H264PROFILE</h5>
+                                        <span class="help-block">_lang_get_message('conf_admin_xcod_h264profile')_</span>
+                                    </div>
+                                    <div class="col-xs-8">
+                                        <select id="h264profile" class="form-control pt9 shadownone xcoding_param">
+                                            <option value="">_lang_get_message('global_default')_</option>
+                                            <option value="baseline">baseline</option>
+                                            <option value="main">main</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-xs-24 col-sm-12">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-16">_lang_get_message('global_parameter')_</div>
+                                            <div class="col-xs-8">_lang_get_message('global_value')_</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xs-16">
+                                        <h5>AUDIOBITRATE</h5>
+                                        <span class="help-block">_lang_get_message('conf_admin_xcod_audiobitrate')_</span>
+                                    </div>
+                                    <div class="col-xs-8">
+                                        <select id="audiobitrate" class="form-control pt9 shadownone xcoding_param">
+                                            <option value="">Original</option>
+                                            <option value="32">32 kbps</option>
+                                            <option value="48">48 kbps</option>
+                                            <option value="56">56 kbps</option>
+                                            <option value="64">64 kbps</option>
+                                            <option value="96">96 kbps</option>
+                                            <option value="128">128 kbps</option>
+                                            <option value="160">160 kbps</option>
+                                            <option value="192">192 kbps</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-xs-16">
+                                        <h5>AUDIOSAMPLING</h5>
+                                        <span class="help-block">_lang_get_message('conf_admin_xcod_audiosampling')_</span>
+                                    </div>
+                                    <div class="col-xs-8">
+                                        <select id="audiosampling" class="form-control pt9 shadownone xcoding_param">
+                                            <option value="">Original</option>
+                                            <option value="22050">22.500 Hz</option>
+                                            <option value="32000">32.000 Hz</option>
+                                            <option value="44100">44.100 Hz</option>
+                                            <option value="48000">48.000 Hz</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-xs-16">
+                                        <h5>AUDIOCHANNELS</h5>
+                                        <span class="help-block">_lang_get_message('conf_admin_xcod_audiochannels')_</span>
+                                    </div>
+                                    <div class="col-xs-8">
+                                        <select id="audiochannels" class="form-control pt9 shadownone xcoding_param">
+                                            <option value="">Original</option>
+                                            <option value="1">1 (Mono)</option>
+                                            <option value="2">2 (Est&eacute;reo)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pad-top-bot5 row rowfix">
+                                <div class="col-xs-24 col-sm-12 col-md-6">
+                                    <h5>_lang_get_message('conf_admin_xcod_param_x264')_</h5>
+                                    <span class="help-block">_lang_get_message('conf_admin_xcod_param_x264_msg')_</span>
+                                    <div class="alert alert-warning"><span class="glyphicon glyphicon-exclamation-sign"></span> _lang_get_message('conf_admin_xcod_param_x264_help')_</div>
+                                </div>
+                                <div class="col-xs-24 col-sm-12 col-md-6">
+                                    <textarea id="x264" cols="80" rows="7" class="h25px noradius pad-top-bot4 form-control xcoding_param"></textarea>
+                                </div>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 descartar_xcoding" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                   <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen guardar_xcoding" name="guardar" title="_lang_get_message('conf_admin_xcod_button_save')_">
+                                   <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('conf_admin_xcod_button_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    <div id="modal_ffmpeg" class="modal fade">
+        <div class="modal-dialog modal-lg">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="w100 noborder modal-header">
+                    <button type="button" class="h25px iblock close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                    <h4 class="iblock modal-title">_lang_get_message('conf_admin_xcod_install_verify')_</h4>
+                </div>
+                <div class="modal-body nextwhite">
+                </div>
+                <div class="noborder modal-footer">
+                    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

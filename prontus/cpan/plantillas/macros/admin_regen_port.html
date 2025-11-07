@@ -1,0 +1,89 @@
+<div class="mensajes">
+    <div class="mar-top-bot10 alert alert-next-normal">
+        <p>_lang_get_message('admin_regen_port_alert')_
+        </p>
+    </div>
+    <div class="mar-top-bot15" role="group">
+        <button id="toggle_regen_portadas_avanzada"
+            class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm"
+            name="ver_config_avanzada" title="_lang_get_message('global_show_advanced_option')_">
+            <span class="txtnextwhite fas fa-plus"></span> _lang_get_message('global_show_advanced_option')_</button>
+        <button id="mostrar_log_portadas" href="/%%_prontus_id%%/cpan/procs/prontus_port_regen_log.html"
+            class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm"
+            name="ver_log_regen_articulos" title="_lang_get_message('global_open_last_log')_">
+            <span class="txtnextwhite fas fa-list-ul"></span> _lang_get_message('global_view_last_log')_</button>
+    </div>
+</div>
+<div class="regen_avanzado hide-element">
+    <div class="pad-top-bot15 ">
+        <div class="">
+            <h5 class="iblock w100 nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('global_post_process')_</h5>
+        </div>
+        <div class="">
+            <p class="pad-lef-rig10 help-block nextita pt8">_lang_get_message('admin_regen_port_post_process')_</p>
+            <div class="pad-lef-rig10 form-group pad-top-bot15">
+                <input type="checkbox" name="CHK_regenerar_post_procesos" id="CHK_regenerar_post_procesos" value="si" />
+                <label for="CHK_regenerar_post_procesos">_lang_get_message('global_execute')_</label>
+            </div>
+        </div>
+    </div>
+    <!--ADMIN_EDICIONES-->
+    <div class="pad-top-bot15 ">
+        <div class="">
+            <h5 class="iblock w100 nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('global_editions')_</h5>
+            <p class="pad-lef-rig10 help-block nextita pt8">_lang_get_message('admin_regen_port_regenerate_edits')_</p>
+            <div class="pad-lef-rig10 row pad-top-bot10">
+                <div class="pad-top-bot10 col-xs-24 col-sm-10 col-md-10">_lang_get_message('global_criterion')_</div>
+                <div class="pad-top-bot10 col-xs-24 col-sm-10 col-md-10">_lang_get_message('edi_global_edition')_</div>
+            </div>
+        </div>
+        <div class="pad-lef-rig10 row">
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <select class="noradius form-control" name="operador" id="operador">
+                    <option value="">- _lang_get_message('global_select_first_option')_ -</option>
+                    <option value="igual">_lang_get_message('global_exactly')_</option>
+                    <option value="menor">_lang_get_message('global_less_or_equal')_</option>
+                    <option value="mayor">_lang_get_message('global_greater_or_equal')_</option>
+                </select>
+            </div>
+            <div class="col-xs-24 col-sm-10 col-md-10">
+                <select class="noradius form-control" name="cmb_edic" id="cmb_edic">
+                    <option value="">- _lang_get_message('global_select_first_option')_ -</option>
+                    %%_edic%%
+                </select>
+            </div>
+        </div>
+    </div>
+    <!--/ADMIN_EDICIONES-->
+</div>
+<div id="regen_portadas" class="pad-top-bot20 hide-element">
+    <h4>_lang_get_message('admin_regen_mas_port')_</h4>
+    <div class="progress msg-progress mar-top-bot10">
+        <div class="pad-lef-rig0 noradius progress-bar progress-bar-striped active" role="progressbar"
+            aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="width: 100%">_lang_get_message('global_processing')_...
+        </div>
+    </div>
+    <div>
+        <div
+            class="pad-lef-rig0 pad-top-bot5 mar-top-bot0 noborder noradius nobg msg-result alert alert-success hide-element">
+            <span class="txtnextgreen fas fa-check"></span> _lang_get_message('admin_regen_port_regenerate_success')_
+            <span class="hide-element">_lang_get_message('admin_regen_total_process')_
+                <span id="total"></span>
+            </span>
+        </div>
+        <div
+            class="pad-lef-rig0 pad-top-bot5 mar-top-bot0 noborder noradius nobg msg-error alert alert-danger hide-element">
+        </div>
+        <div
+            class="msg-log pad-lef-rig0 pad-top-bot5 mar-top-bot10 noborder noradius nobg alert alert-info hide-element">
+            <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 "
+                href="/%%_prontus_id%%/cpan/procs/prontus_port_regen_log.html" id="open_log_port" rel="log_regen">_lang_get_message('global_view_log')_</a>
+        </div>
+    </div>
+</div>
+<div class="mar-top-bot15">
+    <button id="actualizar_portadas"
+        class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm"
+        name="regen_portadas" title="_lang_get_message('admin_regen_port_regenerate')_">
+        <span class="txtnextwhite fas fa-sync"></span> _lang_get_message('admin_regen_port_regenerate')_</button>
+</div>

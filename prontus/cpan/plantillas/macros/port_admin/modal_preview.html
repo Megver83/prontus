@@ -1,0 +1,47 @@
+<div class="modal fade" id="modal_preview" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-lg modal-xl" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title">_lang_get_message('modal_port_preview_title')_</h4>
+            </div>
+            <div class="modal-body nextwhite bbordernone">
+                <div class="pad-lef-rig20 autoheight1 mar-top-bot20">
+                    <div class="col-md-8 col-lg-8 margin-bottom-5 pad-lef-rig0">
+                        <div class="" role="group" aria-label="...">
+                            <button class="mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-sm" name="preview_zoom_in"><span class="glyphicon glyphicon-zoom-in"></span> _lang_get_message('global_zoom_in')_</button>
+                            <button class="mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-sm" name="preview_zoom_out"><span class="glyphicon glyphicon-zoom-out"></span> _lang_get_message('global_zoom_out')_</button>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-lg-3 margin-bottom-5">
+                        <select name="preview_vista" class="noradius h35px pad-top5 pad-bot5 pad-lef-rig5 form-control input-sm %%_multi_vista%%">
+                            <option value="">_lang_get_message('global_desktop')_</option>
+                            <!--LOOP_VISTAS--><option value="%%value%%">%%name%%</option><!--/LOOP_VISTAS-->
+                        </select>
+                    </div>
+                    <div class="col-md-3 col-lg-3 margin-bottom-5">
+                        <input type="text" name="preview_fecha" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm %%_control_fecha%%" placeholder="_lang_get_message('global_date')_">
+                    </div>
+                    <div class="col-md-3 col-lg-3 margin-bottom-5">
+                        <input type="text" name="preview_hora" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm %%_control_fecha%%" placeholder="_lang_get_message('global_hour')_">
+                    </div>
+                    <div class="col-md-7 col-lg-7 pad-lef-rig0">
+                        <div class="" role="group" aria-label="...">
+                            <button class="mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-sm" name="preview_refresh"><span class="glyphicon glyphicon-refresh"></span> _lang_get_message('global_update')_</button>
+                            <button class="mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-sm" name="preview_newwin"><span class="glyphicon glyphicon-new-window"></span> _lang_get_message('global_open')_ </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-24 col-lg-24">
+                        <div class="loading"><img src="/prontus/cpan/imag/loader/gears.svg" alt="_lang_get_message('global_loading')_..." width="100"></div>
+                        <iframe id="iframe_preview" name="iframe_preview" src="about:blank" width="100%" height="100%" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer tbordernone">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn" data-dismiss="modal">_lang_get_message('global_close')_</button>
+            </div>
+        </div><!-- /.MODAL-CONTENT -->
+    </div><!-- /.MODAL-DIALOG -->
+</div><!-- /.MODAL -->

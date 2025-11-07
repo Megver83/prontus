@@ -1,0 +1,28 @@
+<!--SEO_ACTIVO-->
+<!--SEO_API_HABILITADO-->
+<div class="bordergray2 shadow panel mar-bot0 panel-primary panel-port-areas noradius noborder" id="analisis-seo">
+    <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2 over-hidden-y" role="tab" id="panel-derecho-analisis-seo-title">
+        <h5 class="panel-title collapsed" role="button" data-toggle="collapse" data-target="#panel-derecho-analisis-seo" aria-expanded="false" aria-controls="panel-derecho-analisis-seo">
+            <span>_lang_get_message('zona_seo_title')_ <span class="fas fa-question-circle" title="_lang_get_message('zona_seo_msg')_"> </span></span>
+            <span class="glyphicon glyphicon-chevron-left pull-right area-inactive"></span>
+            <span class="glyphicon glyphicon-chevron-down pull-right area-active"></span>
+        </h5>
+    </div>
+    <div id="panel-derecho-analisis-seo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="panel-derecho-analisis-seo-title" aria-expanded="false">
+        <div class="panel-body padding-top-0">
+            <div class="pad-top-bot15">
+                <div class="form-group">
+                    <button type="button" id="analizar-articulo" name="analizar-articulo" class="btn btn-xs hovwhite mar-lef-rig0 mar-top-bot7 int-nextblue nextblue noborder pad-lef-rig15 pad-top-bot4 radius15 txtnextwhite" >_lang_get_message('zona_seo_analyze_art')_ <span class="fas fa-search-plus"> </span></button>
+                </div>
+                <div class="form-group" id="resultados-analisis">
+                    %%macro(_analisis_seo.html)%%
+                    %%--macro(_analisis_linguistico.html)--%%
+                    %%macro(_analisis_previews.html)%%
+                    %%macro(_analisis_pagespeed.html)%%
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/SEO_API_HABILITADO-->
+<!--/SEO_ACTIVO-->

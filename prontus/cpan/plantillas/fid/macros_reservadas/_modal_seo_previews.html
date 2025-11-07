@@ -1,0 +1,48 @@
+<div class="modal fade" id="modal-google" tabindex="-1" role="dialog" data-keyboard="false" data-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title">_lang_get_message('modal_seo_previews_title_google')_</h4>
+            </div>
+            <div class="modal-body">
+                <div>
+                    <div class="btn-group" id="seleccion-preview" role="group" aria-label="Basic radio toggle button group">
+                        <input type="radio" id="seleccion-preview-mobile" class="btn-check" name="google-preview-tipo" value="mobile" id="seleccion-mobile"><label for="seleccion-preview-mobile" class="margin-right-15" checked="checked">_lang_get_message('modal_seo_previews_mobile')_</label>
+                        <input type="radio" id="seleccion-preview-desktop" class="btn-check" name="google-preview-tipo" value="desktop" id="seleccion-desktop"><label for="seleccion-preview-desktop">_lang_get_message('modal_seo_previews_desktop')_</label>
+                    </div>
+                    <p id="modal-google-mensaje"></p>
+                    <img src="/prontus/cpan/imag/loader/gears.svg" class="img-responsive iblock w100px modal-google-gears" alt="_lang_get_message('global_working')_&hellip;">
+                </div>
+                <div>
+                    <iframe id="google-preview-mobile" class="google-preview-results w100 noborder" title="_lang_get_message('modal_seo_previews_results_mobile')_"></iframe>
+                    <iframe id="google-preview-desktop" class="google-preview-results w100 noborder" title="_lang_get_message('modal_seo_previews_results_desktop')_"></iframe>
+                </div>
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" id="preview-google-close">_lang_get_message('global_close')_</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-facebook" tabindex="-1" role="dialog" data-keyboard="false" data-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title">_lang_get_message('modal_seo_previews_fb_title')_</h4>
+            </div>
+            <div class="modal-body">
+                <div>
+                    <p id="modal-facebook-mensaje"></p>
+                    <img src="/prontus/cpan/imag/loader/gears.svg" class="img-responsive iblock w100px modal-facebook-gears" alt="_lang_get_message('global_working')_&hellip;">
+                </div>
+                <div>
+                    <iframe id="facebook-preview" class="facebook-preview-results w100 noborder"  style="height: auto; height:470px;" title="_lang_get_message('modal_seo_previews_fb_results')_"></iframe>
+                </div>
+            </div>
+            <div class="noborder modal-footer">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" id="preview-facebook-close">_lang_get_message('global_close')_</button>
+            </div>
+        </div>
+    </div>
+</div>

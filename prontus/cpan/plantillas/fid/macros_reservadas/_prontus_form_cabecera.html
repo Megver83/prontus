@@ -1,0 +1,45 @@
+<!--CAPTCHA_OBLIGATORIO-->
+<input id="chk_form_captcha_enable" type="hidden" name="chk_form_captcha_enable" value="si">
+<!--/CAPTCHA_OBLIGATORIO-->
+<!--CAPTCHA_OBLIGATORIO_NO-->
+<div class="form-group">
+    <label for="form_subject">_lang_get_message('form_cabecera_use_captcha')_</label>
+    <input id="chk_form_captcha_enable" type="checkbox" name="chk_form_captcha_enable" value="si">
+    <span class="help-block pt8 nextita">_lang_get_message('form_cabecera_use_captcha_help')_</span>
+</div>
+<!--/CAPTCHA_OBLIGATORIO_NO-->
+<!--PROFILE_GROUP_FORM_VIEW-->
+%%macro(_prontus_form_backup.html)%%
+<!--/PROFILE_GROUP_FORM_VIEW-->
+<div class="form-group">
+    <label for="form_subject">_lang_get_message('form_cabecera_subject_admin')_</label>
+    <input type="text" id="form_subject" name="form_subject" size="60" value="%%form_subject%%" class="form-control">
+    <span class="help-block pt8 nextita">_lang_get_message('form_cabecera_subject_admin_help')_</span>
+</div>
+
+<input type="hidden" id="form_subject_auto" name="form_subject_auto" value="%%form_subject_auto%%">
+
+<div class="form-group">
+    <label for="form_admin" >_lang_get_message('form_cabecera_mail_to')_</label>
+    <input type="text" id="form_admin" name="form_admin" size="60" value="%%form_admin%%" class="form-control">
+    <span class="help-block pt8 nextita">_lang_get_message('form_cabecera_mail_to_help')_</span>
+</div>
+
+<div class="form-group">
+    <label for="form_from">_lang_get_message('form_cabecera_mail_from')_</label>
+    <input type="text" id="form_from" name="form_from" size="60" value="%%form_from%%" class="form-control">
+    <span class="help-block pt8 nextita">_lang_get_message('form_cabecera_mail_from_help')_</span>
+</div>
+<div class="form-group">
+    <label for="form_ext">_lang_get_message('form_cabecera_valid_extensions')_</label>
+    <input type="text" id="form_ext" name="form_ext" size="60" value="%%form_ext%%" class="form-control">
+    <span class="help-block pt8 nextita">_lang_get_message('form_cabecera_valid_extensions_help')_</span>
+</div>
+<div class="form-group">
+    <label for="cmb_form_admin_mail_plt">_lang_get_message('form_cabecera_template')_</label>
+    <select class="form-control noradius" name="cmb_form_admin_mail_plt" id="cmb_form_admin_mail_plt">
+        <option value="">_lang_get_message('form_cabecera_use_plaintext')_</option>
+        <!--FORM_MAIL_PLT--><option value="%%_form_mail_plt%%">%%_form_mail_plt%%</option><!--/FORM_MAIL_PLT-->
+    </select>
+    <span class="help-block pt8 nextita">_lang_get_message('form_cabecera_template_help')_</span>
+</div>

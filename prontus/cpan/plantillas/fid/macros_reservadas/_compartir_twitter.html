@@ -1,0 +1,25 @@
+<div id="posting_twitter_si" class="hide-element">
+    <div class="form-group hide-element" id="datosEnvioTwitter">
+        <label>_lang_get_message('compartir_rrss_last_response')_ </label>
+        <span style="font-weight:normal; font-size:12px; color:#0080C0;" id="twitterResponseText"></span>
+        <br>
+        <label>_lang_get_message('compartir_rrss_last_datetime')_ </label>
+        <span style="font-weight:normal; font-size:12px; color:#0080C0;" id="twitterTimeText"></span>
+    </div>
+    <div class="form-group" id="textoTwitter">
+        <label for="titularTwitter">_lang_get_message('compartir_twitter_tweet')_</label>
+        <input type="text" name="titularTwitter" id="titularTwitter" value="%%titularTwitter%%" class="form-control" maxlength="257">
+        <span class="help-block pt8 nextita">_lang_get_message('compartir_twitter_max_char_help')_ _lang_get_message('compartir_twitter_current_chars')_ <span id="totalTwitterChars">0</span>
+
+    </div>
+    <div class="form-group">
+        <label for="twitter_usar_img">_lang_get_message('compartir_twitter_attach_image')_</label>
+        <input type="checkbox" name="twitter_usar_img" id="twitter_usar_img" value="si" >
+
+        <span class="help-block pt8 nextita">_lang_get_message('compartir_twitter_image_help')_</span>
+    </div>
+    <button type="button" id="post_twitter" class="pt9 mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgreen nextgreen btn btn-primary" title="_lang_get_message('compartir_twitter_post')_" role="button"><i class="pt9 fab fa-twitter" aria-hidden="true"></i> _lang_get_message('compartir_twitter_post')_</button>
+</div>
+<div class="form-group" id="posting_twitter_no">
+    <p class="msg">_lang_get_message('compartir_twitter_disabled_help')_</p>
+</div>

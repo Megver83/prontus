@@ -1,0 +1,37 @@
+<div class="collapse navbar-collapse white-bg" id="prontus-menu-mobile">
+    <div class="nav navbar-nav">
+%%macro(common/menu_prontus.html, menu-mobile)%%
+        <div class="menu-heading pad-top-bot15 pad-lef-rig15 bbordergray2">
+            <i class="pt12 glyphicon glyphicon-user txtnextgray inblock w15 mid" aria-hidden="true"></i>
+            <a data-toggle="collapse" href="###id##-seo" aria-expanded="false" aria-controls="##id##-seo" class="inblock pt10 txtnextblack collapsed w80 mid">
+                <span class="pt12 over-hidden-x">%%_prontus_user_name%% (%%_prontus_user_perfil%%)</span>
+                <span class="indicator mid glyphicon txtnextgray2 glyphicon-menu-down pull-right"></span>
+                <span class="indicator mid glyphicon txtnextgray2 glyphicon-menu-right pull-right"></span>
+            </a>
+        </div>
+        <ul class="list-items nav collapse pad-lef-rig15" id="##id##-seo">
+            <!--ADMIN_ONLY-->
+            <li role="presentation">
+                <a class="crearAlerta bbordergray2 txtnextgray" href="#"><i class="pad-rig10 pt12 pull-left fas fa-bell" aria-hidden="true"></i>
+                    <span class="pt10 mid">_lang_get_message('global_create_alert')_</span>
+                </a>
+            </li>
+            <!--/ADMIN_ONLY-->
+            <li role="presentation">
+                <a class="cambiarClaveHead bbordergray2 txtnextgray" href="#"><i class="pad-rig10 pt12 pull-left fas fa-key" aria-hidden="true"></i>
+                    <span class="pt10 mid">_lang_get_message('global_change_password')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="cambiarIdiomaHead bbordergray2 txtnextgray" href="#"><i class="pad-rig10 pt12 pull-left fas fa-key" aria-hidden="true"></i>
+                    <span class="pt10 mid">_lang_get_message('global_change_language')_</span>
+                </a>
+            </li>
+            <li role="presentation">
+                <a class="cerrarSesionHead txtnextgray" href="#"><i class="pad-rig10 pt12 pull-left fas fa-sign-out-alt" aria-hidden="true"></i>
+                    <span class="pt10 mid">_lang_get_message('global_logout')_</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,151 @@
+<div class="mam form-group mar-bot25">
+    <div class="btn-group btn-group-md">
+        <button type="button"
+            class="pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig5 int-nextgray4 nextgray4 btn active"
+            id="mam-filter-all">
+            <i class="fas fa-list" aria-hidden="true"></i> _lang_get_message('mam_relato_view_all')_</button>
+        <button type="button"
+            class="pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig5 int-nextgray4 nextgray4 btn"
+            id="mam-filter-last">
+            <i class="fas fa-list" aria-hidden="true"></i> _lang_get_message('mam_relato_latest_10')_</button>
+    </div>
+    <button type="button"
+        class="mar-lef-rig5 hovgray radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen"
+        id="reload-mam">
+        <i class="fas fa-sync-alt" aria-hidden="true"></i> _lang_get_message('global_refresh')_</button>
+</div>
+<div class="mam row">
+    <div class="col-xs-24 col-lg-8 nopadding">
+        <div class="col-xs-12 nextgray2 bordergray2">_lang_get_message('mam_relato_col_datetime')_</div>
+        <div class="col-xs-12 nextgray2 bordergray2">_lang_get_message('mam_relato_col_image')_</div>
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 bordergray2 min-h350px mar-bot15">
+            <input type="hidden" name="_mam" value="1">
+            <input type="hidden" id="mam-id" value="">
+            <input type="hidden" id="mam-type" value="mam">
+            <button
+                class="mar-top15 mar-lef-rig0 h30px pad-top-bot4 noborder monlight radius15 noborder int-txtnextwhite txtnextwhite int-nextblue nextblue btn btn-xs"
+                id="actualizar-pub-mam" type="button"
+                title="_lang_get_message('mam_relato_swap_date')_">
+                <i class="fas fa-sync-alt" aria-hidden="true"></i> _lang_get_message('mam_relato_use_current_date')_
+            </button>
+            <div class="row">
+                <div class="w100 pad-lef-rig15 mar-top15 mar-bot10 col-xs-13 col-sm-24 col-md-12 date-selector">
+                    <div class="input-group">
+                        <span class="glyphicon glyphicon-calendar input-group-addon pad-lef-rig5 top-0 txtnextgray2 w30px"
+                        aria-hidden="true"></span>
+                        <input type="text" id="mam-date" class="noradius form-control campo_fecha" maxlength="10">
+                    </div>
+                </div>
+                <div class="w100 pad-lef-rig15 mar-top0 mar-bot0 col-xs-11 col-sm-24 col-md-12 date-selector">
+                    <div class="col-xs-21 col-sm-18 time-selector">
+                        <div class="input-group">
+                            <span class="glyphicon glyphicon-time input-group-addon mar-lef-rig5 pad-lef-rig5 top-0 txtnextgray2 w30px" aria-hidden="true"></span>
+                            <input type="text" id="mam-time" class="noradius form-control campo_hora_seg" maxlength="8">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 bordergray2 min-h350px">
+            <div class="fotofija-container noborder mar-lef-rig10 mar-lef0 mar-bot20">
+                <div class="fotofija mar-top-bot7 noradius noborder nextgray0" data-id="fotofija_mam">
+                    <input type="hidden" id="mam-img">
+                    <input type="hidden" id="mam-img-w">
+                    <input type="hidden" id="mam-img-h">
+                    <div id="recuadro_foto_mam" class="foto-recuadro ui-droppable"></div>
+                    <div class="botones pad-top-bot5 noradius noborder botones_port_80x80 hidden">
+                    </div>
+                </div>
+            </div>
+            <div>
+                <button type="button" id="remove-img-mam"
+                    class="btn txtnextwhite hovwhite radius15 noborder pad-top-bot7 pad-lef-rig18 int-nextgray4 nextgray4"
+                    title="Cancelar/Limpiar">
+                    <span class="fas fa-trash"></span>
+                    <span class="pt9"> _lang_get_message('mam_relato_remove')_</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="col-xs-24 col-lg-16 nopadding">
+        <div class="col-xs-19 col-md-20 nextgray2 bordergray2">_lang_get_message('mam_relato_col_text')_</div>
+        <div class="col-xs-5 col-md-4 nextgray2 bordergray2">_lang_get_message('global_actions')_</div>
+        <div class="col-xs-19 col-md-20 bordergray2 min-h350px">
+            <div class="row">
+                <div class="w100 pad-lef-rig15 mar-top5 mar-bot5 col-xs-13 col-sm-24 col-md-12 date-selector">
+                    <div class="input-group">
+                        <span class="cell-block fa-heading fa-solid input-group-addon txtnextgray2"
+                        aria-hidden="true"></span>
+                        <input type="text" id="mam-title" class="noradius form-control" maxlength="250">
+                    </div>
+                </div>
+            </div>
+            <textarea id="vtxt_mam" cols="100" rows="15"></textarea>
+        </div>
+        <div class="col-xs-5 col-md-4 bordergray2 min-h350px">
+            <div>
+                <button type="button" id="clean-mam"
+                    class="btn txtnextwhite hovwhite radius15 noborder pad-top-bot7 pad-lef-rig18 int-nextgray4 nextgray4 mar-top24"
+                    title="Cancelar/Limpiar">
+                    <span class="fas fa-broom"></span>
+                </button>
+            </div>
+            <div>
+                <button type="button" id="save-mam"
+                    class="btn txtnextwhite hovwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen mar-top24"
+                    title="Guardar Relato">
+                    <span class="fas fa-save"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mam row">
+    <div class="col-xs-2 col-md-2 col-lg-1 nextgray2 bordergray2">_lang_get_message('global_identifier')_</div>
+    <div class="col-xs-4 col-md-3 col-lg-3 nextgray2 bordergray2">_lang_get_message('mam_relato_col_datetime')_</div>
+    <div class="col-xs-4 col-md-4 col-lg-4 nextgray2 bordergray2">_lang_get_message('mam_relato_col_image')_</div>
+    <div class="col-xs-10 col-md-12 col-lg-14 nextgray2 bordergray2">_lang_get_message('mam_relato_col_text')_</div>
+    <div class="col-xs-4 col-md-3 col-lg-2 nextgray2 bordergray2">_lang_get_message('global_actions')_</div>
+</div>
+<div id="mam_list"></div>
+
+<script id="tpl_mam_list" type="text/template">
+<div class="row">
+    <input type="hidden" class="date" value="__date__">
+    <input type="hidden" class="height" value="__height__">
+    <input type="hidden" class="id" value="__id__">
+    <input type="hidden" class="img" value="__img__">
+    <input type="hidden" class="type" value="__type__">
+    <input type="hidden" class="time" value="__time__">
+    <input type="hidden" class="width" value="__width__">
+    <textarea class="title hidden">__title__</textarea>
+    <textarea class="txt hidden">__txt__</textarea>
+
+    <div class="col-xs-2 col-md-2 col-lg-1 bordergray2 h110px">__id__</div>
+    <div class="col-xs-4 col-md-3 col-lg-3 bordergray2 h110px">__date__ __time__</div>
+    <div class="col-xs-4 col-md-4 col-lg-4 bordergray2 h110px"><img class="w100" src="__img__" /></div>
+    <div class="col-xs-10 col-md-12 col-lg-14 bordergray2 h110px autoscrollver">
+        <strong>__title__</strong>
+        <div>__txt__</div>
+    </div>
+    <div class="col-xs-4 col-md-3 col-lg-2 bordergray2 h110px">
+        <button type="button"
+            class="btn edit-mam txtnextwhite hovwhite radius15 noborder pad-top-bot7 pad-lef-rig18 int-nextgray4 nextgray4 mar-top10"
+            title="_lang_get_message('mam_relato_edit')_">
+            <span class="fas fa-edit"></span>
+        </button>
+        <button type="button"
+            class="btn delete-mam txtnextwhite hovwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen mar-top10"
+            title="_lang_get_message('mam_relato_delete')_">
+            <span class="fas fa-trash"></span>
+        </button>
+    </div>
+</div>
+</script>
+
+<script>
+$(document).ready(function () {
+    MaM.init();
+})
+</script>

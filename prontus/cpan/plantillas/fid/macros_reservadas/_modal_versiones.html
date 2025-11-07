@@ -1,0 +1,33 @@
+<div id="old-version-tag" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="old-version-tag_label">
+    <div class="modal-dialog modal-xl" role="document">
+        <div class="nextgray pad-top-bot10 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="noborder modal-header pad-top-bot10">
+                <h4 class="modal-title" id="old-version-tag_label">_lang_get_message('modal_versiones_title')_</h4>
+            </div>
+            <div class="modal-body nextwhite pad-top-bot10">
+                <div class="row">
+                    <div class="col-xs-4">
+                        <label class="monreg pad-top10 pad-lef-rig0">_lang_get_message('modal_versiones_current_content')_</label>
+                    </div>
+                    <div class="col-xs-10 nopadding">
+                        <button id="prev-diff" class="w40px mar-lef5 h30px nextgray4 int-nextgray4 pad-bot4 icon-btn pull-left" title="_lang_get_message('modal_versiones_goto_prev')_">
+                            <span class="txtnextwhite pt14 fas fa-caret-up"></span>
+                        </button>
+                        <button id="next-diff" class="w40px mar-lef5 h30px nextgray4 int-nextgray4 pad-bot4 icon-btn pull-left" title="_lang_get_message('modal_versiones_goto_next')_">
+                            <span class="txtnextwhite pt14 fas fa-caret-down"></span>
+                        </button>
+                        <button type="button" data-dismiss="modal" class="pt9 mar-lef5 hovwhite radius15 txtnextwhite noborder pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn pull-left" title="_lang_get_message('global_cancel')_" role="button"><span class="fas fa-times"></span> _lang_get_message('global_cancel')_</button>
+                        <button type="button" id="apply-prev-version" class="pt9 mar-lef5 hovwhite radius15 txtnextwhite noborder pad-top-bot7 pad-lef-rig10 int-nextgreen nextgreen btn pull-left" title="_lang_get_message('modal_versiones_restore_this')_" role="button"><span class="fas fa-save"></span> _lang_get_message('modal_versiones_restore_this')_</button>
+                    </div>
+                    <div class="col-xs-3 nopadding">
+                        <label class="monreg pad-top10 pad-lef-rig0">_lang_get_message('modal_versiones_compare_with')_</label>
+                    </div>
+                    <div class="col-xs-7">
+                        <select class="form-control noradius monreg" id="old-versions-list"></select>
+                    </div>
+                </div>
+                <div id=old-version-tag-compare></div>
+            </div>
+        </div>
+    </div>
+</div>

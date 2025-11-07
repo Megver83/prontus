@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Prontus CMS - _lang_get_message('olvidopass_title')_</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/Captcha.class.js?ver=%%_prontus_version_corta%%"></script>
+    <!--OLVIDOPASS-->
+    <script src="/prontus/cpan/js-local/Recordarpass.class.js?ver=%%_prontus_version_corta%%"></script>
+    <!--/OLVIDOPASS-->
+    <!--OLVIDOPASS_RESET-->
+    <script src="/prontus/cpan/js-local/ComunesPass.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/ChangePass.class.js?ver=%%_prontus_version_corta%%"></script>
+    <!--/OLVIDOPASS_RESET-->
+</head>
+<body class="full-height-width nextblue monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-offset-5 col-sm-14 col-md-offset-8 col-md-8 col-lg-offset-9 col-lg-6">
+                <div class="text-center">
+                    <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="Logo Prontus CMS" title="Prontus CMS" />
+                </div>
+                <div class="panel panel bordergray2 shadow noradius">
+                    <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius">
+                        <strong>_lang_get_message('olvidopass_heading')_</strong>
+                    </div>
+                    <div class="panel-body pad-lef-rig30">
+                        <!--OLVIDOPASS-->
+                        <div class="box-olvidopass">
+                            <div class="alert alert-next-normal mar-top-bot20" role="alert">
+                                <p>_lang_get_message('olvidopass_text')_</p>
+                            </div>
+                            <div class="box-request-pwd mar-top-bot30">
+                                <form method="POST" action="" enctype="multipart/form-data" name="FrmRecordar" id="FrmRecordar">
+                                <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                <input type="hidden" name="_lang" value="%%_user_language%%">
+                                <div class="form-group">
+                                    <div class="row">
+                                        <div class="col-md-24 pad-top-bot10">
+                                            <label for="_usr">_lang_get_message('global_username')_</label>
+                                        </div>
+                                        <div class="col-md-2">
+                                            <span class="noborder input-group-addon nobg noradius"><i class="far fa-user txtnextgray" aria-hidden="true"></i></span>
+                                        </div>
+                                        <div class="col-md-22">
+                                            <input type="text" id="_usr" name="_usr" class="form-control" maxlength="30" value=""/>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row">
+                                        <div class="col-md-24 pad-top-bot10">
+                                            <label for="_code">_lang_get_message('olvidopass_code')_</label>
+                                        </div>
+                                        <div class="col-md-2">
+                                            <span class="noborder input-group-addon nobg noradius"><i class="fas fa-eye txtnextgray" aria-hidden="true"></i></span>
+                                        </div>
+                                        <div class="col-md-14">
+                                            <input name="_code" id="_code" type="text" size="15" maxlength="30" class="form-control">
+                                        </div>
+                                        <div class="col-md-8">
+                                            <span class="pull-right" id="prontus_captcha_content"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="text-center pad-top-bot20">
+                                    <a class="btn button-back hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4" href="#">
+                                        <span class="far fa-times-circle" aria-hidden="true"></span> _lang_get_message('global_cancel')_
+                                    </a>
+                                    <a class="btn button-send hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" href="#">
+                                        <span class="far fa-envelope " aria-hidden="true"></span> _lang_get_message('olvidopass_send_mail')_
+                                    </a>
+                                </div>
+                                </form>
+                            </div>
+                            <div class="progress loading-action hide-element">
+                                <div class="progress-bar progress-bar-striped active" role="progressbar" style="width: 100%">
+                                    <span>_lang_get_message('global_wait')_</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!--/OLVIDOPASS-->
+
+                        <!--OLVIDOPASS_RESET-->
+                        <div class="box-olvidopass">
+                            <div class="alert alert alert-next-normal mar-top-bot20" role="alert">
+                                <p><strong>_lang_get_message('olvidopass_change_heading')_</strong></p>
+                                <p>_lang_get_message('olvidopass_change_text1')_</p>
+                                <p>_lang_get_message('olvidopass_change_text2')_</p>
+                                <p></p>
+                            </div>
+                            <div class="box-new-pwd">
+                                <form method="POST" action="" enctype="multipart/form-data" name="FrmChangePass" id="FrmChangePass">
+                                <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                <input type="hidden" name="_token" value="%%_token%%"/>
+                                <input type="hidden" name="_usr" value="%%_usr%%"/>
+                                <input type="hidden" name="_lang" value="%%_user_language%%"/>
+                                <div class="form-group">
+                                    <label class="pad-top-bot10" for="_new_psw">* _lang_get_message('global_new_password')_</label>
+                                    <div class="input-group">
+                                        <span class="noborder input-group-addon nobg noradius"><i class="fas fa-lock txtnextgray" aria-hidden="true"></i></span>
+                                        <input type="password" id="_new_psw" name="_new_psw" class="form-control" maxlength="30">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="pad-top-bot10" for="_new_psw_confirm">* _lang_get_message('global_new_password_confirm')_</label>
+                                    <div class="input-group">
+                                        <span class="noborder input-group-addon nobg noradius"><i class="fas fa-lock txtnextgray" aria-hidden="true"></i></span>
+                                        <input type="password" id="_new_psw_confirm" name="_new_psw_confirm" class="form-control" maxlength="30" value=""/>
+                                    </div>
+                                </div>
+                                <div class="botonIngresar text-center pad-top-bot20">
+                                    <a class="btn button-back hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4" href="#">
+                                        _lang_get_message('global_cancel')_
+                                    </a>
+                                    <a class="btn button-send hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" href="#">
+                                        _lang_get_message('global_change_password')_
+                                    </a>
+                                </div>
+                                </form>
+                            </div>
+                            <div class="progress loading-action hide-element">
+                                <div class="progress-bar progress-bar-striped active" role="progressbar" style="width: 100%">
+                                    <span>_lang_get_message('global_wait')_</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!--/OLVIDOPASS_RESET-->
+                    </div>
+                </div>
+                <div id="box-alert" class="alert alert-next-crit hide-element" role="alert">
+                    <span class="glyphicon glyphicon-exclamation-sign" aria-hidden="true"></span>
+                    <span class="sr-only">_lang_get_message('global_error_title')_</span>
+                    <span class="msg"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

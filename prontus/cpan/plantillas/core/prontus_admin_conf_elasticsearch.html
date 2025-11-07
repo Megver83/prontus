@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_elastic_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- js prontus -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/EventosElasticSearch.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- navbar -->
+    %%macro(common/navbar.html)%%
+    <!-- /navbar -->
+    <!-- container-fluid -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_elastic_title_long')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios_validar" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-ELASTICSEARCH" id="frmCFG-ELASTICSEARCH" method="post">
+                                    <input type="hidden" name="_cfg" value="elasticsearch">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <input type="hidden" name="PRONTUS_DIR" value="">
+                                    <input type="hidden" name="RAW_DIR" value="">
+                                    <input type="hidden" name="URL_DIR" value="">
+                                    <input type="hidden" name="URL_SCOPE" value="">
+                                    <input type="hidden" name="ELASTICSEARCH_FIDS" value="%%elasticsearch_fids%%">
+                                    <input type="hidden" name="ELASTICSEARCH_TEXTVARS" value="%%elasticsearch_textvars%%">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_HABILITADO</h5>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="ELASTICSEARCH_HABILITADO" id="ELASTICSEARCH_HABILITADO_SI" value="SI" %%ELASTICSEARCH_HABILITADO_SI%%>
+                                                    <label for="ELASTICSEARCH_HABILITADO_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="ELASTICSEARCH_HABILITADO" id="ELASTICSEARCH_HABILITADO_NO" value="NO" %%ELASTICSEARCH_HABILITADO_NO%%>
+                                                    <label for="ELASTICSEARCH_HABILITADO_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_HOST</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_host')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_HOST" value="%%elasticsearch_host%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_HOST_PROTOCOL</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_host_protocol')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="ELASTICSEARCH_HOST_PROTOCOL" id="ELASTICSEARCH_HOST_PROTOCOL_HTTPS" value="https" %%elasticsearch_host_protocol_https%%>
+                                                    <label for="ELASTICSEARCH_HOST_PROTOCOL_HTTPS">_lang_get_message('conf_admin_global_use_https')_</label><br>
+
+                                                    <input type="radio" name="ELASTICSEARCH_HOST_PROTOCOL" id="ELASTICSEARCH_HOST_PROTOCOL_HTTP" value="http" %%elasticsearch_host_protocol_http%%>
+                                                    <label for="ELASTICSEARCH_HOST_PROTOCOL_HTTP">_lang_get_message('conf_admin_global_use_http')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_PORT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_port')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="number" name="ELASTICSEARCH_PORT" value="%%elasticsearch_port%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_INDEX</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_index')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_INDEX" value="%%elasticsearch_index%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_BATCH_CHUNK</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_batch_chunk')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="number" min=1 max=100 name="ELASTICSEARCH_BATCH_CHUNK" value="%%elasticsearch_batch_chunk%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_MAXCARS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_maxcars')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_MAXCARS" value="%%elasticsearch_maxcars%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FIDS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_fids')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_col_fid')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_col_index')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            %%elasticsearch_buscador_fids%%
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_TEXTVARS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_textvars')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-14 col-md-14">_lang_get_message('global_col_variable')_</div>
+                                                                <div class="col-xs-24 col-sm-4 col-md-4">_lang_get_message('global_col_potencia')_</div>
+                                                                <div class="col-xs-24 col-sm-6 col-md-6">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-body" id="textvars_listado">
+                                                            <!--LOOP_TEXTVARS-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-14 col-md-14">
+                                                                    <input type="text" value="%%textvar_valor%%" class="h30px noradius pad-top-bot4 form-control INPUT_TEXTVARS" id="elasticsearch_textvar_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-4 col-md-4">
+                                                                    <input type="number" min="1" max="4" value="%%textvar_valor_boost%%" class="h30px noradius pad-top-bot4 form-control INPUT_TEXTVARS_BOOST" id="elasticsearch_textvar_%%num%%_boost">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-6 col-md-6">
+                                                                    <input type="checkbox" value="%%textvar_valor%%" class="quitar_textvar" data-num-textvar="%%num%%">
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_TEXTVARS-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-14 col-md-14">
+                                                                    <input type="text" value="" class="h30px noradius pad-top-bot4 form-control INPUT_TEXTVARS">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-4 col-md-4">
+                                                                    <input type="number" value="" min="1" max="4" class="h30px noradius pad-top-bot4 form-control INPUT_TEXTVARS_BOOST">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-6 col-md-6"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <a href="#" class="button agregar_textvar">
+                                                                <span class="btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_SEARCH_META</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_search_meta')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="pad-top-bot10">
+                                                            <!--LOOP_SEARCH_META-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">##num##.
+                                                                    <input type="text" name="ELASTICSEARCH_SEARCH_META##num##" value="%%elasticsearch_search_meta##num##%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12"> _lang_get_message('global_col_type')_
+                                                                    <select name="ELASTICSEARCH_SEARCH_META##num##_TIPO" class="h30px noradius pad-top-bot4 form-control">
+                                                                        <option value="date" %%date_selected%%>_lang_get_message('global_col_date')_</option>
+                                                                        <option value="float" %%float_selected%%>_lang_get_message('global_col_numbe')_</option>
+                                                                    </select>
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_SEARCH_META-->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_METADATA_IMG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_metadata_img')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_METADATA_IMG" value="%%elasticsearch_metadata_img%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_METADATA</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_metadata')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="pad-top-bot10">
+                                                            <!--LOOP_METADATA-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24">##num##.
+                                                                    <input type="text" name="ELASTICSEARCH_METADATA##num##" value="%%elasticsearch_metadata##num##%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_METADATA-->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ARTÍCULOS PROMOCIONADOS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_arts_promocionados')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="pad-top-bot10">
+                                                            <!--LOOP_PROMOTED-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-6 col-md-6">##num##. _lang_get_message('global_col_term')_
+                                                                    <input type="text" name="ELASTICSEARCH_PROMOTED_TEXT##num##" value="%%elasticsearch_promoted_text##num##%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-18 col-md-18">timestamp
+                                                                    <input type="text" name="ELASTICSEARCH_PROMOTED_TS##num##" value="%%elasticsearch_promoted_ts##num##%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_PROMOTED-->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_RESPERPAG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_resperpag')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_RESPERPAG" value="%%elasticsearch_resperpag%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_TIPO_PAGINACION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_tipo_pag')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="ELASTICSEARCH_TIPO_PAGINACION" id="elasticsearch_tipo_paginacion_v0" value="0" %%elasticsearch_tipo_paginacion_v0%%>
+                                                    <label for="elasticsearch_tipo_paginacion_v0">_lang_get_message('conf_admin_global_type_pag_classic')_</label>
+                                                    <br>
+                                                    <span class="help-block">_lang_get_message('conf_admin_global_type_pag_classic_msg')_</span>
+                                                    <br>
+                                                    <br>
+                                                    <input type="radio" name="ELASTICSEARCH_TIPO_PAGINACION" id="elasticsearch_tipo_paginacion_v1" value="1" %%elasticsearch_tipo_paginacion_v1%%>
+                                                    <label for="elasticsearch_tipo_paginacion_v1">_lang_get_message('conf_admin_global_type_pag_short')_</label>
+                                                    <br>
+                                                    <span class="help-block">_lang_get_message('conf_admin_global_type_pag_short_msg')_</span>
+                                                    <br>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_PAGCORTA_MAXPAGS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_pagcorta_maxpags')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_PAGCORTA_MAXPAGS" value="%%elasticsearch_pagcorta_maxpags%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_MAXEXEC</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_maxexec')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_MAXEXEC" value="%%elasticsearch_maxexec%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_SEARCHTIPS_MAXRESULT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_searchtips_maxresult')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_SEARCHTIPS_MAXRESULT" value="%%elasticsearch_searchtips_maxresult%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_SEARCHTIPS_MINLEN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_searchtips_minlen')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_SEARCHTIPS_MINLEN" value="%%elasticsearch_searchtips_minlen%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_SEARCHTIPS_DURACION_CACHE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_searchtips_duracion_cache')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_SEARCHTIPS_DURACION_CACHE" value="%%elasticsearch_searchtips_duracion_cache%%" class="h30px noradius pad-top-bot4 form-control" maxlength="3">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ELASTICSEARCH_SEARCHTIPS_MAXREQUESTXIP</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_elastic_searchtips_maxrequestxip')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="ELASTICSEARCH_SEARCHTIPS_MAXREQUESTXIP" value="%%elasticsearch_searchtips_maxrequestxip%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /contenido .admin-port -->
+        </div>
+        <!-- /.row -->
+    </div>
+    <!-- /container-fluid -->
+    <!-- templates -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

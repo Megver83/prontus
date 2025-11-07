@@ -1,0 +1,114 @@
+<script>
+// _lang_get_message('edit_file_text_comment')_
+var snippets = JSON.parse('%%snippets_vars%%');
+</script>
+<div class="row form-group">
+    <div class="col-md-12">
+        <input type="hidden" name="_path_file" id="_path_file" value="%%path_file%%">
+        <input type="hidden" name="text_file" id="text_file" value="">
+        <div class="ruta">
+            <h3 class="mar-top-bot0">_lang_get_message('edit_file_text_editing')_: %%path_file_label%%</h3>
+        </div>
+    </div>
+    <div class="col-md-12">
+        <button type="button" class="btn pt9  txtnextwhite int-txtnextwhite hovwhite radius15 noborder  pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen pull-right" id="modal_guardar_archivo" title="_lang_get_message('global_save_current_file')_">
+            <span class="txtnextwhite int-txtnextwhite fas fa-save"></span> _lang_get_message('global_save')_
+        </button>
+        <!--CERRAR-->
+        <button type="button" class="mar-top-bot0 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-xs mar-rig5 pull-right" title="_lang_get_message('global_close_current_file')_" data-dismiss="modal">
+            <span class="txtnextwhite int-txtnextwhite fas fa-times"></span> _lang_get_message('global_close')_
+        </button>
+        <!--/CERRAR-->
+    </div>
+</div>
+<div class="row pad-top-bot10">
+    <div class="col-md-6 col-lg-6">
+        <select name="sel_marca_usr" class="noradius form-control form-control-sm" id="sel_marca_usr">
+            <option value="" selected="selected"> _lang_get_message('edit_file_text_fids_mark')_ </option>
+            %%marcas_usr_options%%
+        </select>
+    </div>
+    <div class="col-md-6 col-lg-6">
+        <select name="sel_marca_gral" id="sel_marca_gral" class="noradius form-control form-control-sm">
+            <option value="" selected="selected"> _lang_get_message('edit_file_text_reserved_marks')_ </option>
+            <option value="_server_name">_server_name</option>
+            <option value="_prontus_id">_prontus_id</option>
+            <option value="_file">_file</option>
+            <option value="_tsdir">_tsdir</option>
+            <option value="_ts">_ts</option>
+            <option value="_nomedic">_nomedic</option>
+            <option value="_alta">_alta</option>
+            <option value="_autor">_autor</option>
+            <option value="_fecha_fin">_fecha_fin</option>
+            <option value="_fecha_ini">_fecha_ini</option>
+            <option value="_fechac">_fechac</option>
+            <option value="_fechacshrt">_fechacshrt</option>
+            <option value="_fechaclong">_fechaclong</option>
+            <option value="_fechae">_fechae</option>
+            <option value="_fechap">_fechap</option>
+            <option value="_fechapshrt">_fechapshrt</option>
+            <option value="_fechaplong">_fechaplong</option>
+            <option value="_fid">_fid</option>
+            <option value="_horac">_horac</option>
+            <option value="_horae">_horae</option>
+            <option value="_horap">_horap</option>
+            <option value="_modtime">_modtime</option>
+            <option value="_multitag_seccion">_multitag_seccion</option>
+            <option value="_multitag_subtema">_multitag_subtema</option>
+            <option value="_multitag_tema">_multitag_tema</option>
+            <option value="_nom_seccion1">_nom_seccion1</option>
+            <option value="_nom_seccion2">_nom_seccion2</option>
+            <option value="_nom_seccion3">_nom_seccion3</option>
+            <option value="_nom_subtema1">_nom_subtema1</option>
+            <option value="_nom_subtema2">_nom_subtema2</option>
+            <option value="_nom_subtema3">_nom_subtema3</option>
+            <option value="_nom_tema1">_nom_tema1</option>
+            <option value="_nom_tema2">_nom_tema2</option>
+            <option value="_nom_tema3">_nom_tema3</option>
+            <option value="_plt">_plt</option>
+            <option value="_seccion1">_seccion1</option>
+            <option value="_seccion2">_seccion2</option>
+            <option value="_seccion3">_seccion3</option>
+            <option value="_slug">_slug</option>
+            <option value="_subtema1">_subtema1</option>
+            <option value="_subtema2">_subtema2</option>
+            <option value="_subtema3">_subtema3</option>
+            <option value="_tagnames">_tagnames</option>
+            <option value="_tags">_tags</option>
+            <option value="_tax">_tax</option>
+            <option value="_tema1">_tema1</option>
+            <option value="_tema2">_tema2</option>
+            <option value="_tema3">_tema3</option>
+            <option value="_txt_bajada">_txt_bajada</option>
+            <option value="_bajada">_bajada</option>
+            <option value="_txt_titular">_txt_titular</option>
+            <option value="_titular">_titular</option>
+            <option value="_url">_url</option>
+            <option value="_users_id">_users_id</option>
+        </select>
+    </div>
+    <div class="col-md-6 col-lg-6">
+        <select name="sel_marca_ctrl" id="sel_marca_ctrl" class="noradius form-control form-control-sm">
+            <option value="" selected="selected"> _lang_get_message('edit_file_text_control_marks')_ </option>
+            <option value="if,istag">if(param)</option>
+            <option value="nif,istag">nif(param)</option>
+            <option value="macro">macro(file)</option>
+            <!--MARCAS_PORT-->
+            <option value="loop,istag">loop(n)</option>
+            <option value="ifv,istag">ifv(div,res)</option>
+            <option value="ifvc,istag">ifvc(div,res)</option>
+            <option value="nifv,istag">nifv(div,res)</option>
+            <!--/MARCAS_PORT-->
+        </select>
+    </div>
+    <div class="col-md-6 col-lg-6 text-center">
+        <select name="sel_snippet" id="sel_snippet" class="noradius form-control form-control-sm">
+            <option value="" selected="selected"> _lang_get_message('edit_file_text_snippets')_ </option>
+            %%snippets_options%%
+        </select>
+        <a href="#" id="showHelpSnippet" class="mar-top-bot5 col-md-24 col-lg-24 hovgray radius15 noborder txtnextgray2 pad-top-bot0 pad-lef-rig10 int-nextgray2 nextgray2 btn btn-xs link-scroll tipo-normal" title="_lang_get_message('edit_file_text_snippets_click')_">_lang_get_message('edit_file_text_what_is_this')_</a>
+    </div>
+</div>
+<div id="ace-editor-container">
+    <div class="mar-top-bot15 row editor " id="ace-editor">%%text_file%%</div>
+</div>

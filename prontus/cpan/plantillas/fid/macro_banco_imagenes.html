@@ -1,0 +1,53 @@
+<div class="row item mar-top-bot15 mar-top0 noborder %%size_limit_alert_container%%">
+    <div class="pad-lef-rig0 col-xs-24 col-sm-12 col-md-12 col-lg-12">
+        <div class="foto-layer hide-element">
+            <div class="glyphicon glyphicon-remove"></div>
+        </div>
+        <div class="foto noradius noborder nextgray0">
+        <!--FOTO_ICONIZADA-->
+            <div class="foto-container noradius noborder nextgray0">
+              <img class="fotodrag %%size_limit_alert%%" id="%%nom_campo%%" alt="_lang_get_message('global_image')_ %%nom_campo%%" data-src="%%path_friendly_foto%%" data-w="%%wfoto%%" data-h="%%hfoto%%" data-nomfoto="%%nom_foto%%" src="/prontus/cpan/imag/logo/prontus-logo-260x100.png"/>
+            </div>
+            <div class="pt8 foto-dim">%%wfoto%% x %%hfoto%% px</div>
+        <!--/FOTO_ICONIZADA-->
+        </div>
+    </div>
+    <div class="pad-lef-rig0 col-xs-24 col-sm-12 col-md-12 col-lg-12">
+        <div class="cen foto-info %%size_limit_alert%%">
+            <div class="row">
+                <div class="col-xs-24 pt8"><strong>_lang_get_message('global_col_type')_</strong>: %%foto_ext%%</div>
+                <div class="col-xs-24 pt8">%%tamano%%</div>
+            </div>
+            <!--FOTO_SIN_USAR-->
+            <div class="row">
+                <div class="col-xs-24">
+                    <span class="label label-warning sin-usar">_lang_get_message('banco_imagenes_unused')_</span>
+                </div>
+            </div>
+            <!--/FOTO_SIN_USAR-->
+        </div>
+    </div>
+    <div class="pad-lef-rig0 wauto cen" >
+        <div class="mar-top-bot10 btn-group banco-acciones %%nom_campo%%">
+            <button type="button" class="mar-lef-rig0 w25px h25px noborder monlight hovgray circleradius int-txtnextgray2 txtnextgray2 pad-top-bot4 int-nextgray2 nextgray2 btn btn-default btn-xs" title="_lang_get_message('banco_imagenes_assign')_" data-namespace="mediamanager" data-event="click" data-method="bancoimg.actions.showFotoFijaTarget" data-relpath="%%relpath_foto%%" data-wfoto="%%wfoto%%" data-hfoto="%%hfoto%%">
+                <span class="int-txtnextgray2 txtnextgray2 glyphicon glyphicon-arrow-left"></span>
+            </button>
+            <button type="button" class="mar-lef-rig0 w25px h25px noborder monlight hovgray circleradius int-txtnextgray2 txtnextgray2 pad-top-bot4 int-nextgray2 nextgray2 btn btn-default btn-xs" data-namespace="mediamanager" data-event="click" data-method="actions.copyUrlImg" data-relpath="%%path_friendly_foto%%" data-modaltitle="%%wfoto%%x%%hfoto%%px, %%foto_ext%%, %%tamano%%" title="_lang_get_message('global_copy_url')_">
+                <span class="int-txtnextgray2 txtnextgray2 fa-solid fa-link"></span>
+            </button>
+            <button type="button" class="mar-lef-rig0 w25px h25px noborder monlight hovgray circleradius int-txtnextgray2 txtnextgray2 pad-top-bot4 int-nextgray2 nextgray2 btn btn-default btn-xs" data-namespace="mediamanager" data-event="click" data-method="actions.showImgViewer" data-relpath="%%path_friendly_foto%%" data-modaltitle="%%wfoto%%x%%hfoto%%px, %%foto_ext%%, %%tamano%%" title="_lang_get_message('banco_imagenes_view')_">
+                <span class="int-txtnextgray2 txtnextgray2 glyphicon glyphicon-zoom-in"></span>
+            </button>
+            <button type="button" class="mar-lef-rig0 w25px h25px noborder monlight hovgray circleradius int-txtnextgray2 txtnextgray2 pad-top-bot4 int-nextgray2 nextgray2 btn btn-default btn-xs" data-namespace="mediamanager" data-event="click" data-method="fotofija.actions.edit" data-relfoto="%%relpath_foto%%" data-wfoto="%%wfoto%%" data-hfoto="%%hfoto%%" title="_lang_get_message('banco_imagenes_edit')_" %%disable_edit%%>
+                <span class="int-txtnextgray2 txtnextgray2 glyphicon glyphicon-pencil"></span>
+            </button>
+            <button type="button" class="mar-lef-rig0 w25px h25px noborder monlight hovgray circleradius int-txtnextgray2 txtnextgray2 pad-top-bot4 int-nextgray2 nextgray2 btn btn-default btn-xs deleteFoto" data-namespace="mediamanager" data-event="click" data-method="bancoimg.actions.deleteFoto" data-nomfoto="%%nom_campo%%" data-relfoto="%%relpath_foto%%" title="_lang_get_message('banco_imagenes_mark_deletion')_" data-toggle="tooltip" data-placement="top">
+                <span class="int-txtnextgray2 txtnextgray2 glyphicon glyphicon-trash"></span>
+            </button>
+        </div>
+    </div>
+    <input name="_borr_%%nom_campo%%" value="S" type="checkbox" class="hidden" />
+    <input name="_hidd_%%nom_campo%%" value="%%nom_foto%%" type="hidden" />
+    <input name="_path_%%nom_campo%%" value="%%relpath_foto%%" type="hidden" />
+    <input name="%%nom_campo%%" type="hidden" />
+</div>

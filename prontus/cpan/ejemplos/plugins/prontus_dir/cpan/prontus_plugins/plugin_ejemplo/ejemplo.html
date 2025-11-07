@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Prontus - Plugins | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+
+    <!-- ARCHIVOS CSS DEL PLUGIN -->
+    <link type="text/css" rel="stylesheet" media="all" href="/%%_prontus_id%%/cpan/prontus_plugins/plugin_ejemplo/css/plugin_ejemplo.css?ver=%%_prontus_version_corta%%">
+
+    <!-- ARCHIVOS JS DEL PLUGIN -->
+    <script src="/%%_prontus_id%%/cpan/prontus_plugins/plugin_ejemplo/js-local/Plugin_ejemplo.class.js?ver=%%_prontus_version_corta%%"></script>
+
+</head>
+
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix">
+                    <div class="col-xs-24">
+                        <h3 class="pull-left">Prontus Plugins - %%plugin_nombre%%</h3>
+                    </div>
+                </div>
+                <div class="row bbordergray2 pad-top-bot5"></div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="row rowfix mar-top15">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <div class="content">
+                            <div class="nextwhite">
+                                <div class="pad-lef-rig10 pad-top-bot7">
+                                    <h3 id="test-title">Nombre del plugin: %%plugin_nombre%%</h3>
+                                </div>
+                                <div class="pad-top-bot10">
+                                    <div class="nextwhite">
+                                        <div class="pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">Descripción: %%plugin_descripcion%%</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">Versión del plugin: %%plugin_version%%</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">Es plugin embebido: %%plugin_embebido%%</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">Es plugin habilitado: %%plugin_habilitado%%</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- FIN CONTENIDO PRINCIPAL -->
+        </div>
+        <!-- /CONTENIDO .ADMIN-PORT -->
+    </div>
+    <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+
+</html>

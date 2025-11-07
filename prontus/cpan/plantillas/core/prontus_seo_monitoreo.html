@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>_lang_get_message('seo_monitoreo_title')_ | %%_prontus_id%%</title>
+        %%macro(common/head.html)%%
+    </head>
+    <body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+        <!-- navbar -->
+        %%macro(common/navbar.html)%%
+        <!-- /navbar -->
+        <!-- container-fluid -->
+        <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="full-height row">
+                <!-- sidebar -->
+                %%macro(common/sidebar.html)%%
+                <!-- /sidebar -->
+                <!-- contenido -->
+                <div class="full-height pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                    <div class="row rowfix">
+                        <div class="col-xs-24"><h3 class="pull-left">_lang_get_message('seo_monitoreo_title')_</h3></div>
+                    </div>
+                    <div class="row bbordergray2 pad-top-bot5"></div>
+                    <!-- INICIO CONTENIDO PRINCIPAL -->
+                    <div class="row rowfix">
+                        <div class="pad-lef-rig0 col-xs-24">
+                            <div class="content">
+
+                                <div class="pad-top-bot10 pad-lef-rig10 ">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('seo_monitoreo_sitemaps_label')_</div>
+                                    <div class="nextwhite pad-lef-rig10 pad-top-bot10">
+                                        <p class="alert-next-normal mar-top-bot10">_lang_get_message('seo_monitoreo_sitemaps_status')_</p>
+                                        <p>_lang_get_message('seo_monitoreo_config_before_link')_ <a href="/cgi-cpn/prontus_admin_conf_sitemap.cgi?_prontus_id=%%_prontus_id%%">_lang_get_message("seo_monitoreo_config_link_text")_</a></p>
+                                        <ul class="list-group">
+                                        <li class="list-group-item">_lang_get_message('seo_monitoreo_sitemaps_label')_: %%estado_sitemaps_pags%%</li>
+                                        <li class="list-group-item">_lang_get_message('seo_monitoreo_sitemaps_news_label')_: %%estado_sitemaps_news%%</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="pad-top-bot10 pad-lef-rig10 ">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('seo_monitoreo_robots_label')_</div>
+                                    <div class="nextwhite pad-lef-rig10 pad-top-bot10">
+                                        <p class="alert-next-normal mar-top-bot10">_lang_get_message('seo_monitoreo_robots_config_before_link')_ <a id="seo-robots" href="/cgi-cpn/prontus_seo_robots.cgi?_prontus_id=%%_prontus_id%%"></a>_lang_get_message('seo_monitoreo_robots_label')_</a></p>
+                                        <p>%%estado_archivo_robots%%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FIN CONTENIDO PRINCIPAL -->
+                </div>
+                <!-- /contenido .admin-port -->
+            </div><!-- /.row -->
+        </div><!-- /container-fluid -->
+        <!-- templates -->
+        %%macro(common/footer_prontus.html)%%
+    </body>
+</html>

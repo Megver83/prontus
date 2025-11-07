@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('admin_dropbox_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/EventosDropbox.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('admin_dropbox_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-DROPBOX" id="frmCFG-DROPBOX" method="post">
+                                    <input type="hidden" name="_cfg" value="dropbox">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <input type="hidden" name="DROPBOX_CUSTOM_DIR" value="">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>DROPBOX</h5>
+                                                    <span class="help-block">_lang_get_message('admin_dropbox_msg')_
+                                                        <a href="https://www.dropbox.com" target="_blank" rel="noopener noreferrer">Dropbox</a>.</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="DROPBOX" id="DROPBOX_SI" value="SI" %%dropbox_si%%>
+                                                    <label for="DROPBOX_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="DROPBOX" id="DROPBOX_NO" value="NO" %%dropbox_no%%>
+                                                    <label for="DROPBOX_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>DROPBOX_FILEXT_EXCLUDE</h5>
+                                                    <span class="help-block">_lang_get_message('admin_dropbox_filext_exclude')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="DROPBOX_FILEXT_EXCLUDE" value="%%dropbox_filext_exclude%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>DROPBOX_CUSTOM_DIR</h5>
+                                                    <span class="help-block">_lang_get_message('admin_dropbox_custom_dir')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div id="dropbox_customdir">
+                                                        <!--LOOP_DROPBOX_CUSTOMDIR-->
+                                                        <input type="text" name="INPUT_DROPBOX_CUSTOM_DIR[]" value="%%customdir%%" class="h30px noradius pad-top-bot4 form-control">
+                                                        <!--/LOOP_DROPBOX_CUSTOMDIR-->
+                                                        <input type="text" name="INPUT_DROPBOX_CUSTOM_DIR[]" value="" class="h30px noradius pad-top-bot4 form-control">
+                                                    </div>
+                                                    <div class="boton-gris3 aleft">
+                                                        <a href="#" class="button add_dropbox">
+                                                            <span class="btn btn-sm  button-options mar-lef-rig0 mar-top-bot5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- DROPBOX -->
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24">_lang_get_message('admin_dropbox_auth_title')_<br>
+                                                <span>_lang_get_message('admin_dropbox_auth_desc')_</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>DROPBOX_APPNAME</h5>
+                                                <span class="help-block">_lang_get_message('admin_dropbox_auth_app_name')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="text" name="DROPBOX_APPNAME" value="%%dropbox_appname%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>DROPBOX_CLIENT_ID</h5>
+                                                <span class="help-block">_lang_get_message('admin_dropbox_auth_client_id')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="text" name="DROPBOX_CLIENT_ID" value="%%dropbox_client_id%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>DROPBOX_CLIENT_SECRET</h5>
+                                                <span class="help-block">_lang_get_message('admin_dropbox_auth_client_secret')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="password" name="DROPBOX_CLIENT_SECRET" value="%%dropbox_client_secret%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm mostrar_secret" title="%%_lang_get_message('global_hide_show_pwd')">
+                                                <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>1. DROPBOX_AUTHORIZATION_CODE</h5>
+                                                <span class="help-block">_lang_get_message('admin_dropbox_auth_code_1')_ <a href="https://www.dropbox.com/oauth2/authorize?client_id=%%dropbox_client_id%%&response_type=code&token_access_type=offline" target="_blank">_lang_get_message('admin_dropbox_auth_code_2')_</a>_lang_get_message('admin_dropbox_auth_code_3')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="password" id="DROPBOX_AUTHORIZATION_CODE" name="DROPBOX_AUTHORIZATION_CODE" value="%%dropbox_authorization_code%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm mostrar_secret" title="%%_lang_get_message('global_hide_show_pwd')">
+                                                <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot5 row rowfix">
+                                            <div class="col-xs-24 col-sm-16 col-md-14">
+                                                <h5>2. DROPBOX_REFRESH_TOKEN</h5>
+                                                <span class="help-block">_lang_get_message('admin_dropbox_refresh_token_1')_ <a href="#" data-url="/cgi-cpn/prontus_get_dropbox_tokens.cgi?_prontus_id=%%_prontus_id%%&amp;token=refresh" id="obtener_dropbox_refresh_token">_lang_get_message('admin_dropbox_refresh_token_2')_</a>_lang_get_message('admin_dropbox_refresh_token_3')_</span>
+                                            </div>
+                                            <div class="col-xs-24 col-sm-8 col-md-10">
+                                                <input type="password" name="DROPBOX_REFRESH_TOKEN" id="DROPBOX_REFRESH_TOKEN" value="%%dropbox_refresh_token%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm mostrar_secret" title="%%_lang_get_message('global_hide_show_pwd')">
+                                                <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('admin_schema_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/validator.min.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Schema.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- navbar -->
+    %%macro(common/navbar.html)%%
+    <!-- /navbar -->
+    <!-- container-fluid -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 artic-search">
+                <div class="row">
+                    <div class="col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('admin_schema_title')_</h3>
+                    </div>
+                </div>
+                <div class="row pad-bot5 bbordergray2"></div>
+                <div class="pad-top-bot5 row row-no-gutters">
+                    <div class="col-xs-24 col-sm-16 col-md-14">
+                        <h5>_lang_get_message('admin_schema_conf_port')_</h5>
+                        <span class="help-block">_lang_get_message('admin_schema_conf_port_msg')_</span>
+                    </div>
+                </div>
+                <form name="schema-form" id="schema-form" method="post">
+                    <input type="hidden" name="_prontus_id" value="next">
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_site_name')_</span>
+                                <input type="text" name="site_name" id="site_name" class="form-control h35px" value="%%site_name%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_site_ppal_url')_</span>
+                                <input type="text" name="site_url" id="site_url" class="form-control h35px" value="%%site_url%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_logo_url')_</span>
+                                <input type="text" name="logo_url" id="logo_url" class="form-control h35px" value="%%logo_url%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_organization_name')_</span>
+                                <input type="text" name="publisher_name" id="publisher_name" class="form-control h35px" value="%%publisher_name%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_url_tw')_</span>
+                                <input type="text" name="twitter_url" id="twitter_url" class="form-control h35px" value="%%twitter_url%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_url_fb')_</span>
+                                <input type="text" name="facebook_url" id="facebook_url" class="form-control h35px" value="%%facebook_url%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_url_search')_</span>
+                                <input type="text" name="url_buscador" id="url_buscador" class="form-control h35px" value="%%url_buscador%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_query_input_search')_</span>
+                                <input type="text" name="query_input" id="query_input" class="form-control h35px" value="%%query_input%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row pad-bot5 bbordergray2"></div>
+                    <div class="pad-top-bot5 row row-no-gutters">
+                        <div class="col-xs-24 col-sm-16 col-md-14">
+                            <h5>_lang_get_message('admin_schema_conf_art')_</h5>
+                            <span class="help-block">_lang_get_message('admin_schema_conf_art_msg')_</span>
+                        </div>
+                    </div>
+                    <div class="pad-top-bot5 row row-no-gutters">
+                        <div class="col-xs-24 col-sm-6">
+                            <h5>_lang_get_message('admin_schema_type_arts')_</h5>
+                            <span class="help-block">_lang_get_message('admin_schema_type_arts_msg')_</span>
+                        </div>
+                        <div class="col-xs-24 col-sm-6">
+                            <select id="data_type_art" name="data_type_art" class="h30px noradius pad-top-bot4 form-control">
+                                <option value="NewsArticle" %%data-type1%%>NewsArticle</option>
+                                <option value="Video" %%data-type2%%>Video</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row hide-element NewsArticle schema">
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_art_url')_</span>
+                                <input type="text" name="url_articulo" id="url_articulo" class="form-control h35px" value="%%url_articulo%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_art_title')_</span>
+                                <input type="text" name="titular_articulo" id="titular_articulo" class="form-control h35px" value="%%titular_articulo%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_art_date')_</span>
+                                <input type="text" name="artic_date" id="artic_date" class="form-control h35px" value="%%artic_date%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_art_imag')_</span>
+                                <input type="text" name="imagen_articulo" id="imagen_articulo" class="form-control h35px" value="%%imagen_articulo%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_author_type')_</span>
+                                <input type="text" name="tipo_autor" id="tipo_autor" class="form-control h35px" value="%%tipo_autor%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_author_art')_</span>
+                                <input type="text" name="autor_articulo" id="autor_articulo" class="form-control h35px" value="%%autor_articulo%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row hide-element Video schema">
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_video_name')_</span>
+                                <input type="text" name="nombre_video" id="nombre_video" class="form-control h35px" value="%%nombre_video%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_video_description')_</span>
+                                <input type="text" name="desc_video" id="desc_video" class="form-control h35px" value="%%desc_video%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_video_thumb')_</span>
+                                <input type="text" name="thumbnail_video" id="thumbnail_video" class="form-control h35px" value="%%thumbnail_video%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_video_url')_</span>
+                                <input type="text" name="url_video" id="url_video" class="form-control h35px" value="%%url_video%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_video_embed')_</span>
+                                <input type="text" name="url_embed_video" id="url_embed_video" class="form-control h35px" value="%%url_embed_video%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_video_date')_</span>
+                                <input type="text" name="date_video" id="date_video" class="form-control h35px" value="%%date_video%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                        <div class="col-xs-24 col-sm-12 mar-bot10 mar-top-bot20">
+                            <div class="input-group">
+                                <span class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('admin_schema_video_duration')_</span>
+                                <input type="text" name="duration_video" id="duration_video" class="form-control h35px" value="%%duration_video%%" aria-describedby="title-label">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pad-top-bot10">
+                        <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_schema" name="cancelar" title="_lang_get_message('global_cancel')_">
+                           <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                        <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_schema" name="guardar" title="_lang_get_message('global_save')_">
+                           <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <!-- /contenido .admin-port -->
+    </div>
+    <!-- /container-fluid -->
+    %%macro(common/loading.html)%%
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

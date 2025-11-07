@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>_lang_get_message('seo_robots_title')_ | %%_prontus_id%%</title>
+        %%macro(common/head.html)%%
+
+        <script src="/prontus/cpan/js-local/EditorRobots.class.js?ver=%%_prontus_version_corta%%"></script>
+        <script src="/prontus/cpan/js-local/EditorRobots_funciones.js?ver=%%_prontus_version_corta%%"></script>
+        <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+
+        <script src="/prontus/cpan/ace/ace.js?ver=%%_prontus_version_corta%%" charset="utf-8"></script>
+        <script src="/prontus/cpan/ace/theme-chrome.js?ver=%%_prontus_version_corta%%"></script>
+        <script src="/prontus/cpan/ace/mode-prontus.js?ver=%%_prontus_version_corta%%"></script>
+
+        <script src="/prontus/cpan/ace/ext-language_tools.js?ver=%%_prontus_version_corta%%"></script>
+
+
+        <script>
+        $(document).ready(function () {
+            EditorRobots.init();
+        });
+        </script>
+
+    </head>
+    <body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+        <!-- navbar -->
+        %%macro(common/navbar.html)%%
+        <!-- /navbar -->
+        <!-- container-fluid -->
+        <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="full-height row">
+                <!-- sidebar -->
+                %%macro(common/sidebar.html)%%
+                <!-- /sidebar -->
+                <!-- contenido -->
+                <div class="full-height pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                    <div class="row rowfix">
+                        <div class="col-xs-24"><h3 class="pull-left">_lang_get_message('seo_robots_title')_</h3></div>
+                    </div>
+                    <div class="row bbordergray2 pad-top-bot5"></div>
+                    <div class="row pad-bot5 bbordergray2">
+                        <div class="col-sm-24 col-md-24 col-lg-24">
+                            <div class="alert alert-next-normal hide-element" id="concurrency"></div>
+                            <div class="get_message"></div>
+                        </div>
+                    </div>
+                    <!-- INICIO CONTENIDO PRINCIPAL -->
+                    <div class="row rowfix">
+                        <div class="col-xs-24">
+                            <div id="msg-global-edit" class="col-xs-24 msg-global"></div>
+                        </div>
+                        <form method="post" action="prontus_edit_guardar.cgi" enctype="multipart/form-data" name="f" id="form-editor">
+                            <input type="hidden" name="_curr_dir" id="_curr_dir" value="/">
+                            <input type="hidden" name="action" id="action" value="">
+                            <input type="hidden" name="nom_new_file" id="nom_new_file" value="robots.txt">
+                            <input type="hidden" name="type_item" id="type_item" value="file">
+                            <input type="hidden" name="_prontus_id" id="_prontus_id" value="%%_prontus_id%%">
+                            <input type="hidden" name="_path_file" id="_path_file" value="/robots.txt">
+                            <div class="pad-lef-rig0 col-xs-24">
+                                <div class="content">
+                                    <div class="pad-top-bot10 pad-lef-rig10 ">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('seo_robots_label')_</div>
+                                        <div class="nextwhite pad-lef-rig10 pad-top-bot10">
+                                            <div class="row form-group">
+                                                <div class="col-md-12">
+                                                    <input type="hidden" name="text_file" id="text_file" value="robots.txt">
+                                                    <!--borrar-->
+                                                    <button type="button" class="mar-top-bot0  mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-xs" id="modal_borrar_archivo" title="_lang_get_message('seo_robots_delete_button_title')_">
+                                                        <span class="txtnextwhite int-txtnextwhite fas fa-trash"></span> _lang_get_message('seo_robots_delete_button')_
+                                                    </button>
+                                                    <!--/borrar-->
+                                                    <!--template-->
+                                                    <button type="button" class="mar-top-bot0 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-xs" id="modal_template_archivo">
+                                                        <span class="txtnextwhite int-txtnextwhite fas fa-copy"></span> _lang_get_message('seo_robots_create_from_template')_
+                                                    </button>
+                                                    <!--/template-->
+                                                    <button type="button" class="btn pt9  txtnextwhite int-txtnextwhite hovwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" id="modal_guardar_archivo" title="_lang_get_message('seo_robots_save_button_title')_">
+                                                        <span class="txtnextwhite int-txtnextwhite fas fa-save"></span> _lang_get_message('seo_robots_save_button')_
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="mar-top-bot15 row editor " id="ace-editor">%%robots_file%%</div>
+                                        </div>
+
+                                        <div class="nextwhite pad-lef-rig10 pad-top-bot10">
+                                            <p class="alert-next-normal mar-top-bot10">_lang_get_message('seo_robots_file_status_pre_link')_ <a href="/robots.txt" target="_blank">robots.txt</a></p>
+                                            <div id="validacion-robots">%%estado_archivo_robots%%</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <!-- FIN CONTENIDO PRINCIPAL -->
+                </div>
+                <!-- /contenido .admin-port -->
+            </div><!-- /.row -->
+        </div><!-- /container-fluid -->
+        <!-- templates -->
+        %%macro(common/footer_prontus.html)%%
+    </body>
+</html>

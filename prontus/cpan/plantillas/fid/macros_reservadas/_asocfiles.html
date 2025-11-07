@@ -1,0 +1,37 @@
+<!--MODAL_UPLOAD_ASOCFILE-->
+<div class="modal fade " tabindex="-1" role="dialog" id="modal_upload_asocfile">
+    <div class="modal-dialog" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="modal-header noborder">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_"><span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title">_lang_get_message('multimedia_upload_attachment')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <p>_lang_get_message('multimedia_upload_attachment_help1')_ <strong class="upload-asocfile-label">_lang_get_message('multimedia_upload_attachment_label1')_</strong>:</p>
+                <div class="upload-asocfile-filename lef pad-top-bot20 w100 hauto">
+                    <strong>_lang_get_message('global_col_name')_</strong>: <span class="filename"></span> -  <strong>_lang_get_message('global_col_type')_</strong>: <span class="size"></span>
+                </div>
+                <div class="progress">
+                    <div class="noradius progress-bar upload-asocfile-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 0%; min-width: 25px;">
+                    0%
+                    </div>
+                </div>
+                <input type="hidden" id="asocfile-id" value="">
+            </div>
+            <div class="modal-footer noborder">
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgrgray4 nextgray4 btn btn-sm " data-namespace="asocfile" data-event="click" data-method="actions.closeModal"><span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_close')_</button>
+                <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm" data-namespace="asocfile" data-event="click" data-method="upload.actions.processQueue"><span class="txtnextwhite int-txtnextwhite fas fa-upload"></span> _lang_get_message('global_upload_file_label')_</button>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!--/MODAL_UPLOAD_ASOCFILE-->
+
+<script id="asocfile_inputs" type="text/template">
+    <a href="__relpath_file__" target="_blank">__valor_campo__</a> (__tamano__)
+    <input type="checkbox" value="S" name="_borr___nom_campo__" id="_borr___nom_campo__" class="hide" />
+    <input type="hidden" name="_hidd___nom_campo__" value="__valor_campo__" />
+    <input type="hidden" class="bytes" name="__nom_campo__.bytes" value="__bytes__"/>
+    <input type="hidden" class="s3" name="__nom_campo__.s3" />
+</script>

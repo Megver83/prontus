@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('help_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+</head>
+<body class="bodysite monlight pt10" data-prontus-id="%%_prontus_id%%">
+    %%macro(common/navbar.html)%%
+    <!-- CONTAINER-FLUID -->
+    <div class="container-fluid padding-5 over-hidden-x pad-top50">
+        <div class="row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height pt9 inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('help_title')_</h3>
+                    </div>
+                </div>
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                        <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                            <div class="panel-title" aria-expanded="true">_lang_get_message('help_manuals')_</div>
+                        </div>
+                        <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                            <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                <div class="row">
+                                    <div class="col-xs-4">
+                                        <a href="%%_url_manual_oper%%" target="_blank" class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-sm" title="_lang_get_message('help_manual_ops')_">
+                                            <i class="fas fa-book-reader" aria-hidden="true"></i>
+                                            <span> _lang_get_message('help_manual_ops')_</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-xs-20">
+                                        <p>_lang_get_message('help_manual_ops_desc1')_</p>
+                                        <p>_lang_get_message('help_manual_ops_desc2')_ </p>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-xs-4">
+                                        <a href="%%_url_manual_desa%%" target="_blank" class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-sm" title="_lang_get_message('help_manual_dev')_">
+                                            <i class="fas fa-hammer" aria-hidden="true"></i>
+                                            <span> _lang_get_message('help_manual_dev')_</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-xs-20">
+                                        <p>_lang_get_message('help_manual_dev_desc1')_</p>
+                                        <p>_lang_get_message('help_manual_dev_desc2')_</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                        <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                            <div class="panel-title" aria-expanded="true">_lang_get_message('help_manual_contact')_</div>
+                        </div>
+                        <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                            <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                <div class="row">
+                                    <div class="col-xs-24">
+                                        <p>_lang_get_message('help_manual_contact_desc1')_</p>
+                                        <p>_lang_get_message('help_manual_contact_desc2')_</p>
+                                        <p>_lang_get_message('help_manual_contact_desc3')_</p>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <form name="frmComentario" id="frmComentario" enctype="multipart/form-data">
+                                        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%" >
+                                        <div class="row rowfix">
+                                            <div class="form-group mar-bot25">
+                                                <label class="monreg control-label col-xs-6 col-sm-4">(*) _lang_get_message('help_manual_form_name')_</label>
+                                                <div class="col-xs-18 col-sm-8">
+                                                    <input type="text" value="" size="85" name="nombre" class="form-control noradius">
+                                                </div>
+                                                <label class="monreg control-label col-xs-6 col-sm-4">(*) _lang_get_message('help_manual_form_email')_</label>
+                                                <div class="col-xs-18 col-sm-8">
+                                                    <input type="text" value="" size="85" name="email" class="form-control noradius">
+                                                </div>
+                                            </div>
+                                            <div class="form-group mar-bot25">
+                                                <label class="monreg control-label col-xs-6 col-sm-4">_lang_get_message('help_manual_form_organization')_</label>
+                                                <div class="col-xs-18 col-sm-8">
+                                                    <input type="text" size="85" name="empresa" class="form-control noradius">
+                                                </div>
+                                                <label class="monreg control-label col-xs-6 col-sm-4">_lang_get_message('help_manual_form_position')_</label>
+                                                <div class="col-xs-18 col-sm-8">
+                                                    <input type="text" size="85" name="cargo" class="form-control noradius">
+                                                </div>
+                                            </div>
+                                            <div class="form-group mar-bot25">
+                                                <label class="monreg control-label col-xs-6 col-sm-4">(*) _lang_get_message('help_manual_form_reason')_</label>
+                                                <div class="col-xs-18 col-sm-8">
+                                                    <select class="form-control noradius" name="tipomsg" id="tipomsg" >
+                                                        <option value="">_lang_get_message('help_manual_form_select_empty')_</option>
+                                                        <option value="suggestion">_lang_get_message('help_manual_form_option_suggestion')_</option>
+                                                        <option value="error_report">_lang_get_message('help_manual_form_option_bug_report')_</option>
+                                                        <option value="congratulation">_lang_get_message('help_manual_form_option_congratulations')_</option>
+                                                        <option value="observation">_lang_get_message('help_manual_form_option_observations')_</option>
+                                                        <option value="other">_lang_get_message('help_manual_form_option_other')_</option>
+                                                    </select>
+                                                    <span id="report_error_ayuda" class="help-block hide-element curarrow"><i class="fas fa-question-circle" aria-hidden="true"></i> _lang_get_message('help_manual_bug_report_guide')_</span>
+                                                </div>
+                                                <label class="monreg control-label col-xs-6 col-sm-4">_lang_get_message('help_manual_form_phone')_</label>
+                                                <div class="col-xs-18 col-sm-8">
+                                                    <input type="text" value="" size="85" name="telefono" class="form-control noradius">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row rowfix">
+                                            <div class="form-group mar-bot25">
+                                                <label class="monreg control-label col-xs-4">(*) _lang_get_message('help_manual_form_subject')_</label>
+                                                <div class="col-xs-20">
+                                                    <input type="text" value="" size="85" name="asunto" class="form-control noradius">
+                                                </div>
+                                            </div>
+                                            <div class="form-group mar-bot25">
+                                                <label class="monreg control-label col-xs-4">(*) _lang_get_message('help_manual_form_content')_</label>
+                                                <div class="col-xs-20">
+                                                    <textarea name="mensaje" class="form-control noradius" rows="5" cols="10" ></textarea>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row rowfix">
+                                            <div class="form-group mar-bot25">
+                                                <label class="monreg control-label col-xs-4">(*) _lang_get_message('help_manual_form_contact_availability')_</label>
+                                                <div class="col-xs-20">
+                                                    <div class="radio">
+                                                        <input type="radio" name="disponibilidad" id="opt1" value="sólo por email" checked="checked"> <label for="opt1">_lang_get_message('help_manual_form_contact_email')_</label>
+                                                    </div>
+                                                    <div class="radio">
+                                                        <input type="radio" name="disponibilidad" id="opt2" value="sólo por vía telefónica" > <label for="opt2">_lang_get_message('help_manual_form_contact_phone')_</label>
+                                                    </div>
+                                                    <div class="radio">
+                                                        <input type="radio" name="disponibilidad" id="opt3" value="por email o vía telefónica" > <label for="opt3">_lang_get_message('help_manual_form_contact_email_phone')_</label>
+                                                    </div>
+                                                    <div class="radio">
+                                                        <input type="radio" name="disponibilidad" id="opt4" value="No deseo ser contactado" > <label for="opt4">_lang_get_message('help_manual_form_contact_no')_</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="form-group mar-bot25">
+                                                <label class="monreg control-label col-xs-4">_lang_get_message('help_manual_form_attach_file')_</label>
+                                                <div class="col-xs-20">
+                                                    <input type="file" name="adjunto" class="filestyle" data-buttonBefore="true">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row rowfix">
+                                            <div class="col-xs-10 col-xs-offset-4">
+                                                <button type="button" id="get_help" class="pt9 mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgreen nextgreen btn btn-primary" title="_lang_get_message('help_manual_form_send')_" role="button"><i class="pt9 fas fa-envelope" aria-hidden="true"></i> _lang_get_message('help_manual_form_send')_</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/prontus/cpan/js-local/validator.min.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Ayuda.class.js?ver=%%_prontus_version_corta%%"></script>
+  </body>
+</html>

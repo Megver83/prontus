@@ -1,0 +1,20 @@
+<h4>Prontus - _lang_get_message('check_platform_title')_</h4>
+<h5>_lang_get_message('check_platform_sw_required')_</h5>
+<ul class="list-group">
+    <li class="list-group list-group-item">_lang_get_message('check_platform_so')_: %%sistema_operativo%%.</li>
+    <li class="list-group list-group-item %%error_status_perl%%">_lang_get_message('check_platform_perl')_: %%perlv%% %%error_perl%%</li>
+    <li class="list-group list-group-item %%error_status_unzip%%">_lang_get_message('check_platform_unzip')_: %%unzip_status%%</li>
+</ul>
+<h5>_lang_get_message('check_platform_perl_required')_</h5>
+<ul class="list-group">
+    %%loop_modules%%<li class="list-group list-group-item %%error_status_module%%">%%module_info%%</li>%%/loop_modules%%
+</ul>
+<h5>_lang_get_message('check_platform_transcod')_</h5>
+<ul class="list-group">
+    <li class="list-group list-group-item">%%results_check_xcoding%%</li>
+    <li class="list-group list-group-item %%error_status_ffmpeg%%">%%error_ffmpeg%%</li>
+    <li class="list-group list-group-item">
+        <strong>_lang_get_message('check_platform_important_title')_</strong>:
+        _lang_get_message('check_platform_important')_ <a href="%%url_manual_desa%%/prontus_desarrollo_v12_0/tutoriales/implementar-carga-de-videos-en-prontus" target="_blank" title="_lang_get_message('check_platform_important_video_upload')_">_lang_get_message('check_platform_important_video_upload')_</a>.
+    </li>
+</ul>

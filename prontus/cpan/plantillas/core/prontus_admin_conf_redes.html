@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_rrss_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/EventosRedes.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_rrss_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-REDES" id="frmCFG-REDES" method="post">
+                                    <input type="hidden" name="_cfg" value="redes">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <!-- FACEBOOK -->
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <div class="col-xs-24">_lang_get_message('conf_admin_rrss_fb_title')_</div>
+                                                        <span class="help-block"><a href="#" id="mostrar_ayuda_fb_app">_lang_get_message('conf_admin_rrss_fb_question')_</a></span>
+                                                        <div id="texto_ayuda_fb" class="hide-element">
+                                                            <h5>_lang_get_message('conf_admin_rrss_fb_help_0')_</h5>
+                                                            <p>_lang_get_message('conf_admin_rrss_fb_help_0_prompt')_ <a href="https://developers.facebook.com/" target="_blank" rel="noopener noreferrer">developers.facebook.com</a>.</p>
+                                                            <h5>_lang_get_message('conf_admin_rrss_fb_help_1')_</h5>
+                                                            <p>_lang_get_message('conf_admin_rrss_fb_help_1_prompt')_</p>
+                                                            <h5>_lang_get_message('conf_admin_rrss_fb_help_2')_</h5>
+                                                            <p>_lang_get_message('conf_admin_rrss_fb_help_2_prompt')_ <a href="https://developers.facebook.com/apps" target="_blank" rel="noopener noreferrer">developers.facebook.com/apps</a>
+                                                                _lang_get_message('conf_admin_rrss_fb_help_2_prompt2')_<br>
+                                                                _lang_get_message('conf_admin_rrss_fb_help_2_prompt3')_
+                                                            </p>
+                                                            <ul>
+                                                                <li>_lang_get_message('conf_admin_rrss_fb_help_2_app_id')_</li>
+                                                                <li>_lang_get_message('conf_admin_rrss_fb_help_2_app_secret')_</li>
+                                                            </ul>
+                                                            <h5>_lang_get_message('conf_admin_rrss_fb_help_3')_</h5>
+                                                            <p>_lang_get_message('conf_admin_rrss_fb_help_3_prompt')_ <a href="https://developers.facebook.com/tools/explorer" target="_blank" rel="noopener noreferrer">Graph API Explorer</a>
+                                                                _lang_get_message('conf_admin_rrss_fb_help_3_prompt2')_
+                                                            </p>
+                                                            <p>_lang_get_message('conf_admin_rrss_fb_help_3_prompt3')_</p>
+                                                            <h5>_lang_get_message('conf_admin_rrss_fb_help_4')_</h5>
+                                                            <p>_lang_get_message('conf_admin_rrss_fb_help_4_prompt')_</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FACEBOOK_POST</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_fb_post')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="FACEBOOK_POST" id="FACEBOOK_POST_SI" value="SI" %%facebook_post_si%%>
+                                                    <label for="FACEBOOK_POST_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="FACEBOOK_POST" id="FACEBOOK_POST_NO" value="NO" %%facebook_post_no%%>
+                                                    <label for="FACEBOOK_POST_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FB_PAGE_ID</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_fb_page_id')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="FB_PAGE_ID" value="%%fb_page_id%%" class="h30px noradius pad-top-bot4 form-control" maxlength="50">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FB_APP_ID</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_fb_app_id')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="FB_APP_ID" value="%%fb_app_id%%" class="h30px noradius pad-top-bot4 form-control" maxlength="50">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FB_APP_SECRET</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_fb_app_secret')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="FB_APP_SECRET" value="%%fb_app_secret%%" class="h30px noradius pad-top-bot4 form-control" maxlength="80" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  mostrar_secret"
+                                                    name="mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FB_ACCESS_TOKEN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_fb_access_token')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="FB_ACCESS_TOKEN" value="%%fb_access_token%%" class="h30px noradius pad-top-bot4 form-control"
+                                                    style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  mostrar_secret"
+                                                    name="mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FB_PICTURE_WALL</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_fb_picture_wall')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="FB_PICTURE_WALL" value="%%fb_picture_wall%%" class="h30px noradius pad-top-bot4 form-control" maxlength="30">
+                                                </div>
+                                            </div>
+
+                                            <!-- TWITTER -->
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <div class="col-xs-24">_lang_get_message('conf_admin_rrss_tt_title')_</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TWITTER_POST</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_post')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="TWITTER_POST" id="TWITTER_POST_SI" value="SI" %%twitter_post_si%%>
+                                                    <label for="TWITTER_POST_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="TWITTER_POST" id="TWITTER_POST_NO" value="NO" %%twitter_post_no%%>
+                                                    <label for="TWITTER_POST_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_ID</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_id')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="TT_ID" value="%%tt_id%%" class="h30px noradius pad-top-bot4 form-control" maxlength="50">
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_AUTH_TOKEN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_auth_token')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="TT_AUTH_TOKEN" value="%%tt_auth_token%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  mostrar_secret"
+                                                    name="mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_AUTH_TOKEN_SECRET</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_auth_token_secret')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="TT_AUTH_TOKEN_SECRET" value="%%tt_auth_token_secret%%" class="h30px noradius pad-top-bot4 form-control"
+                                                    maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  mostrar_secret"
+                                                    name="mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_CONSUMER_KEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_consumer_key')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="TT_CONSUMER_KEY" value="%%tt_consumer_key%%" class="h30px noradius pad-top-bot4 form-control"
+                                                    maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  mostrar_secret"
+                                                    name="mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_CONSUMER_SECRET</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_consumer_secret')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="TT_CONSUMER_SECRET" value="%%tt_consumer_secret%%" class="h30px noradius pad-top-bot4 form-control"
+                                                    maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  mostrar_secret"
+                                                    name="mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_BITLY_USER</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_bitly_user')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="TT_BITLY_USER" value="%%tt_bitly_user%%" class="h30px noradius pad-top-bot4 form-control" maxlength="50">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_BITLY_KEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_bitly_key')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="TT_BITLY_KEY" value="%%tt_bitly_key%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  mostrar_secret"
+                                                    name="mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_GOOGL_USER</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_googl_user')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="TT_GOOGL_USER" value="%%tt_googl_user%%" class="h30px noradius pad-top-bot4 form-control" maxlength="50">
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_GOOGL_KEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_googl_key')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="TT_GOOGL_KEY" value="%%tt_googl_key%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  mostrar_secret"
+                                                    name="mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TT_PICTURE_WALL</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_tt_picture_wall')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="TT_PICTURE_WALL" value="%%tt_picture_wall%%" class="h30px noradius pad-top-bot4 form-control" maxlength="30">
+                                                </div>
+                                            </div>
+                                            <!-- YOUTUBE -->
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24 col-sm-16 col-md-14">
+                                                        <div class="col-xs-24">_lang_get_message('conf_admin_rrss_yt_title')_<br>
+                                                            <span class="help-block">_lang_get_message('conf_admin_rrss_yt_help')_</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>YOUTUBE_POST</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_yt_post')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="YOUTUBE_POST" id="YOUTUBE_POST_SI" value="SI" %%youtube_post_si%%>
+                                                    <label for="YOUTUBE_POST_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="YOUTUBE_POST" id="YOUTUBE_POST_NO" value="NO" %%youtube_post_no%%>
+                                                    <label for="YOUTUBE_POST_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>YOUTUBE_APPNAME</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_yt_appname')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="YOUTUBE_APPNAME" value="%%youtube_appname%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>YOUTUBE_CLIENT_ID</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_yt_client_id')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="YOUTUBE_CLIENT_ID" value="%%youtube_client_id%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>YOUTUBE_CLIENT_SECRET</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_yt_client_secret')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="YOUTUBE_CLIENT_SECRET" value="%%youtube_client_secret%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>1. YOUTUBE_AUTHORIZATION_CODE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_yt_authorization_code_desc')_<br>_lang_get_message('conf_admin_rrss_yt_authorization_code_prompt')_<a href="#" data-url="/prontus/cpan/youtube_post/get_auth_code.php?_prontus_id=%%_prontus_id%%" id="obtener_youtube_authorization_code">_lang_get_message('conf_admin_rrss_yt_authorization_code_link_text')_</a>_lang_get_message('conf_admin_rrss_yt_authorization_code_prompt2')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" id="YOUTUBE_AUTHORIZATION_CODE" name="YOUTUBE_AUTHORIZATION_CODE" value="%%youtube_authorization_code%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>2. YOUTUBE_REFRESH_TOKEN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_yt_refresh_token_desc')_<br>_lang_get_message('conf_admin_rrss_yt_refresh_token_prompt')_<a href="#" data-url="/cgi-cpn/prontus_get_youtube_tokens.cgi?_prontus_id=%%_prontus_id%%&amp;token=refresh" id="obtener_youtube_refresh_token">_lang_get_message('conf_admin_rrss_yt_refresh_token_link_text')_</a> _lang_get_message('conf_admin_rrss_yt_refresh_token_prompt2')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="YOUTUBE_REFRESH_TOKEN" id="YOUTUBE_REFRESH_TOKEN" value="%%youtube_refresh_token%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>3. YOUTUBE_OAUTH_TOKEN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_rrss_yt_oauth_token_desc')_<br>_lang_get_message('conf_admin_rrss_yt_oauth_token_prompt')_<a href="#" data-url="/cgi-cpn/prontus_get_youtube_tokens.cgi?_prontus_id=%%_prontus_id%%&amp;token=oauth" id="obtener_youtube_oauth_token">_lang_get_message('conf_admin_rrss_yt_oauth_token_link_text')_</a></span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="password" name="YOUTUBE_OAUTH_TOKEN"  id="YOUTUBE_OAUTH_TOKEN" value="%%youtube_oauth_token%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100" style="width:80%"> <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm mostrar_secret" title="_lang_get_message('global_hide_show_pwd')_">
+                                                    <span class="txtnextwhite glyphicon glyphicon-eye-open"></span> </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios"
+                                    name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios"
+                                    name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/alerts.html)%%
+</body>
+</html>

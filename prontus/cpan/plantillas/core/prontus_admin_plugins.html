@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('admin_plugin_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- ARCHIVOS CSS DEL PLUGIN -->
+    %%plugin_css%%
+    <!-- ARCHIVOS JS DEL PLUGIN -->
+    %%plugin_js%%
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix">
+                    <div class="col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('admin_plugin_title')_ - %%plugin_nombre%%</h3>
+                    </div>
+                </div>
+                <div class="row bbordergray2 pad-top-bot5"></div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="row rowfix mar-top15">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <div class="content">
+                            %%plugin_error%%<h3>%%plugin_error_message%%</h3>%%/plugin_error%%
+                            %%plugin_code%%
+                            <div class="nextwhite">
+                                <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('admin_plugin_msg')_</div>
+                                <div class="pad-top-bot10 pad-lef-rig10">
+                                </div>
+                            </div>
+                            %%/plugin_code%%
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- FIN CONTENIDO PRINCIPAL -->
+        </div>
+        <!-- /CONTENIDO .ADMIN-PORT -->
+    </div>
+    <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!--MULTIMEDIA-->
+<div class="row">
+<a href="%%_relpath_file%%" target="_blank">%%_valor_campo%%</a><br>
+<span> _lang_get_message('global_size')_: %%_tamano%% </span>
+<!--VIDEO_ONLY-->
+<div class="row hide-element" id="moreinfo-%%_nom_campo%%">
+    <div class="col-xs-24">_lang_get_message('global_duration')_: %%_duracion%%</div>
+    <div class="col-xs-24">_lang_get_message('file_attach_resolution')_: %%_resolucion%%</div>
+    <div class="col-xs-24">_lang_get_message('file_attach_video_bitrate')_: %%_vbitrate%%</div>
+    <div class="col-xs-24">_lang_get_message('file_attach_audio_bitrate')_: %%_abitrate%%</div>
+    <div class="col-xs-24">_lang_get_message('file_attach_fps')_: %%_fps%%</div>
+    <div class="col-xs-24">_lang_get_message('global_mark')_: &#37;&#37;%%_nom_campo%%&#37;&#37;</div>
+</div>
+<!--/VIDEO_ONLY-->
+<!--AUDIO_ONLY-->
+<div class="row hide-element" id="moreinfo-%%_nom_campo%%">
+    <div class="col-xs-24">_lang_get_message('global_duration')_: %%_duracion%%</div>
+    <div class="col-xs-24">_lang_get_message('file_attach_audio_bitrate')_: %%_abitrate%%</div>
+    <div class="col-xs-24">_lang_get_message('global_mark')_: &#37;&#37;%%_nom_campo%%&#37;&#37;</div>
+</div>
+<!--/AUDIO_ONLY-->
+<!--VER_MAS--><span class="moreinfo-display"><a href="#" onclick="Fid.mostrarInfoMedia(this, '%%_nom_campo%%'); return false;">_lang_get_message('global_see_more')_[+]</a></span><!--/VER_MAS-->
+<input type="checkbox" value="S" name="_borr_%%_nom_campo%%" id="_borr_%%_nom_campo%%" class="hide-element" />
+<input type="hidden" name="_hidd_%%_nom_campo%%" value="%%_valor_campo%%" />
+<input type="hidden" class="bytes" name="%%_nom_campo%%.bytes" value="%%_valor_campo.bytes%%" />
+<input type="hidden" class="s3" name="%%_nom_campo%%.s3" value="%%_valor_campo.s3%%" />
+<input type="hidden" class="total" name="%%_nom_campo%%.total" value="%%_valor_campo.total%%" />
+</div>
+<!--/MULTIMEDIA-->
+<!--ASOCFILE-->
+<a href="%%_relpath_file%%" target="_blank">%%_valor_campo%%</a><br>
+<span>(%%_tamano%%)</span>
+<input type="checkbox" value="S" name="_borr_%%_nom_campo%%" id="_borr_%%_nom_campo%%" class="hide-element"/>
+<input type="hidden" name="_hidd_%%_nom_campo%%" value="%%_valor_campo%%" />
+<input type="hidden" class="bytes" name="%%_nom_campo%%.bytes" value="%%_valor_campo.bytes%%" />
+<input type="hidden" class="s3" name="%%_nom_campo%%.s3" value="%%_valor_campo.s3%%" />
+<!--/ASOCFILE-->

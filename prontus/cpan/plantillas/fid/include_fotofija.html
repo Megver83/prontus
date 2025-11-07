@@ -1,0 +1,24 @@
+<div class="fotofija-container noborder mar-lef-rig10s mar-lef0">
+    <div class="fotofija-label" id="fotofija-label-##name##">##label## <span class="is-new glyphicon glyphicon-asterisk hide-element"></span></div>
+    <div class="mar-top-bot7 fotofija noradius noborder nextgray0 " data-id="fotofija_##name##" data-wfoto="%%_wfotofija_##name##%%" data-hfoto="%%_hfotofija_##name##%%">
+        <div id="recuadro_fotofija_##name##" class="foto-recuadro "></div>
+        <input type="hidden" name="fotofija_##name##" value="%%fotofija_##name##%%" />
+        <input type="hidden" name="_wfotofija_##name##" value="" />
+        <!-- solo para urls externas, se cargan autom. con js al guardar -->
+        <input type="hidden" name="_hfotofija_##name##" value="" />
+        <input type="hidden" name="_maxwfotofija_##name##" value="##w##" />
+        <input type="hidden" name="_maxhfotofija_##name##" value="##h##" />
+        <div class="cuadrar">
+            <div>
+                <input type="checkbox" name="chk_cuadrar_fotofija_##name##" id="chk_cuadrar_fotofija_##name##" value="si" ##cuadrar_checked##/>
+                <label for="chk_cuadrar_fotofija_##name##" title="_lang_get_message('include_fotofija_square_msg')_">_lang_get_message('include_fotofija_square')_</label>
+            </div>
+        </div>
+        <div class="botones pad-top-bot5 noradius noborder botones_##name##">
+            <button type="button" class="noborder noradius btn btn-default pt14 pad-top-bot4 pad-lef-rig7" data-namespace="mediamanager" data-event="click" data-method="actions.copyUrlImg" data-nomfoto="##name##" data-modaltitle="##label##" title="_lang_get_message('global_copy_url')_"><i class="fa-solid fa-link"></i></button>
+            <button type="button" class="noborder noradius btn btn-default pt14 pad-top-bot4 pad-lef-rig7" data-namespace="mediamanager" data-event="click" data-method="actions.showImgViewer" data-nomfoto="##name##" data-modaltitle="##label##" title="_lang_get_message('include_fotofija_orig_size')_"><span class="glyphicon glyphicon-zoom-in"></span></button>
+            <button type="button" class="noborder noradius btn btn-default pt14 pad-top-bot4 pad-lef-rig7" data-namespace="mediamanager" data-event="click" data-method="fotofija.actions.edit" data-nomfoto="##name##" data-wfoto="%%_wfotofija_##name##%%" data-hfoto="%%_hfotofija_##name##%%"><span class="glyphicon glyphicon-pencil" title="_lang_get_message('include_fotofija_crop_imag')_"></span></button>
+            <button type="button" class="noborder noradius btn btn-default pt14 pad-top-bot4 pad-lef-rig7" data-namespace="mediamanager" data-event="click" data-method="fotofija.actions.remove" data-nomfoto="##name##"><span class="glyphicon glyphicon-trash" title="_lang_get_message('include_fotofija_delete_imag')_"></span></button>
+        </div>
+    </div>
+</div>

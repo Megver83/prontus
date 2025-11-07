@@ -1,0 +1,70 @@
+<div class="youtube">
+    <div id="rowYoutube">
+        <table class="tableform">
+            <tr>
+                <td colspan="2" class="campo-titu">
+                    _lang_get_message('video_youtube_to_publish')_
+                </td>
+            </tr>
+            <tr class="checkYoutube">
+                <td class="nombre">_lang_get_message('global_publish')_:</td>
+                <td class="campo"><input type="checkbox" name="chk_publicaYoutube" id="chk_publicaYoutube" value="si">
+                    <label for="chk_publicaYoutube">_lang_get_message('video_youtube_publish')_</label></td>
+                </td>
+            </tr>
+            <tr class="tags-youtube">
+                <td colspan="2">
+                    <div id="datosYoutube" class="contenedor">
+                        <span class="ayuda">_lang_get_message('video_youtube_values')_</span><br />
+                        <table width="100%">
+                            <tr>
+                                <td align="right">_lang_get_message('global_tags')_:<br />
+                                    <span class="ST">_lang_get_message('video_youtube_separated')_</span></td>
+                                </td>
+                                <td align="left">
+                                    <textarea name="youtube_tags" cols="50" rows="1"
+                                        wrap="VIRTUAL">%%tags%%</textarea><br />
+                                    <span class="ST">_lang_get_message('video_youtube_example')_</span>
+                                    <input type="hidden" name="youtube_tags_default" value="">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="right">_lang_get_message('global_categorie')_:</td>
+                                <td align="left"><select name="youtube_categoria">
+                                        <option value="2">_lang_get_message('video_youtube_cars')_</option>
+                                        <option value="10">_lang_get_message('video_youtube_music')_</option>
+                                        <option value="15">_lang_get_message('video_youtube_pets_animals')_</option>
+                                        <option value="17">_lang_get_message('video_youtube_sports')_</option>
+                                        <option value="19">_lang_get_message('video_youtube_travel_events')_</option>
+                                        <option value="20">_lang_get_message('video_youtube_gadgets_games')_</option>
+                                        <option value="23">_lang_get_message('video_youtube_comedy')_</option>
+                                        <option value="22">_lang_get_message('video_youtube_people_blogs')_</option>
+                                        <option value="25">_lang_get_message('video_youtube_news_politics')_</option>
+                                        <option value="24">_lang_get_message('video_youtube_entertainment')_</option>
+                                        <option value="27">_lang_get_message('video_youtube_education')_</option>
+                                        <option value="26">_lang_get_message('video_youtube_crafts_style')_</option>
+                                        <option value="29">_lang_get_message('video_youtube_solidarity_activism')_</option>
+                                        <option value="28">_lang_get_message('video_youtube_science_technology')_</option>
+                                    </select><br />
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </td>
+            </tr>
+        </table>
+        <table class="tableform datos-youtube">
+            <tr>
+                <td class="nombre">_lang_get_message('video_youtube_id_video')_:</td>
+                <td class="campo">
+                    <span id="id_value_label"></span>
+                    <input type="hidden" id="id_value" name="id_value" value="%%id_value%%" />
+                </td>
+            </tr>
+            <tr>
+                <td class="nombre">_lang_get_message('global_status')_:</td>
+                <td class="campo"><span id="status"></span></td>
+            </tr>
+        </table>
+    </div>
+</div>

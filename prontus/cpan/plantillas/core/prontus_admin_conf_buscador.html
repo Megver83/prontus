@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_search_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/EventosBuscador.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_search_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+               <!-- INICIO CONTENIDO PRINCIPAL -->
+               <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-BUSCADOR" id="frmCFG-BUSCADOR" method="post">
+                                    <input type="hidden" name="_cfg" value="buscador">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <input type="hidden" name="PRONTUS_DIR" value="">
+                                    <input type="hidden" name="RAW_DIR" value="">
+                                    <input type="hidden" name="URL_DIR" value="">
+                                    <input type="hidden" name="URL_SCOPE" value="">
+                                    <input type="hidden" name="RAW_FILETYPES" value="%%raw_filetypes%%">
+                                    <input type="hidden" name="URL_FILETYPES" value="%%url_filetypes%%">
+                                    <input type="hidden" name="FIDS" value="%%fids%%">
+                                    <input type="hidden" name="TEXTVARS" value="%%textvars%%">
+                                    <div class="nextwhite">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PRONTUS_DIR_i</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_dir_i')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_directory')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-body" id="prontusdir_listado">
+                                                                <!--LOOP_PRONTUS_DIR-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="%%prontusdir_valor%%" class="h30px noradius pad-top-bot4 form-control INPUT_PRONTUS_DIR" id="prontusdir_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <input type="checkbox" class="quitar_prontus_dir" data-num-prontus-dir="%%num%%" value="%%prontusdir_valor%%">
+                                                                </div>
+                                                            </div>
+                                                                <!--/LOOP_PRONTUS_DIR-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="" class="h30px noradius pad-top-bot4 form-control INPUT_PRONTUS_DIR">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <a href="#" class="button agregar_prontus_dir">
+                                                                <span class="btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RAW_DIR_i</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_raw_dir_i')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_directory')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-body" id="rawdir_listado">
+                                                                <!--LOOP_RAWDIR-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="%%rawdir_valor%%" class="h30px noradius pad-top-bot4 form-control INPUT_RAW_DIR" id="rawdir_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <input type="checkbox" value="%%rawdir_valor%%" data-num-raw-dir="%%num%%" class="quitar_raw_dir">
+                                                                </div>
+                                                            </div>
+                                                                <!--/LOOP_RAWDIR-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="" class="h30px noradius pad-top-bot4 form-control INPUT_RAW_DIR">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <a href="#" class="button agregar_raw_dir">
+                                                                <span class="btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RAW_FILETYPES</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_raw_filetypes')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_file_extension')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-body" id="rawftype_listado">
+                                                                <!--LOOP_RAWFILETYPES-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="%%filetype_valor%%" class="h30px noradius pad-top-bot4 form-control INPUT_RAW_FILETYPES" id="rawftype_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <input type="checkbox" value="%%filetype_valor%%" class="quitar_raw_ftype" data-num-raw-ftype="%%num%%">
+                                                                </div>
+                                                            </div>
+                                                                <!--/LOOP_RAWFILETYPES-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="" class="h30px noradius pad-top-bot4 form-control INPUT_RAW_FILETYPES">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <a href="#" class="button agregar_raw_ftype">
+                                                                <span class="btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>URL_FILETYPES</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_url_filetypes')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_file_extension')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-body" id="urlftype_listado">
+                                                                <!--LOOP_URLFILETYPES-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="%%filetype_valor%%" class="h30px noradius pad-top-bot4 form-control INPUT_URL_FILETYPES" id="urlftype_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <input type="checkbox" value="%%filetype_valor%%" data-num-url-ftype="%%num%%" class="quitar_url_ftype">
+                                                                </div>
+                                                            </div>
+                                                                <!--/LOOP_URLFILETYPES-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="" class="h30px noradius pad-top-bot4 form-control INPUT_URL_FILETYPES">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <a href="#" class="button agregar_url_ftype">
+                                                                <span class="btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>URL_DIR_i</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_url_dir_i')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_directory')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-body" id="urldir_listado">
+                                                            <!--LOOP_URL_DIR-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="%%urldir_valor%%" class="h30px noradius pad-top-bot4 form-control INPUT_URL_DIR" id="urldir_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <input type="checkbox" class="quitar_url_dir" data-num-url-dir="%%num%%" value="%%urldir_valor%%">
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_URL_DIR-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="" class="h30px noradius pad-top-bot4 form-control INPUT_URL_DIR">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <a href="#" class="button agregar_url_dir">
+                                                                <span class="btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>URL_SCOPE_i</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_url_scope_i')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_directory')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-body" id="urlscope_listado">
+                                                                <!--LOOP_URL_SCOPE-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="%%urlscope_valor%%" class="h30px noradius pad-top-bot4 form-control INPUT_URL_SCOPE" id="urlscope_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <input type="checkbox" class="quitar_url_scope" data-num-url-scope="%%num%%" value="%%urlscope_valor%%">
+                                                                </div>
+                                                            </div>
+                                                                <!--/LOOP_URL_SCOPE-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="" class="h30px noradius pad-top-bot4 form-control INPUT_URL_SCOPE">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <a href="#" class="button agregar_url_scope">
+                                                                <span class="btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>URL_MAXPAGS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_url_maxpags')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="URL_MAXPAGS" value="%%url_maxpags%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FIDS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_fids')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">FID</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">Indexar</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            %%buscador_fids%%
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RESUMEN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_resumen')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="RESUMEN" value="%%resumen%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>MAXCARS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_maxcars')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="MAXCARS" value="%%maxcars%%" class="h30px noradius pad-top-bot4 form-control" maxlength="6">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RATIO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_ratio')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="RATIO" value="%%ratio%%" class="h30px noradius pad-top-bot4 form-control" maxlength="3">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>MINTEXT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_mintext')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="MINTEXT" value="%%mintext%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TITLEVAR</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_titlevar')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="TITLEVAR" value="%%titlevar%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>TEXTVARS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_textvars')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_variable')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="panel-body" id="textvars_listado">
+                                                                <!--LOOP_TEXTVARS-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="%%textvar_valor%%" class="h30px noradius pad-top-bot4 form-control INPUT_TEXTVARS" id="textvar_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <input type="checkbox" value="%%textvar_valor%%" class="quitar_textvar" data-num-textvar="%%num%%">
+                                                                </div>
+                                                            </div>
+                                                                <!--/LOOP_TEXTVARS-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-16">
+                                                                    <input type="text" value="" class="h30px noradius pad-top-bot4 form-control INPUT_TEXTVARS">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8"></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <a href="#" class="button agregar_textvar">
+                                                                <span class="btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RESPERPAG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_resperpag')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="RESPERPAG" value="%%resperpag%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>MAXPAGS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_maxpags')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="MAXPAGS" value="%%maxpags%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEARCH_TIPO_PAGINACION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_type_pag')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="SEARCH_TIPO_PAGINACION" id="SEARCH_TIPO_PAGINACION_V0" value="0" %%search_tipo_paginacion_v0%%>
+                                                    <label for="SEARCH_TIPO_PAGINACION_V0">_lang_get_message('conf_admin_global_type_pag_classic')_</label>
+                                                    <br>
+                                                    <span class="help-block">_lang_get_message('conf_admin_global_type_pag_classic_msg')_</span>
+                                                    <br>
+                                                    <br>
+                                                    <input type="radio" name="SEARCH_TIPO_PAGINACION" id="SEARCH_TIPO_PAGINACION_V1" value="1" %%search_tipo_paginacion_v1%%>
+                                                    <label for="SEARCH_TIPO_PAGINACION_V1">_lang_get_message('conf_admin_global_type_pag_short')_</label>
+                                                    <br>
+                                                    <span class="help-block">_lang_get_message('conf_admin_global_type_pag_short_msg')_</span>
+                                                    <br>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEARCH_PAGCORTA_MAXPAGS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_pagcorta_maxpags')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEARCH_PAGCORTA_MAXPAGS" value="%%search_pagcorta_maxpags%%" class="h30px noradius pad-top-bot4 form-control" maxlength="4">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEARCH_MAXEXEC</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_maxexec')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEARCH_MAXEXEC" value="%%search_maxexec%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>USEFRIENDLYURLS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_usefriendlyurls')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="USEFRIENDLYURLS" id="USEFRIENDLYURLS_SI" value="1" %%usefriendlyurls_si%%>
+                                                    <label for="USEFRIENDLYURLS_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    &nbsp;&nbsp;&nbsp;
+                                                    <input type="radio" name="USEFRIENDLYURLS" id="USEFRIENDLYURLS_NO" value="0" %%usefriendlyurls_no%%>
+                                                    <label for="USEFRIENDLYURLS_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>META</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_meta')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="pad-top-bot10">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24">1.
+                                                                    <input type="text" name="META1" value="%%meta1%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24">2.
+                                                                    <input type="text" name="META2" value="%%meta2%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24">3.
+                                                                    <input type="text" name="META3" value="%%meta3%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>METADATA</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_metadata')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="pad-top-bot10">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">1.
+                                                                    <input type="text" name="METADATA1" value="%%metadata1%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">11.
+                                                                    <input type="text" name="METADATA11" value="%%metadata11%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">2.
+                                                                    <input type="text" name="METADATA2" value="%%metadata2%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">12.
+                                                                    <input type="text" name="METADATA12" value="%%metadata12%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">3.
+                                                                    <input type="text" name="METADATA3" value="%%metadata3%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">13.
+                                                                    <input type="text" name="METADATA13" value="%%metadata13%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">4.
+                                                                    <input type="text" name="METADATA4" value="%%metadata4%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">14.
+                                                                    <input type="text" name="METADATA14" value="%%metadata14%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">5.
+                                                                    <input type="text" name="METADATA5" value="%%metadata5%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">15.
+                                                                    <input type="text" name="METADATA15" value="%%metadata15%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">6.
+                                                                    <input type="text" name="METADATA6" value="%%metadata6%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">16.
+                                                                    <input type="text" name="METADATA16" value="%%metadata16%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">7.
+                                                                    <input type="text" name="METADATA7" value="%%metadata7%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">17.
+                                                                    <input type="text" name="METADATA17" value="%%metadata17%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">8.
+                                                                    <input type="text" name="METADATA8" value="%%metadata8%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">18.
+                                                                    <input type="text" name="METADATA18" value="%%metadata18%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">9.
+                                                                    <input type="text" name="METADATA9" value="%%metadata9%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">19.
+                                                                    <input type="text" name="METADATA19" value="%%metadata19%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">10.
+                                                                    <input type="text" name="METADATA10" value="%%metadata10%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-12 col-md-12">20.
+                                                                    <input type="text" name="METADATA20" value="%%metadata20%%" class="h30px noradius pad-top-bot4 form-control" maxlength="100">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEARCHTIPS_MAXRESULT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_maxresult')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEARCHTIPS_MAXRESULT" value="%%searchtips_maxresult%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEARCHTIPS_MINLEN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_searchtips_minlen')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEARCHTIPS_MINLEN" value="%%searchtips_minlen%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEARCHTIPS_DURACION_CACHE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_searchtips_duracion_cache')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEARCHTIPS_DURACION_CACHE" value="%%searchtips_duracion_cache%%" class="h30px noradius pad-top-bot4 form-control" maxlength="3">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEARCHTIPS_MAXREQUESTXIP</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_search_searchtips_maxrequestxip')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SEARCHTIPS_MAXREQUESTXIP" value="%%searchtips_maxrequestxip%%" class="h30px noradius pad-top-bot4 form-control" maxlength="2">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

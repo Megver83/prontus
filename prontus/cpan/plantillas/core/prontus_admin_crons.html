@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>_lang_get_message('admin_crons_title')_ | %%_prontus_id%%</title>
+        %%macro(common/head.html)%%
+        <!-- JQUERY BASE -->
+        <!-- JS PRONTUS -->
+    </head>
+    <body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+        <!-- NAVBAR -->
+        %%macro(common/navbar.html)%%
+        <!-- /NAVBAR -->
+        <!-- CONTAINER-FLUID -->
+        <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="full-height row">
+                <!-- SIDEBAR -->
+                %%macro(common/sidebar.html)%%
+                <!-- /SIDEBAR -->
+                <!-- CONTENIDO -->
+                <div class="full-height pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                    <div class="row rowfix">
+                        <div class="col-xs-24"><h3 class="pull-left">_lang_get_message('admin_crons_title')_</h3></div>
+                    </div>
+                    <div class="row bbordergray2 pad-top-bot5"></div>
+                    <!-- INICIO CONTENIDO PRINCIPAL -->
+                    <div class="row rowfix">
+                        <div class="pad-lef-rig0 col-xs-24">
+                            <div class="content">
+                                <div class="pad-top-bot10 pad-lef-rig10 ">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('admin_crons_title2')_</div>
+                                    <div class="nextwhite pad-lef-rig10 pad-top-bot10">
+                                        <p class="alert-next-normal mar-top-bot10">_lang_get_message('admin_crons_msg')_</p>
+                                        <div class="listado table-responsive">
+                                            <table class="table table-striped table-bordered">
+                                                <thead>
+                                                <tr>
+                                                <th>_lang_get_message('admin_crons_col_min')_</th>
+                                                <th>_lang_get_message('admin_crons_col_hour')_</th>
+                                                <th>_lang_get_message('admin_crons_col_days')_</th>
+                                                <th>_lang_get_message('admin_crons_col_month')_</th>
+                                                <th>_lang_get_message('admin_crons_col_weekday')_</th>
+                                                <th>_lang_get_message('admin_crons_col_script_run')_</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                            <!--LOOP_CRONS-->
+                                                <tr>
+                                                <td>%%col1%%</td>
+                                                <td>%%col2%%</td>
+                                                <td>%%col3%%</td>
+                                                <td>%%col4%%</td>
+                                                <td>%%col5%%</td>
+                                                <td>%%col6%%</td>
+                                                </tr><!--/LOOP_CRONS-->
+                                            <!--NO_CRONS-->
+                                                <tr>
+                                                <td colspan="6">_lang_get_message('admin_crons_no_crons')_</td>
+                                                </tr><!--/NO_CRONS-->
+                                            </tbody>
+                                            </table>
+                                        </div>
+                                        <div class="help-block">
+                                            <p class="monreg">_lang_get_message('admin_crons_help_title')_:</p>
+                                            <div class="pad-top10 help-block">
+                                                _lang_get_message('admin_crons_help')_
+                                            </div>
+                                            <div class="pad-top10 help-block">
+                                                <p class="monreg">_lang_get_message('admin_crons_indicators')_</p>
+                                                _lang_get_message('admin_crons_help_indicators')_
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FIN CONTENIDO PRINCIPAL -->
+                </div>
+                <!-- /CONTENIDO .ADMIN-PORT -->
+            </div><!-- /.ROW -->
+        </div><!-- /CONTAINER-FLUID -->
+        <!-- TEMPLATES -->
+        %%macro(common/footer_prontus.html)%%
+    </body>
+</html>

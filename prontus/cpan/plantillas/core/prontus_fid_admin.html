@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('admin_fid_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/EditorFid.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <h3 class="pull-left">_lang_get_message('admin_fid_title')_</h3>
+                        <h5 class="pull-right" id="lastmod"></h5>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-xs-24">
+                        <div class="alert alert-danger hide-element" id="concurrency"></div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="row rowfix" id="fid-editor-container">
+                    <div class="pad-lef-rig0 col-xs-24">
+                        <div class="content">
+                            <!--TITULO PRINCIPAL-->
+                            <div class="pad-top-bot10 noborder nogb">
+                                <div class="panel-body nobg">
+                                    <div class="row">
+                                        <div class="col-xs-9 form-inline"></div>
+                                        <div class="col-xs-15">
+                                            <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm  pull-right margin-right-5" data-namespace="editorfid" data-method="actions.guardarFidJson" data-event="click">
+                                            <span class="glyphicon glyphicon-floppy-disk"> </span>
+                                            <span>_lang_get_message('admin_fid_save')_</span>
+                                            </button>
+                                            <button class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  pull-right margin-right-5" data-namespace="editorfid" data-method="actions.agregarNuevoFid" data-event="click">
+                                            <span class="glyphicon glyphicon-plus"> </span>
+                                            <span>_lang_get_message('admin_fid_add_new')_</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- / TITULO PRINCIPAL-->
+                            <!--ALERTA-->
+                            <div class="row">
+                                <div class="col-xs-24">
+                                    <div class="mar-top-bot5 alert alert-next-normal hide-element" id="fid-alert">_lang_get_message('admin_fid_remember_save')_</div>
+                                </div>
+                            </div>
+                            <!--COLUMNA IZQUIERDA-->
+                            <div class="row">
+                                <div class="col-xs-12 col-sm-11 col-md-10 col-lg-8">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                    <div class="noborder nogb panel panel-primary">
+                                        <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2"><div class="panel-title">_lang_get_message('admin_fid_panels')_</div></div>
+                                        <div class="panel-body">
+                                            <div class="row pad-top-bot10 pad-lef-rig10">
+                                                <div class="col-xs-14">
+                                                    <select name="cmbPanels" id="cmbPanels" class="form-control">
+                                                        <option value="panel">_lang_get_message('admin_fid_panel')_</option>
+                                                        <option value="video">_lang_get_message('global_video')_</option>
+                                                        <option value="audio">_lang_get_message('global_audio')_</option>
+                                                        <option value="galeria">_lang_get_message('global_gallery')_</option>
+                                                        <option value="tabs">_lang_get_message('global_tabs')_</option>
+                                                    </select>
+                                                </div>
+                                                <div class="col-xs-10">
+                                                            <div class="btn btn-default" id="btnPanelDrag" data-type="panel">
+                                                                <span class="glyphicon glyphicon-th"></span> <span class="type-name">_lang_get_message('admin_fid_panel')_</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                    <div class="noborder nogb panel panel-primary">
+                                        <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2"><div class="panel-title">_lang_get_message('admin_fid_controls')_</div></div>
+                                        <div class="panel-body">
+                                            <div class="row pad-top-bot10 pad-lef-rig10">
+                                                <div class="col-xs-14">
+                                                    <select name="cmbControls" id="cmbControls" class="form-control">
+                                                        <option value="input">_lang_get_message('admin_fid_input')_</option>
+                                                        <option value="textarea">_lang_get_message('admin_fid_textarea')_</option>
+                                                        <option value="vtxt">_lang_get_message('admin_fid_vtxt')_</option>
+                                                        <option value="combobox">_lang_get_message('admin_fid_combobox')_</option>
+                                                        <option value="foto">_lang_get_message('admin_fid_fotofija')_</option>
+                                                        <option value="tax">_lang_get_message('global_categories')_</option>
+                                                        <option value="taxmanual">_lang_get_message('global_relac')_</option>
+                                                        <option value="macro">_lang_get_message('admin_fid_macro')_</option>
+                                                        <option value="tags">_lang_get_message('global_tags')_</option>
+                                                        <option value="multitags">_lang_get_message('global_multitags')_</option>
+                                                        <option value="bajada">_lang_get_message('global_bajada')_</option>
+                                                        <option value="cuerpo">_lang_get_message('global_cuerpo')_</option>
+                                                        <option value="adjunto">_lang_get_message('global_attached')_</option>
+                                                        <option value="checkbox">_lang_get_message('admin_fid_checkbox')_</option>
+                                                    </select>
+                                                </div>
+                                                <div class="col-xs-10">
+                                                    <div class="btn btn-default" id="btnControlDrag" data-type="input"><span class="glyphicon glyphicon-th"></span> <span class="type-name">_lang_get_message('admin_fid_input')_</span></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                                </div>
+                                <div class="col-xs-12 col-sm-13 col-md-14 col-lg-16">
+                            <div class="noborder nogb panel panel-primary">
+                                <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2"><div class="panel-title">_lang_get_message('admin_fid_structure')_</div></div>
+                                <div class="panel-body pad-top-bot5 pad-lef-rig5">
+                                    <div class="row rowfix bbottom-1">
+                                        <div class="col-xs-24">
+                                            <div class="form-inline noborder pad-top-bot10">
+                                                <div class="form-group">
+                                                    <label for="edit_fid">_lang_get_message('admin_fid_edit')_</label>
+                                                    <select name="edit_fid" id="edit_fid" class="form-control input-sm">
+                                                                <!--LOOP_FIDS--><option value="%%archivo%%">%%nombre%% (%%archivo%%)</option><!--/LOOP_FIDS-->
+                                                    </select>
+                                                            <button class="btn btn-default" data-namespace="editorfid" data-method="actions.editarFid" data-event="click"><span class="glyphicon glyphicon-pencil" title="_lang_get_message('admin_fid_edit_features')_"></span></button>
+                                                            <button class="btn btn-default" data-namespace="editorfid" data-method="actions.borrarFid" data-event="click" title="_lang_get_message('admin_fid_delete')_"><span class="glyphicon glyphicon-trash"></span></button>
+                                                            <button class="btn btn-default" data-namespace="editorfid" data-method="actions.generarPlantilla" data-event="click"><span class="glyphicon glyphicon-edit" title="_lang_get_message('admin_fid_generate_template')_"></span> _lang_get_message('admin_fid_update_template')_</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="fid-structure"></div>
+                                </div>
+                            </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!--MODAL_GENERICO-->
+    <div class="modal fade" id="modalEditorFid" tabindex="-1" role="dialog" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="modal-header noborder ">
+                    <h4 class="iblock modal-title"></h4>
+                </div>
+                <div class="modal-body nextwhite">
+                    <form id="formModal">
+                    </form>
+                </div>
+                <div class="modal-footer noborder ">
+                    <button type="button" id="btnCerrarModal" data-namespace="editorfid" data-event="click" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                    <button type="button" id="btnGuardarModal" data-namespace="editorfid" data-method="actions.guardarNuevoFid" data-event="click" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-default btn-sm">_lang_get_message('global_apply')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--/MODAL_GENERICO-->
+    <!--TEMPLATES DE MODALES-->
+    %%macro(fid_editor_modal_templates.html)%%
+    <!--/TEMPLATES DE MODALES-->
+    <!-- TEMPLATES -->
+    <script type="text/template" id="fidElement_panel_container">
+        <div class="panel-container panel panel-primary" id="panel__id__" data-id="__id__" data-parent="__parentPanelId__">
+            __content__
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_panel_content">
+        <div class="panel-heading">
+            <span class="glyphicon glyphicon-th handle"></span> _lang_get_message('admin_fid_panel')_: <span class="panel-name">__nombre__</span>
+            <div class="pull-right">
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.panel.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.panel.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+            </div>
+        </div>
+        <div class="panel-content panel-body">
+            <ul class="panel-fields list-group">
+            </ul>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_video_container">
+        <div class="panel-container panel panel-primary" id="panel__id__" data-id="__id__" data-parent="__parentPanelId__">
+            __content__
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_video_content">
+        <div class="panel-heading">
+            <span class="glyphicon glyphicon-th handle"></span> _lang_get_message('global_video')_: <span class="video-name">__nombre__</span> (multimedia_video<span class="video-id">__id__</span>)
+            <div class="pull-right">
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.video.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.video.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_audio_container">
+        <div class="panel-container panel panel-primary" id="panel__id__" data-id="__id__" data-parent="__parentPanelId__">
+            __content__
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_audio_content">
+        <div class="panel-heading">
+            <span class="glyphicon glyphicon-th handle"></span> _lang_get_message('global_audio')_: <span class="audio-name">__nombre__</span> (multimedia_audio<span class="audio-id">__id__</span>)
+            <div class="pull-right">
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.audio.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.audio.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/template" id="fidElement_tabs_container">
+        <div class="panel-container panel panel-warning" id="panel__id__" data-id="__id__">
+            __content__
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_tabs_content">
+        <div class="panel-heading">
+            <span class="glyphicon glyphicon-th handle"></span> _lang_get_message('global_tabs')_: <span class="audio-name">__nombre__</span>
+            <div class="pull-right">
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.tabs.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.tabs.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+            </div>
+        </div>
+        <div class="panel-body">
+            <ul class="panel-tabs list-group">
+            </ul>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_galeria_container">
+        <div class="panel-container panel panel-primary" id="panel__id__" data-id="__id__" data-parent="__parentPanelId__">
+            __content__
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_galeria_content">
+        <div class="panel-heading">
+            <span class="glyphicon glyphicon-th handle"></span> _lang_get_message('admin_fid_gallery')_
+            <div class="pull-right">
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.galeria.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.galeria.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_field_container">
+        <li class="field-container list-group-item list-group-item-info" id="field__id__" data-type="__type__" data-id="__id__">
+            __content__
+        </li>
+    </script>
+    <script type="text/template" id="fidElement_input_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">__tipo__:</span> <span class="field-nombre">__nombre__</span> <span class="field-marca">(__marca__)</span> <span class="field-clases">[__clases__]</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.input.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.input.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_checkbox_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">__tipo__:</span> <span class="field-nombre">__nombre__</span> <span class="field-marca">(__marca__)</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.checkbox.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.checkbox.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_textarea_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">__tipo__:</span> <span class="field-nombre">__nombre__</span> <span class="field-marca">(__marca__)</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.textarea.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.textarea.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_vtxt_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">__tipo__:</span> <span class="field-nombre">__nombre__</span> <span class="field-marca">(__marca__)</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.vtxt.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.vtxt.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_combobox_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">__tipo__:</span> <span class="field-nombre">__nombre__</span> <span class="field-marca">(__marca__)</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.combobox.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.combobox.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_foto_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">__tipo__:</span> <span class="field-nombre">__nombre__</span> <span class="field-marca">(__marca__)</span> <span class="field-size">(__size__)</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.foto.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.foto.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_adjunto_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">__tipo__:</span> <span class="field-nombre">__nombre__</span> <span class="field-marca">(__marca__)</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.adjunto.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.adjunto.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_tax_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">_lang_get_message('global_categories')_</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.tax.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_taxmanual_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">_lang_get_message('admin_fid_related_artic')_</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.taxmanual.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_tags_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">_lang_get_message('global_tags')_</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.tags.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/template" id="fidElement_multitags_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">_lang_get_message('global_multitags')_</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.multitags.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/template" id="fidElement_bajada_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">_lang_get_message('global_bajada')_</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.bajada.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_cuerpo_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">_lang_get_message('global_cuerpo')_</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.cuerpo.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_macro_content">
+        <div class="row">
+            <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+            <div class="col-xs-12">
+                <span class="field-tipo">_lang_get_message('admin_fid_macro')_: __file__</span>
+            </div>
+            <div class="col-xs-11">
+                <div class="pull-right">
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.macro.actions.edit" data-event="click"><span class="glyphicon glyphicon-pencil"></span></button>
+                    <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.macro.actions.remove" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script type="text/template" id="fidElement_tabs_container">
+        <li class="tabs-container list-group-item list-group-item-info" id="tabs__id__" data-id="__id__" data-panelId="__panelId__">
+            <div class="row">
+                <div class="col-xs-1"><span class="glyphicon glyphicon-th handle"></div>
+                <div class="col-xs-12">
+                    <span class="field-tipo">_lang_get_message('global_tabs')_</span>
+                </div>
+                <div class="col-xs-11">
+                    <div class="pull-right">
+                        <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.tax.actions.removeTabs" data-event="click"><span class="glyphicon glyphicon-remove"></span></button>
+                        <button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.tabs.actions.addTab" data-event="click"><span class="glyphicon glyphicon-plus"></span></button>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-xs-24">
+                    <ul class="tabs-area list-group">
+
+                    </ul>
+                </div>
+            </div>
+        </li>
+    </script>
+    <script type="text/template" id="fidElement_tab">
+        <li class="list-group-item list-group-item-warning tab-content">
+            <div class="row">
+            </div>
+        </li>
+    </script>
+    <script type="text/template" id="fidElement_combobox_option">
+        <tr>
+            <td><input type="text" name="combobox-values[]" value="__value__" class="form-control"></td>
+            <td><input type="text" name="combobox-names[]" value="__name__" class="form-control"></td>
+            <td><button class="btn btn-default btn-xs" data-namespace="editorfid" data-method="fields.combobox.actions.removeOption" data-event="click"><span class="glyphicon glyphicon-minus"></span></button></td>
+        </tr>
+    </script>
+    %%macro(common/loading.html)%%
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

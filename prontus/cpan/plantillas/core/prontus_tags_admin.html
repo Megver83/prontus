@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>_lang_get_message('tags_admin_title')_ &laquo; %%_prontus_id%% &laquo; %%_server_name%%</title>
+    %%macro(common/head.html)%%
+
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Tags.class.js?ver=%%_prontus_version_corta%%"></script>
+    <!--F5--><script src="/prontus/cpan/js-local/UrlF5.class.js?ver=%%_prontus_version_corta%%"></script><!--/F5-->
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <div class="full-height pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="monlight full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height pt9 monlight inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 artic-search">
+                <div class=" row">
+                    <div class="col-sm-24 col-md-24 col-lg-24">
+                        <h3 class="pull-left">_lang_get_message('tags_admin_title')_</h3>
+                    </div>
+                </div>
+                <div class="pad-bot5 bbordergray2 row">
+                    <div class="col-sm-24 col-md-24 col-lg-24">
+                        <div class="alert alert-next-normal hide-element" id="concurrency"></div>
+                    </div>
+                </div>
+                <div class="mar-top-bot10 row">
+                    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                        <div id="buscador-tags" class="mar-top0 pull-left">
+                            <form name="frmBuscadorTags" id="frmBuscadorTags" method="get" action="#">
+                                <input type="hidden" name="_prontus_id" value="%%_prontus_id%%" >
+                                <div class="col-xs-24">
+                                    <div class="row">
+                                        <div class="input-group">
+                                            <input type="text" name="search" id="search_texto" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control campo form-control" value="%%input_search%%" placeholder="_lang_get_message('tags_admin_ph_search')_">
+                                            <span class="input-group-btn">
+                                                <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn" type="button" id="buscar-tags">
+                                                    <span class="glyphicon glyphicon-search"></span>
+                                                </a>
+                                            </span>
+                                            &nbsp;
+                                            <!--SEARCH_MODE-->
+                                            <span class="input-group-btn">
+                                                <a href="#" class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn elim-filtros" title="_lang_get_message('tags_admin_delete_filters')_" type="button" id="eliminar-filtros">
+                                                    <span class="glyphicon glyphicon-refresh"></span> _lang_get_message('tags_admin_delete_filters')_
+                                                </a>
+                                            </span>
+                                            <!--/SEARCH_MODE-->
+                                        </div>
+                                        <!-- /INPUT-GROUP -->
+                                    </div>
+                                </div>
+                                <!-- /.COL-LG-6 -->
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12" id="acciones-tags">
+                        <button class="mar-lef5 pull-right txtnextwhite int-txtnextwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen" id="importar-tags">
+                            <span class="glyphicon glyphicon-import"></span> _lang_get_message('tags_admin_label_import')_
+                        </button>
+                        <button class="mar-lef5 pull-right txtnextwhite int-txtnextwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen"
+                            id="exportar-tags">
+                            <span class="glyphicon glyphicon-export"></span> _lang_get_message('tags_admin_label_export')_
+                        </button>
+                        <button id="ocultar-deshabilitadas" class="mar-lef5 pull-right txtnextwhite int-txtnextwhite radius15 noborder pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen">
+                            <span class="glyphicon glyphicon-eye-close"></span> _lang_get_message('global_hide_disabled')_
+                        </button>
+                    </div>
+                </div>
+
+                <div class="row mar-bot20">
+                    <div class="col-sm-24 col-md-24 col-lg-24">
+                        <div class="paginas pad-top-bot10 ">
+                            %%links_paginacion%%
+                        </div>
+
+                        <ul class="pad-top-bot10 pad-lef-rig0 txtnextgray3 noradius noborder nextgray3 mar-bot0 list-group list-header" id="listado-tags">
+                            <li class="nobg noradius noborder list-group-item active">
+                                <div class="txtnextwhite row">
+                                    <div class="col-xs-2 text-center">_lang_get_message('global_identifier')_</div>
+                                    <div class="col-tag col-xs-5">_lang_get_message('global_col_name')_</div>
+                                    <!--VISTA_LOOP_NAV-->
+                                    <div class="col-tag col-xs-5 header vista-%%_nom_vista%% %%_vista_style%%">
+                                        <!--VISTA_FLECHAS-->
+                                        <a href="#" data-vista="%%_nom_vista%%" data-direccion="left" class="ordenar-vista" title="_lang_get_message('tags_admin_prev_view')_">
+                                            <i class="fa-solid fa-caret-left txtnextwhite"></i>
+                                        </a>
+                                        <!--/VISTA_FLECHAS-->
+                                        <span>Nombre vista &quot;%%_nom_vista%%&quot;</span>
+                                        <!--VISTA_FLECHAS-->
+                                        <a href="#" data-vista="%%_nom_vista%%" data-direccion="right" class="ordenar-vista" title="_lang_get_message('tags_admin_next_view')_">
+                                            <i class="fa-solid fa-caret-right txtnextwhite"></i>
+                                        </a>
+                                        <!--/VISTA_FLECHAS-->
+                                    </div>
+                                    <!--/VISTA_LOOP_NAV-->
+                                    <div class="col-xs-4">_lang_get_message('global_col_url')_</div>
+                                    <div class="col-xs-2 text-center">_lang_get_message('tags_admin_col_artic_num')_</div>
+                                    <div class="col-xs-2 text-center">_lang_get_message('tags_admin_col_artic_last')_</div>
+                                    <div class="col-xs-4"></div>
+                                </div>
+                            </li>
+                        </ul>
+                        <!-- AGREGAR NUEVA TAG -->
+                        <ul class="mar-bot5 noborder noradius nextwhite list-group list-taxonomia" id="nueva-tag">
+                            <li class="pad-top10 pad-bot0 pad-lef-rig0 noborder noradius list-group-item" id="nuevo-item-seccion-0">
+                                <div class="row-item">
+                                    <div class="pad-lef-rig10 row datos">
+                                        <div class="pad-bot10 col-xs-12">
+                                            <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-xs mostrar-nueva" href="#">
+                                                <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-plus"></span> _lang_get_message('global_button_add')_</a>
+                                            <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot7 pad-lef-rig20 int-nextgray2 nextgray2 btn btn-xs" href="#" id="refresh-window">
+                                                <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-refresh"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="mar-top5 autoheight1 hauto nextgray1 noborder noradius pad-top-bot10 row-agregar hide-element" id="nuevo-tags-0">
+                                        <div class="col-xs-2"></div>
+                                        <div class="col-tag col-xs-5">
+                                            <input type="text" id="field-text" name="_nom" value="" class="noradius form-control" placeholder="_lang_get_message('tags_admin_ph_tag_name')_">
+                                        </div>
+                                        <!--VISTA_LOOP_NEW-->
+                                        <div class="col-tag col-xs-5 vista-%%_nom_vista%% %%_vista_style%%" id="vista-%%_nom_vista%%">
+                                            <input type="text" id="field-text-vista-%%_nom_vista%%" name="_nom-%%_nom_vista%%" placeholder="_lang_get_message('tags_admin_ph_tag_name')_" class="noradius form-control" value="" >
+                                        </div>
+                                        <!--/VISTA_LOOP_NEW-->
+                                        <div class="col-xs-4">
+                                            <!--NOF5-->
+                                            <input type="text" id="field-text-url" name="_port" class="noradius input_url form-control" value="" maxlength="255" placeholder="_lang_get_message('tags_admin_ph_custom_url')_">
+                                            <!--/NOF5-->
+                                        </div>
+                                        <div class="col-xs-5">
+                                            <div class="fila_loading">
+                                                <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18">
+                                            </div>
+                                            <a href="#" data-item="0" title="_lang_get_message('global_save')_" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs guardar-item-nuevo">
+                                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-floppy-disk"></span>
+                                            </a>
+                                            <a href="#" data-item="1" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs guardar-item-nuevo"
+                                                title="_lang_get_message('global_save_new')_">
+                                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-floppy-saved"></span>
+                                            </a>
+                                            <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs mostrar-nueva"
+                                                title="_lang_get_message('global_cancel')_">
+                                                <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-remove"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                        <!-- /AGREGAR NUEVA TAG -->
+                        <!--  LISTADO DE TAGS -->
+                        <ul id="lista-tags" class="noborder noradius list-group">
+                            <!--ITEM_LOOP-->
+                            <li class="int-nextgray0 pad-top-bot10 pad-lef-rig0 noborder noradius list-group-item habilitado%%_tags_mostrar%%">
+                                <div class="fila1 row-item" id="divtag%%_tags_id%%">
+                                    <div class="row datos modo-vista">
+                                        <div class="col-xs-2 text-center">%%_tags_id%%</div>
+                                        <div class="col-tag col-xs-5">%%_tags_tag%%</div>
+                                        <!--VISTA_LOOP_ROW-->
+                                        <div class="col-tag col-xs-5 txt_nom-%%_nom_vista%% %%_vista_style%%">%%_nom_item_vista%%&nbsp;</div>
+                                        <!--/VISTA_LOOP_ROW-->
+                                        <div class="col-xs-4">
+                                            <a href="#" class="slide-toggler" data-tagport-id="tagports_%%_tags_id%%">_lang_get_message('tags_admin_tag_urls')_</a>
+                                            <div id="tagports_%%_tags_id%%" class="hide-element">%%_tagports%%</div>
+                                            &nbsp;
+                                        </div>
+                                        <div class="col-xs-2 text-center">%%_tags_tot%%</div>
+                                        <div class="col-xs-2 text-center">
+                                            <a href="#" class="resumen-item">_lang_get_message('global_view_art')_</a>
+                                        </div>
+                                        <div class="col-xs-4">
+                                            <div class="pull-right">
+                                                <div class="loading-borrar">
+                                                    <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18" >
+                                                </div>
+                                                <div class="pull-left">
+                                                    <a href="#" class="cambiar-estado">
+                                                        <span class="mar-lef-rig2 h25px w25px btn btn-xs circleradius int-nextgreen nextgreen pad-lef-rig0 pad-top-t0 pad-top2 txtnextwhite glyphicon glyphicon-ok %%_mostrar%%btn_ticket_green%%/_mostrar%%%%_no_mostrar%%btn_ticket_red%%/_no_mostrar%%"></span>
+                                                    </a>
+                                                    <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs mostrar-editar">
+                                                        <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-pencil"></span>
+                                                    </a>
+                                                <!--F5-->
+                                                </div>
+                                                <div class="pull-left">
+                                                <!--/F5-->
+                                                    <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs eliminar-tag">
+                                                        <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-trash"></span>
+                                                    </a>
+                                                    <!--F5-->
+                                                    <a href="#" title="_lang_get_message('global_config_url')_" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs show-f5" data-elid="%%_tags_id%%">
+                                                        <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-link"></span>
+                                                    </a>
+                                                    <!--/F5-->
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row datos hide-element modo-edicion">
+                                        <div class="col-xs-2 text-center">%%_tags_id%%</div>
+                                        <div class="col-tag col-xs-5">
+                                            <input type="text" name="_nom%%_tags_id%%" id="_nom%%_tags_id%%" class="h25px noradius form-control" value="%%_tags_tag%%">
+                                        </div>
+                                        <!--VISTA_LOOP_EDIT-->
+                                        <div class="col-tag col-xs-5 vista-%%_nom_vista%% %%_vista_style%%">
+                                            <input type="text" name="_nom%%_tags_id%%-vista-%%_nom_vista%%" id="_nom%%_tags_id%%-vista-%%_nom_vista%%" class="h25px noradius form-control" value="%%_nom_item_vista%%" placeholder="_lang_get_message('tags_admin_ph_tag_name')_">
+                                        </div>
+                                        <!--/VISTA_LOOP_EDIT-->
+                                        <div class="col-xs-4">
+                                            <!--NOF5-->
+                                            <input type="text" name="_port-tags%%_tags_id%%-port" class="h25px noradius input_url form-control" value="%%_tags_port%%" maxlength="255" placeholder="_lang_get_message('tags_admin_ph_custom_url')_1">
+                                            <!--/NOF5-->
+                                        </div>
+                                        <div class="col-xs-2 text-center">%%_tags_tot%%</div>
+                                        <div class="col-xs-2 text-center">&nbsp;</div>
+                                        <div class="col-xs-4">
+                                            <div class="pull-right">
+                                                <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs icon-new guardar-item"
+                                                    title="_lang_get_message('global_save')_">
+                                                    <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-floppy-disk"></span>
+                                                </a>
+                                                <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs mostrar-editar">
+                                                    <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-remove"></span>
+                                                </a>
+                                                <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" class="loading_save hide-element" height="18" width="18" >
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <!--/ITEM_LOOP-->
+
+                            <li class="int-nextgray0 pad-top-bot10 pad-lef-rig0 noborder noradius list-group-item habilitado1" style="display:none">
+                                <div class="fila1 row-item" id="divtagX">
+                                    <div class="row datos modo-vista">
+                                        <div class="col-xs-2 text-center"></div>
+                                        <div class="col-tag col-xs-5"></div>
+                                        <!--VISTA_LOOP_HIDDEN1-->
+                                        <div class="col-tag col-xs-5 txt_nom-%%_nom_vista%% %%_vista_style%%">&nbsp;</div>
+                                        <!--/VISTA_LOOP_HIDDEN1-->
+                                        <div class="col-xs-4">
+                                            <a href="#">_lang_get_message('tags_admin_tag_urls')_</a>
+                                        </div>
+                                        <div class="col-xs-2 text-center">0</div>
+                                        <div class="col-xs-2 text-center">
+                                            <a href="#" class="mostrar-resumen" >Ver</a>
+                                        </div>
+                                        <div class="col-xs-4">
+                                            <div class="pull-right">
+                                                <div class="loading-borrar">
+                                                    <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" width="18" height="18" >
+                                                </div>
+                                                <div class="pull-left">
+                                                    <a href="#"class="mar-lef-rig2 h25px w25px btn btn-xs circleradius int-nextgreen nextgreen pad-lef-rig0 pad-top-t0 pad-top2 cambiar-estado">
+                                                        <span class="txtnextwhite glyphicon glyphicon-ok btn_ticket_green"></span>
+                                                    </a>
+                                                    <a href="#" class="mar-lef-rig2 w25px h25px nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs mostrar-editar">
+                                                        <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-pencil"></span>
+                                                    </a>
+                                                <!--F5-->
+                                                </div>
+                                                <div class="pull-left">
+                                                <!--/F5-->
+                                                    <a href="#" class="mar-lef-rig2 w25px h25px nextgray4 int-nextgray4 circleradius pad-top3 btn btn-xs eliminar-tag">
+                                                        <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-trash"></span>
+                                                    </a>
+                                                    <!--F5-->
+                                                    <a href="#" title="_lang_get_message('tags_admin_ph_config_urls')_" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 pad-bot4 btn btn-default btn-xs show-f5" data-elid="">
+                                                        <span class="int-txtnextwhite txtnextwhite glyphicon glyphicon-link"></span>
+                                                    </a>
+                                                    <!--/F5-->
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row datos hide-element modo-edicion">
+                                        <div class="col-xs-2 text-center"></div>
+                                        <div class="col-tag col-xs-5"><input type="text" name="nom-new-item" id="nom-new-item" value="" class="form-control noradius"></div>
+                                        <!--VISTA_LOOP_HIDDEN2-->
+                                        <div class="col-tag col-xs-5 vista-%%_nom_vista%% %%_vista_style%%">
+                                            <input type="text" name="nom-new-item-vista-%%_nom_vista%%" class="noradius form-control" value="">
+                                        </div>
+                                        <!--/VISTA_LOOP_HIDDEN2-->
+                                        <div class="col-xs-3">&nbsp;</div>
+                                        <div class="col-xs-2 text-center">0</div>
+                                        <div class="col-xs-2">&nbsp;</div>
+                                        <div class="col-xs-5">
+                                            <div class="pull-right">
+                                                <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 pad-bot4 btn btn-xs icon-new guardar-item"
+                                                    title="_lang_get_message('global_save')_">
+                                                    <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-floppy-disk"></span>
+                                                </a>
+                                                <a href="#" class="mar-lef-rig2 w25px h25px noborder nextgray4 int-nextgray4 circleradius pad-top3 pad-bot4 btn btn-xs mostrar-editar">
+                                                    <span class="txtnextwhite int-txtnextwhite glyphicon glyphicon-remove"></span>
+                                                </a>
+                                                <img src="/prontus/cpan/imag/loader/gears.svg" alt="loading" class="loading_save hide-element" height="18" width="18">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                        <!--  /LISTADO DE TAGS -->
+
+                    </div>
+                </div>
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+    </div>
+
+    <!-- MODALES -->
+    <div class="modal fade" id="modal_tags_import" tabindex="-1" role="dialog" aria-labelledby="titulo-modal-import-tag" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="w100 noborder modal-header">
+                    <h4 class="iblock modal-title" id="titulo-modal-import-tag">_lang_get_message('tags_admin_import_tags')_</h4>
+                </div>
+                <div class="modal-body col-xs-24">
+                    <div class="wrapper">
+                        <div class="row">
+                            <div class="col-xs-24">
+                                <form name="form1" id="form1" enctype="multipart/form-data">
+                                    <input type="hidden" name="prontus_id" id="prontus_id" value="%%_prontus_id%%" />
+                                    <div class="row">
+                                        <div class="msg-error hide-element">
+                                            <div class="col-xs-16 col-xs-offset-4 text-center alert alert-danger">
+                                                <p></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="alert">
+                                            <div class="form-group">
+                                                <label for="FILE1" >_lang_get_message('global_select_file_import')_</label>
+                                                <input type="file" class="pad-lef-rig5 pad-top-bot5 filestyle" name="FILE1" id="FILE1" accept=".xml" required>
+                                            </div>
+                                            <div class="row txtnextgray2 padding-left-20">
+                                                <p>
+                                                    <strong>_lang_get_message('global_file_format_desc')_</strong>
+                                                    <ul class="margin-left-15">
+                                                        <li>_lang_get_message('global_file_xml_desc')_</li>
+                                                        <li>_lang_get_message('global_file_id_desc')_</li>
+                                                        <li>_lang_get_message('global_file_format_in_out_desc')_</li>
+                                                    </ul>
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="col-xs-24 alert alert-next-normal">
+                                            <span class="importante">
+                                                <strong><span class="glyphicon glyphicon-alert"></span> _lang_get_message('global_important_upper')_:</strong>
+                                                _lang_get_message('global_import_warning_tags')_
+                                            </span>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--/content-->
+                <div class="noborder modal-footer">
+                    <button type="button" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                    <button type="submit" class="radius15 noborder int-txtnextwhite txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm" form="form1"><span>_lang_get_message('global_import')_</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal_tags" tabindex="-1" role="dialog"  aria-labelledby="titulo-modal-export-tag" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content"></div>
+        </div>
+    </div>
+
+    <!--F5-->
+    <div class="modal fade" id="modal_f5" tabindex="-1" role="dialog" aria-labelledby="modal_f5Label" data-keyboard="false" data-backdrop="static">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content" id="modal_f5_content">
+            </div>
+        </div>
+    </div>
+    <!--/F5-->
+    %%macro(common/footer_prontus.html)%%
+
+    <script>
+        $(function () {
+            Tags.init();
+        });
+    </script>
+</body>
+</html>

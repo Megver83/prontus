@@ -1,0 +1,52 @@
+<div class="w100 noborder modal-header">
+    <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close">
+        <span aria-hidden="true" class="pt30">&times;</span>
+    </button>
+    <h4 class="iblock modal-title" id="modalPerfilLabel">_lang_get_message('profile_ficha_usr_modal_label')_</h4>
+</div>
+<div class="modal-body nextwhite" id="modalPerfilCuerpo">
+    <form id="frmProfileFicha" method="POST" autocomplete="off">
+        <input type="hidden" name="profile_id" id="profile_id" value="%%profile_id%%">
+        <input type="hidden" name="profile_grupos" id="profile_grupos" value="%%profile_grupos%%">
+        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-8">
+                <label for="nom">* _lang_get_message('profile_ficha_usr_name')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-16">
+                <input type="text" class="noradius form-control" name="profile_nombre" id="profile_nombre" value="%%profile_nombre%%" autocomplete="off">
+            </div>
+        </div>
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-8">
+                <label for="nom">* _lang_get_message('global_description')_</label>
+            </div>
+            <div class="col-xs-24 col-sm-16">
+                <input type="text" class="noradius form-control" name="profile_description" id="profile_description" value="%%profile_description%%" autocomplete="off">
+            </div>
+        </div>
+        <div class="row rowfix pad-top-bot5">
+            <div class="col-xs-24 col-sm-8">*
+                <label for="">_lang_get_message('global_permissions')_</label>
+                <div class="col-xs-24 col-sm-20 col-md-20">
+                    <a href="#" class="mar-top-bot7 iblock noborder monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot2 pad-lef-rig10 int-nextgray2 nextgray2 btn pt10" id="selectAccessAll">_lang_get_message('global_select_all')_</a>
+                    <a href="#" class="mar-top-bot7 iblock noborder monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot2 pad-lef-rig10 int-nextgray2 nextgray2 btn pt10" id="selectAccessNone">_lang_get_message('global_select_none')_</a>
+                </div>
+            </div>
+            <div class="col-xs-24 col-sm-16">
+                <ul class="list-unstyled">
+                    <!--item_loop-->
+                    <li>
+                        <input type="checkbox" name="profile_grupos_asignados[]" id="%%metagrupo%%" value="%%lista_permisos%%">
+                        <label for="%%metagrupo%%">%%descripcion%%</label>
+                    </li>
+                <!--/item_loop-->
+                </ul>
+            </div>
+        </div>
+    </form>
+</div>
+<div class="noborder modal-footer">
+    <button type="button" id="guardarFicha" data-profileid="%%profile_id%%" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm  pull-right ">_lang_get_message('global_save')_</button>
+    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  pull-right margin-right-5" data-dismiss="modal">_lang_get_message('global_close')_</button>
+</div>

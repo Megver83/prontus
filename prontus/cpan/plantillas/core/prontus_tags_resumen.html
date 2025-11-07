@@ -1,0 +1,66 @@
+<!--ERROR-->
+<div class="w100 noborder modal-header">
+    <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+    <h4 class="iblock modal-title" id="myModalLabel"><span class="glyphicon glyphicon-exclamation-sign text-danger"></span> _lang_get_message('global_error_title')_ %%_msg%%</h4>
+</div>
+<!--/ERROR-->
+<!--CONTENT-->
+<div class="modal-body">
+    <div class="wrapper">
+        <div class="row">
+            <div class="col-xs-6"><p>_lang_get_message('tags_resumen_tag_name')_</p></div>
+            <div class="col-xs-6"><p><strong>%%_tags_tag%%</strong></p></div>
+        </div>
+        <div class="row text-muted">
+            <div class="col-xs-6"><p>_lang_get_message('tags_resumen_total_articles')_</p></div>
+            <div class="col-xs-6"><p><strong>%%_tags_total%%</strong></p></div>
+        </div>
+        <div class="row text-center">
+            <div class="col-xs-24">
+                <!--MSG-->
+                <div class="table-responsive">
+                    <table class="table table-striped">
+                        <thead class="bg-primary">
+                            <tr>
+                                <th class="text-center" width="10%">_lang_get_message('tags_resumen_fecha_pub')_</th>
+                                <th class="text-center" width="10%">_lang_get_message('tags_resumen_hora_pub')_</th>
+                                <th class="text-center" width="55%">_lang_get_message('global_article')_</th>
+                                <th class="text-center" width="10%">_lang_get_message('global_edit')_</th>
+                                <th class="text-center" width="15%">_lang_get_message('tags_resumen_available')_</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        <!--LOOP-->
+                            <tr>
+                                <td class="text-center">%%_tag_fechap%%</td>
+                                <td class="text-center">%%_tag_horap%%</td>
+                                <td class="text-center">
+                                    <a href="%%_frontend_protocol%%%%_server_name%%%%_tag_link%%" target="_blank">%%_tag_titu%%</a>
+                                </td>
+                                <td class="text-center">
+                                    <a href="prontus_art_ficha.cgi?_file=%%_tag_ts%%&amp;_prontus_id=%%_prontus_id%%" target="_blank" class="%%_class_open_fid%% btn btn-default btn-xs">
+                                        <span class="glyphicon glyphicon-pencil"></span>
+                                    </a>
+                                </td>
+                                <td class="text-center">
+                                    <span class="glyphicon glyphicon-ok %%_mostrar%%"></span>
+                                </td>
+                            </tr>
+                            <!--/LOOP-->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="col-xs-16 col-xs-offset-4 alert alert-warning text-center">
+                <p><span class="glyphicon glyphicon-exclamation-sign text-warning"></span> <strong>_lang_get_message('tags_resumen_note')_</strong></p>
+                <p>_lang_get_message('tags_resumen_note_1')_</p>
+                <p>_lang_get_message('tags_resumen_note_2')_</p>
+            </div>
+            <!--/MSG-->
+        </div>
+    </div>
+</div>
+<!--/CONTENT-->
+<div class="noborder modal-footer">
+    <button type="button" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-default btn-sm" data-dismiss="modal">_lang_get_message('global_close')_</button>
+</div>

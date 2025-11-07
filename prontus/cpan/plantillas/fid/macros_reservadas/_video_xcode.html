@@ -1,0 +1,71 @@
+<div class="xcoding-container-video" data-id="##id##">
+    <div class="row mar-top-bot10 pad-top-bot10 bbordergray2">
+        <div class="col-md-18 col-lg-offset-4 col-lg-16">
+            %%multimedia_video##id##(_lang_get_message('video_xcode_file')_ ##id##)%%
+        </div>
+        <div class="col-md-18 col-lg-offset-4 col-lg-16">
+            <div class="status-xcode" id="panelStatus_mvideo##id##"></div>
+        </div>
+    </div>
+    <div class="row panel-xcode hide-element">
+        <div class="col-md-18 col-lg-offset-1 col-lg-16">
+            <div class="panel-player" id="panel-player_mvideo##id##"><span id="player-content_mvideo##id##"></span></div>
+        </div>
+        <div class="col-xs-24 col-md-6 col-lg-7">
+            <div class="video-actions##id## nopadding col-xs-24 col-sm-6 col-md-24">
+                <a href="#" class="mar-bot10 noborder mar-lef-rig5 radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 button-get_screenshot btn width-100 over-hidden-x" title="_lang_get_message('video_xcode_take_capture')_">
+                    <span class="glyphicon glyphicon-camera" aria-hidden="true"></span> _lang_get_message('video_xcode_capture')_</a>
+            </div>
+            <div class="video-actions##id## nopadding col-xs-24 col-sm-6 col-md-24">
+                <a href="#" class="mar-bot10 noborder mar-lef-rig5 radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 button-marker_A btn width-100 over-hidden-x" title="_lang_get_message('video_xcode_put_start_mark')_">
+                    <span class="glyphicon glyphicon-bookmark" aria-hidden="true"></span> _lang_get_message('video_xcode_start_mark')_</a>
+            </div>
+            <div class="video-actions##id## nopadding col-xs-24 col-sm-6 col-md-24">
+                <a href="#" class="mar-bot10 noborder mar-lef-rig5 radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 button-marker_B btn  width-100 over-hidden-x" title="_lang_get_message('video_xcode_put_end_mark')_">
+                    <span class="glyphicon glyphicon-bookmark" aria-hidden="true"></span> _lang_get_message('video_xcode_end_mark')_</a>
+            </div>
+            <div class="video-actions##id## nopadding col-xs-24 col-sm-6 col-md-24">
+                <a href="#" class="mar-bot10 noborder mar-lef-rig5 radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 button-cut_selection btn  width-100 over-hidden-x" title="_lang_get_message('video_xcode_cut_selection')_">
+                    <span class="glyphicon glyphicon-scissors" aria-hidden="true"></span> _lang_get_message('video_xcode_cut')_</a>
+            </div>
+            <div class="video-actions##id## nopadding col-xs-24 col-sm-6 col-md-24 add_video_cc" id="add_video_cc##id##" data-num="##id##">
+                <a href="#" class="mar-bot10 noborder mar-lef-rig5 radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 button-add_cc btn  width-100 over-hidden-x" title="_lang_get_message('video_xcode_add_subtitle')_">
+                    <span class="glyphicon glyphicon-subtitles" aria-hidden="true"></span> _lang_get_message('video_xcode_add_subtitle')_</a>
+                    <input type="hidden" name="subtitle_multimedia_video##id##" value="%%subtitle_multimedia_video##id##%%">
+            </div>
+            <div class="nopadding col-xs-24 col-sm-6 col-md-24 download-video##id## hide-element">
+                <a href="#" class="mar-bot10 noborder mar-lef-rig5 radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 button-download-video btn width-100 over-hidden-x" title="_lang_get_message('video_xcode_download')_">
+                    <span class="fas fa-cloud-download-alt" aria-hidden="true"></span> _lang_get_message('video_xcode_download')_</a>
+            </div>
+            <div class="nopadding col-xs-24 col-sm-6 col-md-24">
+                <div class="form-group">
+                %%fotofija_multimedia_video##id##(4000,4000,_lang_get_message('video_xcode_poster')_ ##id##)%%
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row text-center panel-xcode hide-element">
+        <div class="col-md-offset-3 col-md-18 col-lg-offset-4 col-lg-16">
+            <div class="mar-top5">
+                <button type="button" class="mar-bot10 noborder mar-lef-rig5 radius15 int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 button-showcode-video btn btn-default" title="_lang_get_message('video_xcode_embed_code')_" data-container="multimedia-container-video##id##">_lang_get_message('video_xcode_view_code')_</button>
+            </div>
+        </div>
+        <div class="col-md-offset-3 col-md-18 col-lg-offset-4 col-lg-16" id="embed-code_mvideo##id##">
+            <textarea rows="4" cols="80" class="embedable-code form-control hide-element"></textarea>
+        </div>
+    </div>
+<!--ADS-ENABLED-->
+    <div class="form-group">
+        <label for="chk_ad_disable_multimedia_video##id##" title="_lang_get_message('video_xcode_dimensions_msg')_">_lang_get_message('video_xcode_disable_ads')_</label>
+        <input type="checkbox" name="chk_ad_disable_multimedia_video##id##" id="chk_ad_disable_multimedia_video##id##" value="si" />
+    </div>
+    <div class="form-group mar-bot25">
+        <label class="monreg">_lang_get_message('video_xcode_tag_vast')_</label>
+        <input name="ad_tag_multimedia_video##id##" class="form-control noradius" value="%%ad_tag_multimedia_video##id##%%">
+    </div>
+<!--/ADS-ENABLED-->
+<!--ADS-DISABLED-->
+    <input type="hidden" name="chk_ad_disable_multimedia_video##id##" value="%%chk_ad_disable_multimedia_video##id##%%">
+    <input type="hidden" name="ad_tag_multimedia_video##id##" value="%%ad_tag_multimedia_video##id##%%">
+<!--/ADS-DISABLED-->
+</div>

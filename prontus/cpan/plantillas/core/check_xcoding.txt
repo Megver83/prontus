@@ -1,0 +1,8 @@
+Revisando las capacidades de %%path_ffmpeg%%
+
+%%result_xcoding_ver%% - %%result_comparar_version%%
+%%result_soporte_libx264%%
+%%result_soporte_aac%%
+%%result_soporte_libfdk_aac%%
+%%result_soporte_libmp3lame%%
+%%ffmpeg_no_legible%%

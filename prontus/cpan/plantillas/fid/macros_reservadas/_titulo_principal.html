@@ -1,0 +1,111 @@
+<div class="row mar-top-bot5">
+    <div class="col-xs-24">
+        <h3 class="pull-left mar-top-bot0">_lang_get_message('global_article')_ <strong>%%_ts%%%%_new_art%%</strong></h3>
+    </div>
+    <div class="col-xs-24"><span class="pt9" id="lastmod"></span></div>
+</div>
+<div class="row">
+    <div class="col-xs-24 mar-bot10 mar-top-bot20">
+        <div class="input-group">
+            <span  class="noborder input-group-addon pad-lef0" id="title-label">_lang_get_message('global_title_case')_</span>
+            <input type="text" name="_txt_titular"  id="_txt_titular" class="form-control h35px" value="%%_txt_titular%%" aria-describedby="title-label">
+            <span  class="input-group-addon pad-lef-rig7 txtnextgray2 int-nextgray2 nextgray2" id="char-count">0</span>
+            <span class="input-group-btn">
+                <a href="#info_artic" class="w35px h35px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 int-nextgray2 nextgray2 btn btn-default" id="link_info_artic" title="_lang_get_message('tit_ppal_info_art')_" data-toggle="modal">
+                    <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-info-sign" aria-hidden="true"></span>
+                </a>
+            </span>
+            <span class="input-group-btn">
+                <div data-href-art="%%_frontend_protocol%%%%_server_name%%%%_fileurl%%" class="w35px h35px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 int-nextgray2 nextgray2 btn btn-default" id="copy-artic-url" title="_lang_get_message('tit_ppal_copy_art_url')_" data-toggle="tooltip">
+                    <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-copy" aria-hidden="true"></span>
+                </div>
+            </span>
+        </div>
+    </div>
+</div>
+%%_friendly5%%
+<div class="row">
+    <div class="col-xs-24 mar-top10 mar-bot10">
+        <div class="input-group">
+            <span  class="pad-lef0 pad-rig25 noborder input-group-addon" id="slug-label">_lang_get_message('global_col_url')_</span>
+            <input type="hidden" name="_last_url" id="_last_url" value="%%_url%%">
+            <input type="hidden" name="_redirect_url" id="_redirect_url">
+            <input type="text" id="_url" name="_url" class="form-control input-group-sm urlf5-input" value="%%_url%%" maxlength="%%_max_f5%%" aria-describedby="slug-label" readonly="readonly" autocomplete="new-path">
+            <span class="input-group-btn">
+                <button type="button" id="_reseturlf5" class="w35px h35px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 int-nextgray2 nextgray2 btn btn-default" aria-label="_lang_get_message('tit_ppal_reset_url')_" title="_lang_get_message('tit_ppal_reset_url')_">
+                    <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-refresh" aria-hidden="true"></span>
+                </button>
+            </span>
+        </div>
+    </div>
+</div>
+%%/_friendly5%%
+<div id="info_artic" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="info_artic_label">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="pt30 close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title" id="info_artic_label">_lang_get_message('tit_ppal_info_art')_</h4>
+            </div>
+            <div class="modal-body nextwhite">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-7">_lang_get_message('global_timestamp')_:</div>
+                        <div class="col-xs-24 col-sm-17">%%_ts%%</div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-7">_lang_get_message('tit_ppal_art_create')_:</div>
+                        <div class="col-xs-24 col-sm-17" id="date_ts">%%_ts_epoch%%</div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-7">_lang_get_message('tit_ppal_last_mod')_:</div>
+                        <div class="col-xs-24 col-sm-17" id="date_mod">%%_modtime%%</div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-7">_lang_get_message('tit_ppal_art_size')_:</div>
+                        <div class="col-xs-24 col-sm-17">%%_size_total%%</div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-7">_lang_get_message('global_friendly_url')_:</div>
+                        <div class="col-xs-24 col-sm-17"><a href="%%_fileurlinfo%%" target="_blank">%%_fileurlinfo%%</a></div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-7">_lang_get_message('tit_ppal_path_art')_:</div>
+                        <div class="col-xs-24 col-sm-17"><a href="%%_file%%" target="_blank">%%_file%%</a></div>
+                    </div>
+                    <!--MULTIVISTAS-->
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-7">_lang_get_message('global_view_art')_ %%_multivista_nombre%%:</div>
+                        <div class="col-xs-24 col-sm-17"><a href="%%_multivista_url%%" target="_blank" >%%_multivista_url%%</a></div>
+                    </div>
+                    <!--/MULTIVISTAS-->
+                    <!--LIST_PAGSPAR-->
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-7">_lang_get_message('tit_ppal_pag_par')_:</div>
+                        <div class="col-xs-24 col-sm-17"><a href="%%_pag_par%%" target="_blank">%%_pag_par%%</a></div>
+                    </div>
+                    <!--/LIST_PAGSPAR-->
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-offset-7 col-sm-17"><button type="button" class="mar-top-bot7 iblock noborder pt9 monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs" id="_xmlart">_lang_get_message('tit_ppal_view_xml')_</button></div>
+                    </div>
+                    <!--INFO-GRAPH-->
+                    <div class="row">
+                        <div class="col-xs-8">
+                            <canvas id="chart-artic-space" height="200" data-media-size="%%_media_size%%" data-asset-size="%%_asset_size%%" data-imag-size="%%_imag_size%%"></canvas>
+                        </div>
+                        <!--GRAPH-S3-->
+                        <div class="col-xs-8">
+                            <canvas id="chart-s3-space" height="200" data-s3-media-size="%%_s3_media_size%%" data-s3-asset-size="%%_s3_asset_size%%"></canvas>
+                        </div>
+                        <div class="col-xs-8">
+                            <canvas id="chart-artic-s3-space" height="200" data-s3-size="%%_s3_size%%" data-total-size="%%_disk_size%%"></canvas>
+                        </div>
+                        <!--/GRAPH-S3-->
+                    </div>
+                    <!--/INFO-GRAPH-->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+%%macro(modal_url_conflict.html)%%

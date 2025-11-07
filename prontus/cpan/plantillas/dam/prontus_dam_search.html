@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>_lang_get_message('global_multimedia')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/MediaManager.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script>
+        $(document).ready(function () {
+            MediaManager.basicInit();
+            MediaManager.dam.initStandAlone();
+            MediaManager.methods.bindEvents(); // bind globales
+        });
+    </script>
+</head>
+<body class="full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-top50 pad-rig15 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <!-- NAVBAR -->
+        %%macro(common/navbar.html)%%
+        <!-- /NAVBAR -->
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-top-bot25 pad-lef-rig25 col-xs-24 col-sm-20 col-md-20 col-lg-21 nextgray artic-search">
+                <div class="row">
+                    <div class="col-sm-24 col-md-24 cold-lg-24">
+                        <h3 class="pull-left">_lang_get_message('global_multimedia')_</h3>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-24 col-md-24 cold-lg-24">
+                        <div class="alert alert-warning hide-element" id="concurrency"></div>
+                    </div>
+                </div>
+                <div class="row margin-bottom-10 search pad-bot10 bbordergray">
+                    <div class="col-xs-24 col-sm-24 col-md-24 col-lg-24">
+                        <div class="row">
+                            <div class="col-xs-24 col-md-12 col-lg-9">
+                                <h5 class="pull-left margin-right-10">_lang_get_message('global_col_type')_</h5>
+                                <div class="btn-group btn-group-md">
+                                    <button type="button" class="shadownone pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig5 int-nextgray4 nextgray4 btn active" data-namespace="mediamanager" data-event="click" data-method="dam.actions.getAssetsFotos" data-filter="all">
+                                        <span class="glyphicon glyphicon-camera"></span> _lang_get_message('dam_search_all_imag')_</button>
+                                    <button type="button" class="shadownone pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig5 int-nextgray4 nextgray4 btn" data-namespace="mediamanager" data-event="click" data-method="dam.actions.getAssetsFotos" data-filter="original">
+                                        <span class="glyphicon glyphicon-camera"></span> _lang_get_message('dam_search_original_imag')_</button>
+                                    <button type="button" class="shadownone pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig5 int-nextgray4 nextgray4 btn" data-namespace="mediamanager" data-event="click" data-method="dam.actions.getAssetsAudios">
+                                        <span class="glyphicon glyphicon-volume-up"></span> _lang_get_message('global_audios')_</button>
+                                    <button type="button" class="shadownone pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig5 int-nextgray4 nextgray4 btn" data-namespace="mediamanager" data-event="click" data-method="dam.actions.getAssetsVideos">
+                                        <span class="glyphicon glyphicon-film"></span> _lang_get_message('global_videos')_</button>
+                                </div>
+                            </div>
+                            <div class="col-xs-24 col-md-12 col-lg-9">
+                                <h5 class="pull-left margin-right-10">_lang_get_message('global_sizes')_</h5>
+                                <div class="btn-group btn-group-md">
+                                    <button type="button" class="shadownone pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn active"
+                                        data-namespace="mediamanager" data-event="click" data-method="dam.actions.sizeFilter"
+                                        data-filtersize="*" title="_lang_get_message('dam_search_all_imag_size')_">_lang_get_message('dam_search_all')_</button>
+                                    <button type="button" class="shadownone mar-lef1 mar-rig0 pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn"
+                                        data-namespace="mediamanager" data-event="click" data-method="dam.actions.sizeFilter"
+                                        data-filtersize="small" title="_lang_get_message('dam_search_small_msg')_">_lang_get_message('dam_search_small')_</button>
+                                    <button type="button" class="shadownone mar-lef1 mar-rig1 pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn"
+                                        data-namespace="mediamanager" data-event="click" data-method="dam.actions.sizeFilter"
+                                        data-filtersize="medium" title="_lang_get_message('dam_search_medium_msg')_">_lang_get_message('dam_search_medium')_</button>
+                                    <button type="button" class="shadownone mar-lef1 mar-rig2 pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn"
+                                        data-namespace="mediamanager" data-event="click" data-method="dam.actions.sizeFilter"
+                                        data-filtersize="big" title="_lang_get_message('dam_search_big_msg')_">_lang_get_message('dam_search_big')_</button>
+                                    <button type="button" class="shadownone pt9 mar-top-bot0 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn"
+                                        data-namespace="mediamanager" data-event="click" data-method="dam.actions.sizeFilter"
+                                        data-filtersize="superbig" title="_lang_get_message('dam_search_very_big_msg')_">_lang_get_message('dam_search_very_big')_</button>
+                                </div>
+                            </div>
+                            <div class="col-xs-24 col-md-12 col-lg-6">
+                                <input type="text" class="iblock w230px noradius form-control" placeholder="_lang_get_message('dam_search_text')_.." name="dam_txt_search" id="dam_txt_search_input"
+                                    value="%%_ts%%">
+                                <span class="iblock cen w65px mar-lef5">
+                                    <button class="mar-lef-rig0 w30px h30px noborder monlight circleradius noborder int-txtnextgray2 txtnextgray2  pad-top-bot4 int-nextgray2 nextgray2 btn btn-xs"
+                                        type="button" id="dam_txt_search_btn">
+                                        <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-search"></span>
+                                    </button>
+                                    <button class="mar-lef-rig0 w30px h30px noborder monlight circleradius noborder int-txtnextgray2 txtnextgray2  pad-top-bot4 int-nextgray2 nextgray2 btn btn-xs"
+                                        type="button" id="dam_txt_refresh_btn">
+                                        <span class="txtnextgray2 int-txtnextgray2 glyphicon glyphicon-refresh"></span>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row pad-top-bot5">
+                    <div class="col-xs-7">
+                        <nav id="dam_nav_prev" class="hide-element" aria-label="_lang_get_message('dam_search_pag_buttons')_">
+                            <ul class="pager">
+                                <li class="previous">
+                                    <a class="pt9 mar-top-bot0 iblock noborder monlight mar-lef-rig2 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs"
+                                     href="#" data-namespace="mediamanager" data-event="click" data-method="dam.actions.firstPage">
+                                        <span class="glyphicon glyphicon-chevron-left"></span> _lang_get_message('dam_search_first')_</a>
+                                </li>
+                                <li class="previous">
+                                    <a class="pt9 mar-top-bot0 iblock noborder monlight mar-lef-rig2 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs"
+                                     href="#" data-namespace="mediamanager" data-event="click" data-method="dam.actions.prevPage">
+                                        <span class="glyphicon glyphicon-chevron-left"></span> _lang_get_message('dam_search_previous')_</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="col-xs-10">
+                        <div class="pager-info text-center"></div>
+                    </div>
+                    <div class="col-xs-7">
+                        <nav id="dam_nav_next" class="hide-element" aria-label="_lang_get_message('dam_search_pag_buttons')_">
+                            <ul class="pager">
+                                <li class="next noborder nobg noradius pt9">
+                                    <a class="pt9 mar-top-bot0 iblock noborder monlight mar-lef-rig2 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs"
+                                     href="#" data-namespace="mediamanager" data-event="click" data-method="dam.actions.lastPage">_lang_get_message('dam_search_last')_
+                                        <span class="glyphicon glyphicon-chevron-right"></span>
+                                    </a>
+                                </li>
+                                <li class="next noborder nobg noradius pt9">
+                                    <a class="pt9 mar-top-bot0 iblock noborder monlight mar-lef-rig2 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs"
+                                     href="#" data-namespace="mediamanager" data-event="click" data-method="dam.actions.nextPage">_lang_get_message('dam_search_next')_
+                                        <span class="glyphicon glyphicon-chevron-right"></span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-24">
+                        <div class="loading" id="asset_list_loading">
+                            <img src="/prontus/cpan/imag/loader/gears.svg" alt="_lang_get_message('global_loading')_..." width="100">
+                        </div>
+                    </div>
+                    <div class="col-md-24" id="asset_list"></div>
+                </div>
+            </div>
+            <!-- /CONTENIDO -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    <script id="asset_box_tpl_imag" type="text/template">
+        <div class="hauto asset-box mar-rig10 mar-bot10 noborder">
+            <div class="asset-media asset-media-img">
+                <img src="__img__" alt="__titular__" title="__titular__" class="fotodrag dam-viewer" data-relpath="__img__" data-nomfoto="__nom_foto__"
+                    data-namespace="mediamanager" data-event="click" data-method="actions.showImgViewer" data-modaltitle="__titular__" data-src="__path_friendly_img__"> </div>
+            <div class="asset-bar pad-top-bot5">
+                <div class="asset-size pt8 nextita">__size__</div>
+                <div class="nextwhite pad-top2 mar-top-bot2 asset-buttons w100">
+                    <a class="mar-lef-rig1 w25px h25px txtnextgray2 pad-top-bot4 pad-lef-rig0 btn"
+                     href="__href__" target="_blank" title="_lang_get_message('dam_search_edit_art')_">
+                        <span class="glyphicon glyphicon-pencil"></span>
+                    </a>
+                    <a class="mar-lef-rig1 w25px h25px txtnextgray2 pad-top-bot4 pad-lef-rig0 btn clipboard"
+                        data-text="__public_server_name____path_friendly_img__" title="_lang_get_message('dam_search_copy_link')_">
+                        <span class="glyphicon glyphicon-link"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script id="asset_box_tpl_video" type="text/template">
+        <div class="nextwhite asset-box asset-box-video playable-box">
+            <div class="asset-media asset-media-video">
+                <video width="160" height="130" preload="metadata" data-src="__img__" id="playable-__index__" class="wideodrag playable-element">
+                    <source src="__img__" type="video/mp4">
+                </video>
+            </div>
+            <div class="asset-bar">
+                <div class="video-controls controls" data-state="hidden">
+                    <button type="button" class="vtop mar-lef-rig0 w15px h15px txtnextgray2 noborder nopadding btn playpause" data-state="play" data-namespace="mediamanager" data-event="click" data-method="actions.togglePlayPause" id="playpause-__index__">
+                        <i class="fas fa-play" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="vtop mar-lef-rig0 w15px h15px txtnextgray2 noborder nopadding btn muteunmute" data-namespace="mediamanager" data-event="click" data-state="unmute" id="muteunmute-__index__" data-method="actions.toggleMuteUnmute">
+                        <i class="fas fa-volume-up" aria-hidden="true"></i>
+                    </button>
+                    <span class="iblock vtop pad-top3 pt8 playedtime">00:00</span> - <span class="pt8 iblock pad-top3 totaltime">00:00</span>
+                </div>
+                <div class="asset-size">__size__</div>
+                <div class="nextwhite pad-top2 mar-top-bot2 asset-buttons w100">
+                    <button type="button" class="mar-lef-rig1 w25px h25px txtnextgray2 pad-top-bot4 pad-lef-rig0 btn" data-namespace="mediamanager" data-event="click" data-method="actions.showShareMedia"
+                        data-src="__img__" data-type="__type__" title="_lang_get_message('dam_search_code_share')_">
+                        <span class="fas fa-share-alt"></span>
+                    </button>
+                    <a class="mar-lef-rig1 w25px h25px txtnextgray2 pad-top-bot4 pad-lef-rig0 btn" href="__href__" target="_blank" title="_lang_get_message('dam_search_edit_art')_">
+                        <span class="glyphicon glyphicon-pencil"></span>
+                    </a>
+                    <a class="mar-lef-rig1 w25px h25px txtnextgray2 pad-top-bot4 pad-lef-rig0 btn clipboard" data-text="__public_server_name____img__" title="_lang_get_message('dam_search_copy_link')_">
+                        <span class="glyphicon glyphicon-link"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script id="asset_box_tpl_audio" type="text/template">
+        <div class="hauto asset-box asset-box-audio playable-box">
+            <div class="asset-media asset-media-audio">
+                <div class="audiodrag audioplayer-dam" data-src="__img__">
+                    <img src="/prontus/cpan/imag/logo/prontus-player-bg640x360.jpg">
+                    <audio id="playable-__index__" class="playable-element">
+                        <source src="__img__" type="audio/mp3" preload="metadata">
+                    </audio>
+                </div>
+            </div>
+            <div class="asset-bar">
+                <div class="audio-controls controls" data-state="hidden">
+                    <button type="button" class="vtop mar-lef-rig0 w15px h15px txtnextgray2 noborder nopadding btn playpause" data-state="play" data-namespace="mediamanager" data-event="click" data-method="actions.togglePlayPause" id="playpause-__index__">
+                        <i class="fas fa-play" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="vtop mar-lef-rig0 w15px h15px txtnextgray2 noborder nopadding btn muteunmute" data-namespace="mediamanager" data-event="click" data-state="unmute" id="muteunmute-__index__" data-method="actions.toggleMuteUnmute">
+                        <i class="fas fa-volume-up" aria-hidden="true"></i>
+                    </button>
+                    <span class="iblock vtop pad-top3 pt8 playedtime">00:00:00</span> - <span class="pt8 iblock pad-top3 totaltime">00:00:00</span>
+                </div>
+                <div class="asset-size">__size__</div>
+                <div class="nextwhite pad-top2 mar-top-bot2 asset-buttons w100">
+                    <button type="button" class="mar-lef-rig1 w25px h25px txtnextgray2 pad-top-bot4 pad-lef-rig0 btn" data-namespace="mediamanager" data-event="click" data-method="actions.showShareMedia"
+                        data-src="__img__" data-type="__type__" title="_lang_get_message('dam_search_code_share')_">
+                        <span class="fas fa-share-alt"></span>
+                    </button>
+                    <a class="mar-lef-rig1 w25px h25px txtnextgray2 pad-top-bot4 pad-lef-rig0 btn" href="__href__" target="_blank" title="_lang_get_message('dam_search_edit_art')_">
+                        <span class="glyphicon glyphicon-pencil"></span>
+                    </a>
+                    <a class="mar-lef-rig1 w25px h25px txtnextgray2 pad-top-bot4 pad-lef-rig0 btn clipboard" data-text="__public_server_name____img__" title="_lang_get_message('dam_search_copy_link')_">
+                        <span class="glyphicon glyphicon-link"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </script>
+    <!--MODAL_IMG_VIEWER-->
+    <div class="modal fade" tabindex="-1" role="dialog" id="modal_img_viewer">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="nextgray pad-top-bot20 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="noborder modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true" class="pt30">&times;</span>
+                    </button>
+                    <h4 class="modal-title text-center word-break-all"></h4>
+                </div>
+                <div class="modal-body nextwhite">
+                    <img class="img_viewer" alt="imagen">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--/MODAL_IMG_VIEWER-->
+    <div class="modal fade" tabindex="-1" role="dialog" id="modal_embed_media">
+        <div class="modal-dialog" role="document">
+            <div class="nextgray pad-top-bot20 pad-lef-rig20 noradius bordergray2 modal-content">
+                <div class="noborder modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true" class="pt30">&times;</span>
+                    </button>
+                    <h4 class="modal-title text-center">_lang_get_message('dam_search_code_insert')_</h4>
+                </div>
+                <div class="modal-body nextwhite">
+                    <textarea rows="6" cols="80" class="embedable-code form-control"></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

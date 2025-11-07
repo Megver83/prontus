@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>%%title%%</title>
+        %%macro(common/head.html)%%
+        <script src="/prontus/cpan/js-local/Msg.class.js?ver=%%_prontus_version_corta%%"></script>
+    </head>
+    <body class="full-height-width nextblue monlight pt10" data-prontus-id="%%_prontus_id%%">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-offset-5 col-sm-14">
+                    <div class="text-center">
+                        <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="_lang_get_message('global_logo_prontuscms')_" title="_lang_get_message('global_prontuscms')_" />
+                    </div>
+                    <div class="panel bordergray2 shadow noradius">
+                        <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius">
+                            <strong>%%title%%</strong>
+                        </div>
+                        <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                            <div class="alert alert-next-normal"><strong>%%msg%%</strong>
+                            </div>
+                            <!--CERRAR-->
+                            <a class="btn hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4" id="btn-close" href="#">
+                                <span>_lang_get_message('global_close')_</span>
+                            </a>
+                            <!--/CERRAR-->
+                            <!--VOLVER-->
+                            <a class="btn hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4" id="btn-back" href="#">
+                                <span>_lang_get_message('global_back')_</span>
+                            </a>
+                            <!--/VOLVER-->
+                            <!--LOGIN-->
+                            <a class="btn hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 pull-right" href="/cgi-cpn/prontus_index.cgi?_prontus_id=%%_prontus_id%%">
+                                <span>_lang_get_message('msg_back_login')_</span>
+                            </a>
+                            <!--/LOGIN-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

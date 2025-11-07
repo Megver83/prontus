@@ -1,0 +1,54 @@
+    <div class="row rowfix form-group mar-bot25">
+        <label class="monreg">_lang_get_message('global_multitags')_</label><br/>
+        <button id="btnCombMtag" type="button" class="mar-top-bot7 iblock noborder pt9 monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs" data-toggle="modal" data-target="#divCombinaciones">_lang_get_message('multitag_link_list')_</button>
+
+        <div id="divCombinaciones" class="modal fade hide-element" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+                <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+                    <div class="w100 noborder modal-header">
+                        <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="_lang_get_message('global_close')_"><span aria-hidden="true">×</span></button>
+                        <h4 class="iblock modal-title">_lang_get_message('multitag_link_list')_</h4>
+                    </div>
+                    <div class="modal-body nextwhite">
+                        <div class="row">
+                            <div class="col-xs-24 col-sm-10 col-md-10">_lang_get_message('global_col_name')_</div>
+                            <div class="col-xs-24 col-sm-4 col-md-4">&nbsp;</div>
+                            <div class="col-xs-24 col-sm-10 col-md-10">_lang_get_message('multitag_link')_</div>
+                        </div>
+                        <div id="lista_enlaces" class="pad-top-bot10">
+                            <div class="col-xs-24 col-sm-10 col-md-10">&nbsp;</div>
+                            <div class="col-xs-24 col-sm-4 col-md-4">&nbsp;</div>
+                            <div class="col-xs-24 col-sm-10 col-md-10">&nbsp;</div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="mar-top-bot7 iblock noborder pt9 monlight mar-lef-rig0 hovgray radius15 noborder int-txtnextgray2 txtnextgray2 pad-top-bot4 pad-lef-rig15 int-nextgray2 nextgray2 btn btn-xs" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="multitag">
+            <div class="col-xs-24 col-sm-8 col-md-8">
+                <div class="box radius7">
+                    <label class="monreg radius5 pad-lef-rig15 txtnextgray2 nextgray2 w100 pad-top-bot4">_lang_get_message('global_sections')_</label>
+                    <input type="text" class="bootstrap-tagsinput" id="mtag-seccion-search">
+                    <div class="lista" id="multitag_lista_seccion"></div>
+                </div>
+            </div>
+            <div class="col-xs-24 col-sm-8 col-md-8">
+                <div class="box radius7">
+                    <label class="monreg radius5 pad-lef-rig15 txtnextgray2 nextgray2 w100 pad-top-bot4">_lang_get_message('global_topics')_</label>
+                    <input type="text" class="bootstrap-tagsinput" id="mtag-tema-search">
+                    <div class="lista" id="multitag_lista_tema"></div>
+                </div>
+            </div>
+            <div class="col-xs-24 col-sm-8 col-md-8">
+                <div class="box radius7">
+                    <label class="monreg radius5 pad-lef-rig15 txtnextgray2 nextgray2 w100 pad-top-bot4">_lang_get_message('global_subtopics')_</label>
+                    <input type="text" class="bootstrap-tagsinput" id="mtag-subtema-search">
+                    <div class="lista" id="multitag_lista_subtema"></div>
+                </div>
+            </div>
+        </div>
+    </div>

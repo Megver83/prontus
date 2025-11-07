@@ -1,0 +1,74 @@
+<div class="modal fade" id="modal_port_seo" tabindex="-1" role="dialog" data-keyboard="false" data-backdrop="static" aria-labelledby="modal_port_seoLabel">
+    <div class="modal-dialog" role="document">
+        <div class="nextgray pad-top-bot0 pad-lef-rig20 noradius bordergray2 modal-content">
+            <div class="w100 noborder modal-header">
+                <button type="button" class="h25px iblock close" data-dismiss="modal" aria-label="Close"><span class="h25px iblock pt30 lh23" aria-hidden="true">&times;</span></button>
+                <h4 class="iblock modal-title" id="modal_port_seoLabel">_lang_get_message('modal_seo_port_title')_ <span id="port_seo_name"></span></h4>
+                <p class="txtnextgray">_lang_get_message('modal_seo_port_msg_p1')_ <a href="/cgi-cpn/prontus_admin_conf_seo.cgi?_prontus_id=%%_prontus_id%%">_lang_get_message('modal_seo_port_msg_p2')_</a>.</p>
+            </div>
+            <div class="modal-body nextwhite pad-lef-rig20 pad-top-bot0">
+                <form>
+                    <div class="form-group mar-bot20">
+                        <label for="port_seo_title">(*) _lang_get_message('global_alert_title')_ <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_title_help')_"></span></label>
+                        <input type="text" name="port_seo_title" id="port_seo_title" class="form-control input-sm noradius" placeholder="_lang_get_message('global_alert_title')_" required>
+                        <p class="txtnextgray"><span id="port_seo_title_charcount" class="port_counter">0</span> _lang_get_message('modal_seo_port_characters')_. _lang_get_message('modal_seo_port_required_field')_.</p>
+                    </div>
+                    <div class="form-group mar-top-bot20">
+                        <label for="port_seo_description">(*) _lang_get_message('global_description')_ <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_description_help')_"></span></label>
+                        <textarea name="port_seo_description" id="port_seo_description" class="form-control input-sm noradius" placeholder="_lang_get_message('global_description')_"></textarea>
+                        <p class="txtnextgray"><span id="port_seo_description_charcount" class="port_counter">0</span> _lang_get_message('modal_seo_port_characters')_. _lang_get_message('modal_seo_port_required_field')_.</p>
+                    </div>
+<!--SEO_MV-->
+<!--LOOP_VISTAS-->
+                    <div class="form-group mar-bot20">
+                        <label for="port_seo_title_%%_mv%%">_lang_get_message('global_alert_title')_ %%_mv%% <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_title_help')_"></span></label>
+                        <input type="text" name="port_seo_title_%%_mv%%" id="port_seo_title_%%_mv%%" class="form-control input-sm noradius" placeholder="_lang_get_message('global_alert_title')_ %%_mv%%" required>
+                        <p class="txtnextgray"><span id="port_seo_title_%%_mv%%_charcount" class="port_counter">0</span> _lang_get_message('modal_seo_port_characters')_.</p>
+                    </div>
+                    <div class="form-group mar-top-bot20">
+                        <label for="port_seo_description_%%_mv%%">_lang_get_message('global_description')_ %%_mv%% <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_description_help')_"></span></label>
+                        <textarea name="port_seo_description_%%_mv%%" id="port_seo_description_%%_mv%%" class="form-control input-sm noradius" placeholder="_lang_get_message('global_description')_"></textarea>
+                        <p class="txtnextgray"><span id="port_seo_description_charcount%%_mv%%" class="port_counter">0</span> _lang_get_message('modal_seo_port_characters')_.</p>
+                    </div>
+<!--/LOOP_VISTAS-->
+<!--/SEO_MV-->
+<!--NO_FRIENDLY_V5-->
+                    <div class="form-group mar-top-bot20">
+                        <label for="port_seo_url">(*) _lang_get_message('modal_seo_port_canonical_url')_ <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_canonical_url_help')_"></span></label>
+                        <input type="text" name="port_seo_url" id="port_seo_url" class="form-control input-sm noradius" placeholder="" default="%%_seo_url%%" required>
+                        <p class="txtnextgray">_lang_get_message('modal_seo_port_canonical_url2')_. _lang_get_message('modal_seo_port_required_field')_.</p>
+                    </div>
+<!--/NO_FRIENDLY_V5-->
+                    <div class="form-group mar-top-bot20">
+                        <label for="port_seo_robots">_lang_get_message('modal_seo_port_conf_robots')_ <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_conf_robots_help')_"></span></label>
+                        <select name="port_seo_robots" id="port_seo_robots" class="form-control" style="width:40%;">
+                            <option value="index,follow,noodp,noydir" selected="selected">_lang_get_message('modal_seo_port_index')_</option>
+                            <option value="noindex,nofollow">_lang_get_message('modal_seo_port_no_index')_</option>
+                        </select>
+                    </div>
+                    <div class="form-group mar-top-bot20">
+                        <label for="port_seo_fotofija">(*) _lang_get_message('modal_seo_port_rrss_imag')_ <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_rrss_imag_help')_"></span></label>
+                        <input type="text" name="port_seo_fotofija" id="port_seo_fotofija" class="form-control input-sm noradius" required>
+                        <p class="txtnextgray">_lang_get_message('modal_seo_port_rrss_imag_copy')_ <span class="fas fa-link"></span> _lang_get_message('modal_seo_port_rrss_from_the')_ <a href="/cgi-cpn/dam/prontus_dam_search.cgi?_prontus_id=%%_prontus_id%%" target="_blank">_lang_get_message('modal_seo_port_rrss_media_lib')_</a>. _lang_get_message('modal_seo_port_required_field')_.</p>
+                    </div>
+                    <div class="form-group mar-top-bot20">
+                        <label for="port_seo_multimedia_video">_lang_get_message('modal_seo_port_rrss_video')_ <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_rrss_video_help')_"></span></label>
+                        <input type="text" name="port_seo_multimedia_video" id="port_seo_multimedia_video" class="form-control input-sm noradius" required>
+                        <p class="txtnextgray">_lang_get_message('modal_seo_port_rrss_video_copy')_ <span class="fas fa-link"></span> _lang_get_message('modal_seo_port_rrss_from_the')_ <a href="/cgi-cpn/dam/prontus_dam_search.cgi?_prontus_id=%%_prontus_id%%" target="_blank">_lang_get_message('modal_seo_port_rrss_media_lib')_</a>.</p>
+                    </div>
+                    <div class="form-group mar-top-bot20">
+                        <label for="port_seo_multimedia_audio">_lang_get_message('modal_seo_port_rrss_audio')_ <span class="fas fa-question-circle" title="_lang_get_message('modal_seo_port_rrss_audio_help')_"></span></label>
+                        <input type="text" name="port_seo_multimedia_audio" id="port_seo_multimedia_audio" class="form-control input-sm noradius" required>
+                        <p class="txtnextgray">_lang_get_message('modal_seo_port_rrss_audio_copy')_ <span class="fas fa-link"></span> _lang_get_message('modal_seo_port_rrss_from_the')_ <a href="/cgi-cpn/dam/prontus_dam_search.cgi?_prontus_id=%%_prontus_id%%" target="_blank">_lang_get_message('modal_seo_port_rrss_media_lib')_</a>.</p>
+                    </div>
+                </form>
+            </div>
+            <div class="noborder monoborder txtnextwhite pad-top-bot7 pad-dal-footer modal-footer">
+                <div class="pull-right">
+                    <button type="button" class="hovwhite radius15 noborder pad-top-bot7 pad-lef-rig20 mar-lef-rig2 int-nextgray4 nextgray4" data-dismiss="modal">_lang_get_message('global_close')_</button>
+                    <button type="button" class="hovwhite radius15 noborder pad-top-bot7 pad-lef-rig20 mar-lef-rig2 int-nextgreen nextgreen" name="port_seo_guardar">_lang_get_message('global_save')_</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('index_heading')_ | %%_prontus_id%%</title>
+%%macro(common/head.html)%%
+    <script src="/prontus/cpan/js-local/ComunesPass.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/ChangePass.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/ChangeExpiredPass.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Login.class.js?ver=%%_prontus_version_corta%%"></script>
+    <!--POST-UPDATE--><script>Login.updating = true</script><!--/POST-UPDATE-->
+
+    <script>
+    var textmsg = "<strong>Tu navegador ({brow_name}) no es 100% compatible con Prontus<\/strong>. Revisa <a target=\"_blank\" href=\"http://develop.prontus.cl/prontus_operacion_v11_2/site/artic/20101130/pags/20101130125152.html\">acá<\/a> los navegadores soportados para tu versión de Prontus.<a{up_but}>Actualizar Navegador</a> <a{ignore_but}>Ignorar</a>";
+    var $buoop = {vs:{i:10,f:-4,o:-4,s:8,c:-4},api:4, reminder: 0, text: textmsg};
+    function $buo_f(){
+     var e = document.createElement("script");
+     e.src = "/prontus/cpan/js-local/browser-update/update.min.js?ver=%%_prontus_version_corta%%";
+     document.body.appendChild(e);
+    };
+    try {document.addEventListener("DOMContentLoaded", $buo_f,false)}
+    catch(e){window.attachEvent("onload", $buo_f)}
+    </script>
+</head>
+<body class="full-height-width nextblue monlight pt10">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-offset-5 col-sm-14 col-md-offset-8 col-md-8 col-lg-offset-9 col-lg-6">
+                <div class="text-center">
+                    <img src="/prontus/cpan/imag/logo/prontus-logo-260x100-ini.png" width="260" height="100" alt="Logo Prontus CMS" title="Prontus CMS">
+                </div>
+                <div class="panel bordergray2 shadow noradius bodysite">
+                    <div class="nextgray2 panel-heading pad-top-bot18 pad-lef-rig30 txtnextgray noradius"><strong>_lang_get_message('index_heading')_</strong></div>
+                    <div class="panel-body pad-top-bot30 pad-lef-rig30">
+                        <form method="post" name="FrmLogin" action="#" id="FrmLogin" autocomplete="on">
+                            <input type="hidden" name="_prontus_id" id="_prontus_id" value="%%_prontus_id%%" >
+                            <input type="hidden" name="_lang" id="_lang" value="%%_user_language%%" >
+                            <div id="loginbox" class="hide-element">
+                                <div class="form-group">
+                                    <label for="_usr"> _lang_get_message('global_username')_</label>
+                                    <div class="input-group">
+                                        <span class="noborder input-group-addon nobg noradius"><i class="far fa-user txtnextgray" aria-hidden="true"></i></span>
+                                        <input type="text" id="_usr" name="_usr" class="form-control noborder nextgray radius10" maxlength="30" >
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="_psw"> _lang_get_message('global_password')_</label>
+                                    <div class="input-group">
+                                        <span class="noborder input-group-addon nobg noradius"><i class="fas fa-lock txtnextgray" aria-hidden="true"></i></span>
+                                        <input type="password" id="_psw" name="_psw" class="form-control noborder nextgray radius10" maxlength="30">
+                                    </div>
+                                </div>
+                                <div class="form-group prontus-sso" id="prontus-sso">
+                                    <label for="prontus-sso-select"> _lang_get_message('index_prontus_select')_</label>
+                                    <div class="input-group">
+                                        <span class="input-group-addon"><i class="glyphicon glyphicon-home" aria-hidden="true"></i></span>
+                                        <select id="prontus-sso-select" class="form-control"></select>
+                                    </div>
+                                </div>
+                                <div class="form-group hide-element" id="prontus-2fa">
+                                    <label for="_psw"> _lang_get_message('index_verification_code')_</label>
+                                    <div class="input-group">
+                                        <span class="noborder input-group-addon nobg noradius"><i class="fas fa-lock txtnextgray" aria-hidden="true"></i></span>
+                                        <input type="text" id="_2fa_code" name="_2fa_code" class="form-control noborder nextgray radius10" maxlength="30" disabled="disabled">
+                                        <input type="hidden" id="_2fa_token" name="_2fa_token" disabled="disabled">
+                                    </div>
+                                </div>
+                                <div class="cen pad-top-bot20 boton-ingresar">
+                                    <div>
+                                        <button type="submit" name="_sbmit" id="login-submit" class="hovwhite radius15 noborder txtnextwhite pad-top-bot7 mar-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn" value="Ingresar">
+                                            <span class="fas fa-sign-in-alt" aria-hidden="true"></span> _lang_get_message('index_submit_message')_
+                                        </button>
+                                    </div>
+                                    %%if_oidc_habilitado%%
+                                    <div>
+                                        <a href="/cgi-cpn/sso/prontus_oidc_init.cgi?_prontus_id=%%_prontus_id%%" class="hovwhite radius15 noborder txtnextwhite pad-bot4 mar-bot5 pad-lef-rig20 int-nextgreen nextgreen btn" value="Ingresar con %%texto_oidc%%">
+                                            <span class="fas fa-sign-in-alt" aria-hidden="true"></span> _lang_get_message('index_oidc_login_message')_ %%texto_oidc%%
+                                        </a>
+                                    </div>
+                                    %%/if_oidc_habilitado%%
+                                    <div>
+                                        <a href="#" id="login-forgotten" class="btn hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4">
+                                            <span class="far fa-question-circle" aria-hidden="true"></span> _lang_get_message('index_forgot_password')_
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="checkSession">
+                                <p class="text-center"><strong>_lang_get_message('index_verifying_active_session')_</strong></p>
+                                <div class="progress loading-action block">
+                                    <div class="progress-bar progress-bar-striped active" role="progressbar" style="width: 100%">
+                                        <span>_lang_get_message('global_wait')_</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div><!-- /.PANEL -->
+                <div id="login-alert" class="alert alert-next-crit hide-element" role="alert">
+                    <span class="glyphicon glyphicon-exclamation-sign" aria-hidden="true"></span>
+                    <span class="sr-only">_lang_get_message('global_error_title')_¡</span>
+                    <span class="msg">_lang_get_message('index_error')_</span>
+                </div>
+            </div>
+        </div>
+    </div><!-- /.CONTAINER-FLUID -->
+    %%macro(common/loading.html)%%
+</body>
+</html>

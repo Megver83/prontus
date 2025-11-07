@@ -1,0 +1,27 @@
+<div class="nobg pad-top-bot10 pad-lef-rig10 cen">
+    <button type="button" class="w100 pt9 mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn" data-namespace="mediamanager" data-event="click" data-method="bancoimg.actions.showFotoUpload" id="subir-imagenes-banco">
+        <span class="fas fa-upload" aria-hidden="true"></span> _lang_get_message('dam_upload_images')_</button>
+    <button type="button" class="w100 pt9 mar-top-bot7 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig10 int-nextgray4 nextgray4 btn" data-namespace="mediamanager" data-event="click" data-method="dam.actions.openModal">
+        <span class="far fa-images" aria-hidden="true"></span> _lang_get_message('global_multimedia_library')_</button>
+</div>
+<div class="bordergray2 shadow panel mar-bot25 panel-primary panel-port-areas noradius noborder" id="banco-img">
+    <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2 over-hidden-y" role="tab" id="panel-derecho-bancoimagenes-title">
+        <h5 class="panel-title" role="button" data-toggle="collapse" data-target="#panel-derecho-bancoimagenes" aria-expanded="true" aria-controls="panel-derecho-bancoimagenes">
+            <span class="w100 block">_lang_get_message('global_image_bank')_</span>
+            <span class="mar-lef-rig0 label banco-total pad-lef-rig0 txtnextgray2 mar-top-bot7">%%total_banco_imagenes%%</span>
+            <button type="button" class="delete-unused mar-lef-rig0 w25px h25px btn btn-default btn-xs hovwhite txtnextwhite int-nextgray4 nextgray4 radius10" title="Marcar fotos sin uso para su eliminación. Una vez guardado el artículo se eliminarán de forma definitiva.">
+                <span class="glyphicon glyphicon-trash"></span>
+            </button>
+            <span class="glyphicon glyphicon-chevron-down pull-right area-active"></span>
+            <span class="glyphicon glyphicon-chevron-left pull-right area-inactive"></span>
+        </h5>
+    </div>
+
+    <div id="panel-derecho-bancoimagenes" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="panel-derecho-bancoimagenes-title">
+        <div class="panel-body padding-top-0">
+            <div class="banco-imagenes pad-top-bot15" id="scroll-banco">
+              %%macro(_banco_imagenes_fotos.html)%%
+            </div>
+        </div>
+    </div>
+</div>

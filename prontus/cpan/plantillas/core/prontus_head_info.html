@@ -1,0 +1,124 @@
+<ul class="pt9 nav pull-left">
+    <li class="pull-left mar-top-bot15 mar-lef-rig15">
+        <div class="pull-left txtnextwhite">
+        <span>_lang_get_message('global_youre_in')_</span>
+<!--NO-SSO--><strong class="txtnextwhite">%%_prontus_id%%</strong><!--/NO-SSO-->
+<!--SSO-->
+        <select id="prontus-sso-select" class="shadownone nobg monbold noradius mar-lef-rig5 wauto noborder iblock hauto pad-lef5 pad-rig25 pad-top-bot0 pt9 txtnextwhite form-control">
+        ##item##<option class="pt9 txtnextgray2 nextwhite" value="##prontus##" ##selected##>##prontus##</option>##/item##
+        </select>
+<!--/SSO-->
+        </div>
+        <div class="txtnextwhite hidden-on-1200 %%seo%%hidden-on-1500%%/seo%% pull-left">
+        &nbsp;(%%_prontus_version%%)
+        </div>
+    </li>
+    <li class="pull-left mar-top-bot8 mar-lef-rig0" id="update-prontus">
+    <!--UPDATE-->
+        <div class="cir-bg-white btn-xs" title="_lang_get_message('global_update_prontus_to')_ %%_status_upd%%" data-prontus-version="%%_status_upd%%">
+            <span class="pad-top2 pt12 txtnextgreen fas fa-download" aria-hidden="true"></span>
+        </div>
+    <!--/UPDATE-->
+    <!--NO_UPDATE-->
+        <div class="cir-bg-white btn-xs">
+        <span class="pad-top2 pt12 txtnextgreen fas fa-check-double" aria-hidden="true" title="_lang_get_message('global_prontus_is_updated')_"></span>
+        </div>
+    <!--/NO_UPDATE-->
+    <!--UPDATE_LOCK-->
+        <div class="cir-bg-white btn-xs">
+        <span class="pad-top2 pt12 txtnextgray4 fas fa-lock" aria-hidden="true" title="_lang_get_message('global_updates_disabled')_"></span>
+        </div>
+    <!--/UPDATE_LOCK-->
+    <!--UPDATE_NOINFO-->
+        <div class="cir-bg-white btn-xs">
+        <span class="pad-top2 pt12 txtnextyellow fas fa-exclamation-triangle" aria-hidden="true" title="_lang_get_message('global_no_update_info')_"></span>
+        </div>
+    <!--/UPDATE_NOINFO-->
+    </li>
+</ul>
+<ul class="pt9 nav pull-left mar-top2">
+    <li class="pull-left mar-lef15 mar-top12 mar-rig0">
+        <!--QUOTA_BLOCK-->
+        <!--QUOTA_DATA-->
+        <span class="text-quota txtnextwhite"><span class="txtnextwhite glyphicon glyphicon-hdd" aria-hidden="true"></span>
+        <span>%%_usado_format%%</span>
+        <span class="hidden-on-360"> / %%_quota_asig_format%%</span>
+        <div class="mar-lef15 quota_data progress hidden-on-950 %%s3%%hidden-on-1300%%/s3%% %%seo%%hidden-on-1700%%/seo%% noradius noborder">
+            <div class=" noradius noborder progress-bar progress-bar-%%_class_level%%" role="progressbar" aria-valuenow="%%_usado_porc%%" aria-valuemin="0" aria-valuemax="100" style="width: %%_usado_porc%%;">
+                <span class="txtnextwhite padding-5">%%_usado_porc%%</span>
+            </div>
+        </div>
+        <!--/QUOTA_DATA-->
+        <!--QUOTA_MSG-->
+        <span class="txtnextwhite text-quota">%%_quota_msg%%</span>
+        <!--/QUOTA_MSG-->
+        <!--QUOTA_BLOCK-->
+    </li>
+    <!--S3-BLOCK-->
+    <li class="pull-left mar-bot15 mar-top12 mar-lef20 mar-rig0 hidden-on-550">
+        <span class="text-quota txtnextwhite"><span class="txtnextwhite fas fa-cloud"></span> %%_usado_format_s3%% / %%_quota_asig_format_s3%%</span>
+        <div class="mar-lef15 quota_data progress %%s3%%hidden-on-1300%%/s3%% %%seo%%hidden-on-1700%%/seo%% noradius noborder">
+            <div class=" noradius noborder progress-bar progress-bar-%%_class_level_s3%%" role="progressbar" aria-valuenow="%%_usado_porc_s3%%" aria-valuemin="0" aria-valuemax="100" style="width: %%_usado_porc_s3%%;">
+                <span class="txtnextwhite padding-5">%%_usado_porc_s3%%</span>
+            </div>
+        </div>
+    </li>
+    <!--/S3-BLOCK-->
+<!--SEO_ACTIVO-->
+    <!--ANALYTICS-BLOCK-->
+    <li class="pull-left mar-bot15 mar-top12 mar-lef20 mar-rig0 hidden-on-1200">
+        <span class="txtnextwhite"><span class="txtnextwhite fas fa-chart-line"></span> _lang_get_message('global_seo_pageviews')_ <span id="google-analytics-pageviews"> - </span> <span id="google-analytics-pageviews-icon"> </span> _lang_get_message('global_seo_users')_ <span id="google-analytics-users"> - </span> <span id="google-analytics-users-icon"></span> </span>
+    </li>
+    <!--/ANALYTICS-BLOCK-->
+    <!--SEARCH_CONSOLE-BLOCK-->
+    <li class="pull-left mar-bot15 mar-lef-rig15 mar-top12 mar-lef20 mar-rig0 hidden-on-1400">
+        <span class="txtnextwhite"><span class="txtnextwhite fas fa-chart-pie"></span> _lang_get_message('global_seo_prints')_ <span id="google-search-console-prints"> - </span> <span id="google-search-console-prints-icon"> </span> _lang_get_message('global_seo_clicks')_ <span id="google-search-console-clicks"> - </span> <span id="google-search-console-clicks-icon"> </span></span>
+    </li>
+    <!--/SEARCH_CONSOLE-BLOCK-->
+<!--/SEO_ACTIVO-->
+</ul>
+<ul class="nav pull-right hidden-xs">
+    <li class="pull-left">
+        <div class="btn-group">
+            <button type="button" class="pad-top-bot10 mar-top-bot5 int-nextwhite pad-top-bot7 noradius noborder txtnextblue navbar-btn btn dropdown-toggle over-hidden-x" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" id ="prontus-user-menu">
+                <span class="pad-rig10 txtnextblue glyphicon glyphicon-user" aria-hidden="true"></span>
+                <span class="max-w100px over-hidden-x">%%_prontus_user_name%%</span>
+                <span class="max-w110px over-hidden-x">(%%_prontus_user_perfil%%)</span>
+                <span class="caret txtnextblue"></span>
+            </button>
+            <ul class="txtnextblue dropdown-menu noborder noradius pad-top-bot10 pad-lef-rig10">
+                <!--ONLY_ADMIN-->
+                <li class="int-nextwhite">
+                    <a class="crearAlerta txtnextblue" href="#">
+                        <i class="pad-rig10 pt12 fas fa-bell" aria-hidden="true"></i>
+                        <span>_lang_get_message('global_create_alert')_</span>
+                    </a>
+                </li>
+                <li role="separator" class="divider"></li>
+                <!--/ONLY_ADMIN-->
+                <li class="int-nextwhite">
+                    <a class="cambiarClaveHead txtnextblue" href="#">
+                        <i class="pad-rig10 pt12 fas fa-key" aria-hidden="true"></i>
+                        <span>_lang_get_message('global_change_password')_</span>
+                    </a>
+                </li>
+                <li role="separator" class="divider"></li>
+                <li class="int-nextwhite">
+                    <a class="cambiarIdiomaHead txtnextblue" href="#">
+                        <i class="pad-rig10 pt12 fas fa-flag" aria-hidden="true"></i>
+                        <span>_lang_get_message('global_change_language')_</span>
+                    </a>
+
+                </li>
+                <li role="separator" class="divider"></li>
+                <li class="int-nextwhite">
+                    <a class="cerrarSesionHead txtnextblue" href="#">
+                        <i class="pad-rig10 pt12 fas fa-sign-out-alt" aria-hidden="true"></i>
+                        <span>_lang_get_message('global_logout')_</span>
+                    </a>
+
+                </li>
+            </ul>
+        </div>
+    </li>
+</ul>

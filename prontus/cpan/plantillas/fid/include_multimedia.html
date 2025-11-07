@@ -1,0 +1,18 @@
+<div class="multimedia-container multimedia-##type## mar-bot10 noborder cen" id="multimedia-container-##id##" data-name="multimedia_##id##">
+    <div class="pull-left">
+        <div class="multimedia-label"><span class="glyphicon glyphicon-film"></span> ##label##</div>
+        <div class="multimedia-box">
+            <div class="multimedia-filename">%%multimedia_##id##%%</div>
+            <div class="multimedia-botones">
+                <button class="w40px h40px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 pad-top-bot7 int-nextgray2 nextgray2 btn btn-default hide-element" type="button" title="_lang_get_message('global_copy_url')_" data-namespace="multimedia" data-event="click" data-method="actions.copyUrlMultimedia"><i class="fa-solid fa-link"></i></button>
+                <button class="w40px h40px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 pad-top-bot7 int-nextgray2 nextgray2 btn btn-default" type="button" title="_lang_get_message('include_fid_download_file')_" disabled="disabled" data-namespace="multimedia" data-event="click" data-method="actions.downloadMultimedia"><span class="fas fa-download"></span></button>
+                <button class="w40px h40px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 pad-top-bot7 int-nextgray2 nextgray2 btn btn-default" type="button" title="_lang_get_message('include_fid_delete')_" disabled="disabled" data-namespace="multimedia" data-event="click" data-method="actions.deleteMultimedia"><span class="far fa-trash-alt"></span></button>
+                <button class="w40px h40px mar-lef-rig5 hovgray circleradius pad-top-bot8 noborder txtnextgray2 pad-top-bot7 int-nextgray2 nextgray2 btn btn-default selectMultimedia" type="button" title="_lang_get_message('include_fid_select_file')_"><span class="fas fa-upload"></span></button>
+            </div>
+        </div>
+    </div>
+    <!-- SIN ESTO SE BORRA DEL FID EL ARCHIVO ADJUNTO -->
+    <input type="file" name="multimedia_##id##" id="multimedia_##id##" class="hide">
+    <!--VIDEO--><span class="ayuda nextita pt9">_lang_get_message('include_fid_supported_video')_</span><!--/VIDEO-->
+    <!--AUDIO--><span class="ayuda nextita pt9">_lang_get_message('include_fid_supported_audio')_</span><!--/AUDIO-->
+</div>

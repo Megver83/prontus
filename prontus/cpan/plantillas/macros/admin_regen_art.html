@@ -1,0 +1,156 @@
+<div class="mensajes">
+    <div class="mar-top-bot10 alert alert-next-normal">
+        <p>_lang_get_message('admin_regen_art_alert')_</p>
+        </div>
+        <div class="mar-top-bot15" role="group">
+            <button id="toggle_regen_articulos_avanzada" class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm" name="ver_config_avanzada"
+            title="_lang_get_message('global_show_advanced_option')_">
+            <span class="txtnextwhite fas fa-plus"></span> _lang_get_message('global_show_advanced_option')_</button>
+            <button id="mostrar_log_articulos" href="/%%_prontus_id%%/cpan/procs/prontus_art_regen_log.html" class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm"
+            name="ver_log_regen_articulos" title="_lang_get_message('global_open_last_log')_">
+            <span class="txtnextwhite fas fa-list-ul"></span> _lang_get_message('global_view_last_log')_</button>
+        </div>
+    </div>
+    <div class="regen_avanzado hide-element">
+        <form name="regen_art" id="regen_art">
+            <div class="row">
+            <div class="col-xs-22 col-sm-12 col-md-12 col-lg-12">
+                <div class="">
+                    <div class=" ">
+                        <div class="">
+                            <h5 class="nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('admin_regen_art_include_title')_</h5>
+                            <p class="pad-lef-rig10 help-block nextita pt8">_lang_get_message('admin_regen_art_select_one')_</p>
+                        </div>
+                        <div class="">
+                            <div class="utiles pad-top-bot10">
+                                <a href="#" id="seleccionar_todo_fid" class="mar-lef5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 ">
+                                    <span class="txtnextgray2 int-txtnextgray2 fas fa-check"></span> _lang_get_message('global_option_all')_</a>
+                                    <a href="#" id="seleccionar_ningun_fid" class="hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 ">
+                                        <span class="txtnextgray2 int-txtnextgray2 fas fa-ban"></span> _lang_get_message('global_option_none')_</a>
+                                    </div>
+                                    <div class="pad-lef-rig10 pad-top-bot10 ">
+                                        <div class="">
+                                            <div class="row">
+                                                <div class="mar-top-bot5 col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_col_fid')_</div>
+                                                <div class="mar-top-bot5 pad-lef-rig0 col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_option_include')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="">
+                                            %%filas_tabla_checkbox_fids%%
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class=" ">
+                        <div>
+                            <h5 class="nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('global_filter_by_cat')_</h5>
+                            <p class="pad-lef-rig10 help-block nextita pt8">_lang_get_message('admin_regen_art_select_cat')_</p>
+                        </div>
+                        <div class="pad-lef-rig10">
+                            <div class="row">
+                                <div class=" pad-top-bot10 col-xs-24 col-sm-16 col-md-14">_lang_get_message('global_section')_</div>
+                                <div class="col-xs-24 col-sm-8 col-md-10 pad-top-bot5">
+                                    <select name="_seccion1" id="_seccion1" class="noradius select-tax form-control">
+                                        <option value="0"></option>
+                                        %%secciones%%
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="  col-xs-24 col-sm-16 col-md-14">_lang_get_message('global_topic')_</div>
+                                <div class="col-xs-24 col-sm-8 col-md-10 pad-top-bot5">
+                                    <select name="_tema1" id="_tema1" class="noradius select-tax form-control">
+                                        <option value="0"></option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="  col-xs-24 col-sm-16 col-md-14">_lang_get_message('global_subtopic')_</div>
+                                <div class="col-xs-24 col-sm-8 col-md-10 pad-top-bot5">
+                                    <select name="_subtema1" id="_subtema1" class="noradius select-tax form-control">
+                                        <option value="0"></option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xs-22 col-sm-10 col-md-10 col-lg-8">
+                <div class=" ">
+                    <div class="w100 hauto ">
+                        <h5 class="nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('admin_regen_art_search_date_or_art')_</h5>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <select name="operador-art" class="noradius form-control" id="operador-art">
+                                <option value="mayor">_lang_get_message('global_greater_or_equal')_</option>
+                                <option value="menor">_lang_get_message('global_less_or_equal')_</option>
+                                <option value="fecha">_lang_get_message('global_specific_date')_</option>
+                                <option value="rango">_lang_get_message('global_specific_range')_</option>
+                                <option value="ts">_lang_get_message('global_art_identifier')_</option>
+                            </select>
+                        </div>
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <input type="text" name="fecharegen" id="fecharegen" value="" class="noradius form-control">
+                            <input type="hidden" name="ts_art" id="ts_art" value="" class="noradius form-control">
+                        </div>
+                    </div>
+                    <div class="row daterange hide-element">
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <label for="datefrom">_lang_get_message('global_range_from')_</label>
+                            <input type="text" name="datefrom" id="datefrom" value="" class="noradius form-control">
+                        </div>
+
+                        <div class="col-xs-24 col-sm-10 col-md-10">
+                            <label for="dateto">_lang_get_message('global_range_until')_</label>
+                            <input type="text" name="dateto" id="dateto" value="" class="noradius form-control">
+                        </div>
+                    </div>
+                </div>
+                <div class="">
+                    <div class="">
+                        <h5 class="iblock w100 nextgray1 pad-lef-rig10 pad-top-bot10">_lang_get_message('admin_regen_art_view_include')_</h5>
+                        <p class="pad-lef-rig10 help-block nextita pt8">_lang_get_message('admin_regen_art_select_one_view')_</p>
+                    </div>
+                    <div class="pad-lef-rig10 pad-top-bot10 utiles">
+                        <a href="#" id="seleccionar_toda_vista" class="mar-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 ">
+                            <span class="txtnextgray2 int-txtnextgray2 fas fa-check"></span> _lang_get_message('global_option_all_fem')_</a>
+                            <a href="#" id="seleccionar_ninguna_vista" class="hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 ">
+                                <span class="txtnextgray2 int-txtnextgray2 fas fa-check"></span> _lang_get_message('global_option_none_fem')_</a>
+                            </div>
+                            <div class="pad-lef-rig10 pad-top-bot10">
+                                <div class="row">
+                                    <div class="mar-top-bot5 col-xs-24 col-sm-16 col-md-16">_lang_get_message('global_view')_</div>
+                                    <div class="mar-top-bot5 pad-lef-rig0 col-xs-24 col-sm-8 col-md-8 ">_lang_get_message('global_option_include')_</div>
+                                </div>
+                            </div>
+                            <div class="pad-lef-rig10 pad-top-bot0">
+                                %%filas_tabla_checkbox_mvs%%
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div id="regen_articulos" class="hide-element pad-top-bot20">
+            <h4>_lang_get_message('admin_regen_art_bulk_regen')_</h4>
+            <div class="progress msg-progress mar-top-bot10">
+                <div class="pad-lef-rig0   noradius progress-bar progress-bar-info progress-bar-striped active" role="progressbar" aria-valuenow="100" aria-valuemin="0"
+                aria-valuemax="100" style="width: 100%"> _lang_get_message('global_processing')_...
+            </div>
+        </div>
+        <div>
+            <div class="msg-result pad-lef-rig0 pad-top-bot5 mar-top-bot0 noborder noradius nobg alert alert-success hide-element"><span class="txtnextgreen fas fa-check"></span> _lang_get_message('admin_regen_art_regenerate_success')_</div>
+            <div class="msg-error pad-lef-rig0 pad-top-bot5 mar-top-bot0 noborder noradius nobg alert alert-danger hide-element"></div>
+            <div class="msg-status pad-lef-rig0 pad-top-bot5 mar-top-bot0 noborder noradius nobg alert alert-info hide-element"></div>
+            <div class="msg-log pad-lef-rig0 pad-top-bot5 mar-top-bot10 noborder noradius nobg alert alert-info hide-element">
+                <a class="hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2 "  href="/%%_prontus_id%%/cpan/procs/prontus_art_regen_log.html" id="open_log_art" rel="log_regen">_lang_get_message('global_view_log')_</a>
+        </div>
+    </div>
+</div>
+<div class="mar-top-bot15">
+    <button id="actualizar_articulos" class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm" name="regen_articulos"
+        title="_lang_get_message('admin_regen_art_regen_arts')_">
+        <span class="txtnextwhite fas fa-sync"></span> _lang_get_message('admin_regen_art_regen_arts')_ </button>
+</div>

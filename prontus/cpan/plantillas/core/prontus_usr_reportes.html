@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>_lang_get_message('usr_report_title')_ | %%_prontus_id%%</title>
+        %%macro(common/head.html)%%
+        <script>var fechas_con_log = %%fechas_con_log%%;</script>
+        <script src="/prontus/cpan/js-local/EventosReportes.class.js?ver=%%_prontus_version_corta%%"></script>
+    </head>
+    <body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+        <!-- navbar -->
+        %%macro(common/navbar.html)%%
+        <!-- /navbar -->
+        <!-- container-fluid -->
+        <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+            <div class="full-height row">
+                <!-- sidebar -->
+                %%macro(common/sidebar.html)%%
+                <!-- /sidebar -->
+                <!-- contenido -->
+                <div class="full-height pt9 full-height inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                    <div class="row rowfix">
+                        <div class="col-xs-24"><h3 class="pull-left">_lang_get_message('usr_report_title')_</h3></div>
+                    </div>
+                    <div class="row bbordergray2 pad-top-bot5"></div>
+                    <!-- INICIO CONTENIDO PRINCIPAL -->
+                    <div class="row rowfix">
+                        <div class="pad-lef-rig0 col-xs-24">
+                            <div class="content">
+                                <div class="pad-top-bot10 pad-lef-rig10 ">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('usr_report_title_users_profiles')_</div>
+                                    <div class="nextwhite pad-lef-rig10 pad-top-bot10">
+                                        <div class="alert-next-normal mar-top-bot10">
+                                            <a id="usuarios-perfiles" href="/cgi-cpn/prontus_usr_reportes.cgi?_prontus_id=%%_prontus_id%%&accion=reporte-usuarios-perfiles" target="_blank">
+                                                <span class="fas fa-download"></span>
+                                                <span> _lang_get_message('usr_report_download_user_profile')_</span>
+                                            </a>
+                                        </div>
+                                        <table class="table">
+                                            <thead>
+                                              <tr>
+                                                <th scope="col">_lang_get_message('usr_report_column_user')_</th>
+                                                <th scope="col">_lang_get_message('usr_report_column_name')_</th>
+                                                <th scope="col">_lang_get_message('usr_report_column_lastname')_</th>
+                                                <th scope="col">_lang_get_message('usr_report_column_status')_</th>
+                                                <th scope="col">_lang_get_message('usr_report_column_date_creation')_</th>
+                                                <th scope="col">_lang_get_message('usr_report_column_date_last_access')_</th>
+                                                <th scope="col">_lang_get_message('usr_report_column_profile')_</th>
+                                              </tr>
+                                            </thead>
+                                            <tbody id="tabla-usuarios-perfiles">
+                                                %%tabla_usuarios_perfiles%%
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                <div class="pad-top-bot10 pad-lef-rig10 ">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('usr_report_title_profile_actions')_</div>
+                                    <div class="nextwhite pad-lef-rig10 pad-top-bot10">
+                                        <div class="alert-next-normal mar-top-bot10">
+                                            <a id="acciones-perfil" href="/cgi-cpn/prontus_usr_reportes.cgi?_prontus_id=%%_prontus_id%%&accion=reporte-acciones-perfil">
+                                                <span class="fas fa-download"></span>
+                                                <span> _lang_get_message('usr_report_download_profile_actions')_</span>
+                                            </a>
+                                        </div>
+                                        <table class="table">
+                                            <thead>
+                                              <tr>
+                                                <th scope="col">_lang_get_message('usr_report_column_profile')_</th>
+                                                <th scope="col">_lang_get_message('usr_report_column_action')_</th>
+                                                <th scope="col">_lang_get_message('usr_report_column_activity')_</th>
+                                              </tr>
+                                            </thead>
+                                            <tbody id="tabla-perfiles-acciones">
+                                                %%tabla_acciones_perfil%%
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                <div class="pad-top-bot10 pad-lef-rig10 ">
+                                    <div class="nextgray2 pad-lef-rig10 pad-top-bot10 pt12">_lang_get_message('usr_report_title_event_log')_</div>
+                                    <div class="pad-top-bot10 pad-lef-rig10 nextwhite">
+                                        <p>_lang_get_message('usr_report_title_event_log_desc')_</p>
+                                        <div class="alert-next-normal mar-top-bot10">
+                                            <a id="log-eventos-fecha" href="/cgi-cpn/prontus_usr_reportes.cgi?_prontus_id=%%_prontus_id%%&accion=reporte-eventos&fecha=%%fecha_aaaammdd%%">
+                                                <span class="fas fa-download"></span>
+                                                <span> _lang_get_message('usr_report_download_event_log')_</span>
+                                            </a>
+                                        </div>
+                                        <div class="input-group">
+                                            <input type="text" id="logs-datepicker" maxlength="12" autocomplete="off" value="" class="noradius h35px pad-top0 pad-bot5 pad-lef-rig5 form-control input-sm datetimepicker">
+                                            <span class="glyphicon glyphicon-calendar input-group-addon top-0 txtnextgray2 w30px" aria-hidden="true"></span>
+                                        </div>
+                                    </div>
+                                    <div class="pad-top-bot10 pad-lef-rig10 nextwhite listado">
+                                        <div class="row">
+                                            <div class="col-xs-24 col-sm-24 col-md-24 col-lg-24">
+                                                <table class="table">
+                                                    <thead>
+                                                      <tr>
+                                                        <th class="col-md-6">_lang_get_message('usr_report_column_action')_</th>
+                                                        <th class="col-md-3">_lang_get_message('usr_report_column_target_user')_</th>
+                                                        <th class="col-md-3">_lang_get_message('usr_report_column_date')_</th>
+                                                        <th class="col-md-3">_lang_get_message('usr_report_column_time')_</th>
+                                                        <th class="col-md-3">_lang_get_message('usr_report_column_ip')_</th>
+                                                        <th class="col-md-3">_lang_get_message('usr_report_column_admin_user')_</th>
+                                                      </tr>
+                                                    </thead>
+                                                    <tbody id="tabla-log">
+                                                        %%tabla_log%%
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FIN CONTENIDO PRINCIPAL -->
+                </div>
+                <!-- /contenido .admin-port -->
+            </div><!-- /.row -->
+        </div><!-- /container-fluid -->
+        <!-- templates -->
+        %%macro(common/footer_prontus.html)%%
+    </body>
+</html>

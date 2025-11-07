@@ -1,0 +1,125 @@
+    <div class="bordergray2 shadow panel mar-bot0 panel-primary panel-port-areas noradius noborder">
+        <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2 over-hidden-y" role="tab" id="panel-derecho-acciones-title">
+            <h5 class="panel-title" role="button" data-toggle="collapse" data-target="#panel-derecho-opciones" aria-expanded="true" aria-controls="panel-derecho-opciones">
+                <span>_lang_get_message('opciones_publish_options')_</span>
+                <span class="glyphicon glyphicon-chevron-down pull-right area-active"></span>
+                <span class="glyphicon glyphicon-chevron-left pull-right area-inactive"></span>
+            </h5>
+        </div>
+        <div id="panel-derecho-opciones" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="panel-derecho-acciones-title">
+            <div class="panel-body form-horizontal pad-top-bot20 pad-lef-rig20 ">
+                <div class="form-group form-group-sm mar-top-bot15">
+                    <div class="col-xs-8 col-md-7 col-lg-12"><label class="control-label" >_lang_get_message('global_col_type')_</label></div>
+                    <div class="col-xs-16 col-md-17 col-lg-12">
+                        <!--FID-SELECT-->
+                        <select class="form-control noradius" name="_fid" id="_fid-selector">
+                            <!--FID-OPTION--><option value="%%_fid_option_value%%" %%_fid_selected%%>%%_fid_label%%</option><!--/FID-OPTION-->
+                        </select>
+                        <!--/FID-SELECT-->
+                        <!--FID-INPUT--><input type="hidden" name="_fid" value="%%_fid%%" />
+                        <input type="text" class="form-control noradius txtnextgray3" value="%%_fid_label%%" readonly /><!--/FID-INPUT-->
+                    </div>
+                </div>
+                <div class="form-group form-group-sm mar-top-bot15">
+                    <div class="col-xs-8 col-md-7 col-lg-12"><label class="control-label" >_lang_get_message('global_col_template')_</label></div>
+                    <div class="col-xs-16 col-md-17 col-lg-12">
+                        <!--PLT-SELECT-->
+                        <select class="form-control noradius " name="_plt" id="_plt-selector">
+                            <!--PLT-OPTION--><option value="%%_plt_option_value%%" %%_plt_selected%%>%%_plt_label%%</option><!--/PLT-OPTION-->
+                        </select>
+                        <!--/PLT-SELECT-->
+                        <!--PLT-INPUT--><input type="text" class="form-control noradius txtnextgray3" name="_plt" value="%%_plt%%" readonly /><!--/PLT-INPUT-->
+                    </div>
+                    <div class="col-xs-24">
+                        <div class="checkbox">
+                            <label class="control-label"><input type="checkbox" id="_alta" name="_alta" value="1" %%_alta_check%% /> _lang_get_message('opciones_alta')_</label>
+                        <!--ALTA_HIDDEN--><input type="hidden" name="_alta" value="%%_alta_value%%" /><!--/ALTA_HIDDEN-->
+                        </div>
+                    </div>
+                    <!--INDEXAR_HIDDEN--><input type="hidden" name="_indexar" value="%%_indexar_value%%" /><!--/INDEXAR_HIDDEN-->
+                    <!--INDEXAR_CHECK-->
+                    <div class="col-xs-24">
+                        <div class="checkbox">
+                            <label class="control-label"><input type="checkbox" id="_indexar" name="_indexar" value="1" %%_indexar_check%%> _lang_get_message('opciones_index')_</label>
+                        </div>
+                    </div>
+                    <!--/INDEXAR_CHECK-->
+                    <!--PRIORIZAR_CHECK-->
+                    <!--ELASTICSEARCH_HABILITADO-->
+                    <div class="col-xs-24">
+                        <div class="checkbox">
+                            <label class="control-label"><input type="checkbox" id="_priorizar" name="_priorizar" value="1" %%_priorizar_check%% > _lang_get_message('opciones_prioritize_in_search')_</label>
+                        </div>
+                    </div>
+                    <!--/ELASTICSEARCH_HABILITADO-->
+                    <!--/PRIORIZAR_CHECK-->
+                    <!--PRIORIZAR_HIDDEN--><input type="hidden" name="_priorizar" value="%%_priorizar_value%%" /><!--/PRIORIZAR_HIDDEN-->
+                </div>
+                <div class="form-group form-group-sm margin-bottom-5 hide-element" id="div-fechas">
+                    <div class="col-xs-24 mar-top10 mar-bot0">
+                        <label class="control-label monreg">_lang_get_message('global_open_publishing')_</label>
+                    </div>
+                    <div class="w100 pad-lef-rig15 mar-top15 mar-bot10 col-xs-13 col-sm-24 col-md-12 date-selector">
+                        <div class="input-group">
+                            <input type="text" name="_fechapshrt" value="%%_fechapshrt%%" class="noradius form-control campo_fecha" maxlength="10"  autocomplete="off"/>
+                            <span class="circleradius glyphicon glyphicon-calendar input-group-addon nobg noborder top-0" aria-hidden="true"></span>
+                        </div>
+                    </div>
+
+                    <div class="w100 pad-lef-rig15 mar-top0 mar-bot0 col-xs-11 col-sm-24 col-md-12 date-selector">
+                        <div class="col-xs-21 col-sm-18 time-selector">
+                            <div class="input-group">
+                                <input type="text" name="_horap" value="%%_horap%%" class="noradius form-control campo_hora" maxlength="5" autocomplete="off"/>
+                                <span class="circleradius glyphicon glyphicon-time input-group-addon nobg noborder top-0" aria-hidden="true" ></span>
+                            </div>
+                        </div>
+                        <input type="hidden" name="_fechap" value="%%_fechap%%" />
+                        <div class="col-xs-2 col-sm-4 nopadding pull-right">
+                            <button class="mar-lef-rig0 w30px h30px noborder monlight hovgray circleradius noborder int-txtnextgray2 txtnextgray2  pad-top-bot4  int-nextgray2 nextgray2 btn btn-xs" id="actualizar-pub" type="button" title="_lang_get_message('opciones_update_datetime')_">
+                                <span class="int-txtnextgray2 txtnextgray2 glyphicon glyphicon-refresh" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                    </div>
+
+<!--CONTROL_FECHA-->
+                    <div class="col-xs-24 mar-top5 mar-bot15">
+                        <div class="checkbox" title="_lang_get_message('opciones_create_views_help')_">
+                            <label class="control-label" ><input type="checkbox" name="_publicarvistas" value="1" %%_publicarvistas%% />_lang_get_message('opciones_create_views')_</label>
+                        </div>
+                    </div>
+
+                    <div class="col-xs-24 mar-top15 mar-bot0">
+                        <label class="control-label monreg">_lang_get_message('global_expiration')_</label>
+                    </div>
+                    <div class="w100 pad-lef-rig15 mar-top15 mar-bot10 col-xs-13 col-sm-24 col-md-12 date-selector">
+                        <div class="input-group">
+                            <input type="text" name="_fechaeshrt" value="%%_fechaeshrt%%"  class="noradius form-control campo_fecha" maxlength="10" autocomplete="off"/>
+                            <span class="circleradius glyphicon glyphicon-calendar input-group-addon nobg noborder top-0" aria-hidden="true"></span>
+                        </div>
+                    </div>
+
+                    <div class="w100 pad-lef-rig15 mar-top0 mar-bot0 col-xs-11 col-sm-24 col-md-12 date-selector">
+                        <div class="col-xs-21 col-sm-18 time-selector">
+                            <div class="input-group">
+                                <input type="text" name="_horae" value="%%_horae%%" class="noradius form-control campo_hora" maxlength="5" autocomplete="off"/>
+                                <span class="circleradius glyphicon glyphicon-time input-group-addon nobg noborder top-0" aria-hidden="true" ></span>
+                            </div>
+                        </div>
+                        <input type="hidden" name="_fechae" value="%%_fechae%%" />
+                        <div class="col-xs-2 col-sm-4 nopadding">
+                            <button class="mar-lef-rig0 w30px h30px noborder monlight  hovgray circleradius noborder int-txtnextgray2 txtnextgray2  pad-top-bot4  int-nextgray2 nextgray2 btn btn-default btn-xs" id="actualizar-exp" type="button" title="_lang_get_message('opciones_update_datetime_exp')_">
+                                <span class="glyphicon glyphicon-refresh" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col-xs-24 mar-top5 mar-bot15">
+                        <div class="checkbox" title="_lang_get_message('opciones_unpublish_ports_help')_">
+                            <label class="control-label" ><input type="checkbox" id="_soloportadas" name="_soloportadas" value="1" %%_soloportadas%% />_lang_get_message('opciones_unpublish_ports')_</label>
+                        </div>
+                    </div>
+<!--/CONTROL_FECHA-->
+                </div>
+            </div>
+        </div>
+    </div>

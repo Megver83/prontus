@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('dashboard_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+</head>
+<body class="bodysite monlight pt10" data-prontus-id="%%_prontus_id%%">
+    %%macro(common/navbar.html)%%
+    <!-- container-fluid -->
+    <div class="container-fluid padding-5 over-hidden-x pad-top50">
+        <div class="row">
+            <!-- sidebar -->
+            %%macro(common/sidebar.html)%%
+            <!-- /sidebar -->
+            <!-- contenido -->
+            <div class="full-height pt9 inshadowleft pad-top-bot25 pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21">
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="col-xs-24 col-md-12">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true">_lang_get_message('dashboard_space_used')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body pt10">
+                                    <!--QUOTA_BLOCK-->
+                                    <!--QUOTA_DATA-->
+                                    <span class="mar-lef15 glyphicon glyphicon-hdd" aria-hidden="true"></span>
+                                    <span>%%_usado_format%% de %%_quota_asig_format%%</span>
+                                    <div class="mar-lef15 progress nextgray1">
+                                        <div class="progress-bar progress-bar-%%_class_level%%" role="progressbar" aria-valuenow="%%_usado_porc%%" aria-valuemin="0" aria-valuemax="100" style="width: %%_usado_porc%%;">
+                                            <span class="padding-5">%%_usado_porc%%</span>
+                                        </div>
+                                    </div>
+                                    <!--/QUOTA_DATA-->
+                                    <!--QUOTA_MSG-->
+                                    <span class="text-quota">%%_quota_msg%%</span>
+                                    <!--/QUOTA_MSG-->
+                                    <!--QUOTA_BLOCK-->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--S3-BLOCK-->
+                    <div class="col-xs-24 col-md-12">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true">_lang_get_message('dashboard_used_storage_s3')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body pt10">
+                                    <span class="mar-lef15 fas fa-cloud" aria- hidden="true"></span> %%_usado_format_s3%% de %%_quota_asig_format_s3%%</span>
+                                    <div class="mar-lef15 progress nextgray1">
+                                        <div class="progress-bar progress-bar-%%_class_level_s3%%" role="progressbar" aria-valuenow="%%_usado_porc_s3%%" aria-valuemin="0" aria-valuemax="100" style="width: %%_usado_porc_s3%%;">
+                                            <span class="padding-5">%%_usado_porc_s3%%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--/S3-BLOCK-->
+                </div>
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="%%graph_cols%%">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><span class="glyphicon glyphicon-hdd" aria-hidden="true"></span> _lang_get_message('dashboard_distribution_disk')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <canvas id="chart-space" height="300"></canvas>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--S3-BLOCK-->
+                    <div class="%%graph_cols%%">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><span class="fas fa-cloud" aria-hidden="true"></span> _lang_get_message('dashboard_distribution_s3')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <canvas id="chart-space-s3" height="300"></canvas>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="%%graph_cols%%">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><i class="fas fa-chart-pie" aria-hidden="true"></i> _lang_get_message('dashboard_distribution_total')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <canvas id="chart-space-s3-disk" height="300"></canvas>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--/S3-BLOCK-->
+                    <div class="col-xs-24 col-sm-12">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><i class="fas fa-pencil-alt" aria-hidden="true"></i> _lang_get_message('global_open_publishing')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <ul class="list-group">
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-offset-18 col-xs-6">Total</div>
+                                                    </div>
+                                                </li>
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-18"><i class="far fa-file-alt" aria-hidden="true"></i> _lang_get_message('global_articles')_</div>
+                                                        <div class="col-xs-6">%%art_total_count%%</div>
+                                                    </div>
+                                                </li>
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-18"><i class="fas fa-tags" aria-hidden="true"></i> _lang_get_message('global_tags')_</div>
+                                                        <div class="col-xs-6">%%tag_total_count%%</div>
+                                                    </div>
+                                                </li>
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-18"><i class="fas fa-folder-open" aria-hidden="true"></i> _lang_get_message('global_sections')_</div>
+                                                        <div class="col-xs-6">%%tax_total_count%%</div>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xs-24 col-sm-12">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><i class="fas fa-photo-video" aria-hidden="true"></i> _lang_get_message('global_multimedia')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <ul class="list-group">
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-offset-18 col-xs-6">Total</div>
+                                                    </div>
+                                                </li>
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-18"><i class="far fa-images" aria-hidden="true"></i> _lang_get_message('global_images')_</div>
+                                                        <div class="col-xs-6">%%count_foto%%</div>
+                                                    </div>
+                                                </li>
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-18"><i class="fas fa-film" aria-hidden="true"></i> _lang_get_message('global_videos')_</div>
+                                                        <div class="col-xs-6">%%count_video%%</div>
+                                                    </div>
+                                                </li>
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-18"><i class="fas fa-music" aria-hidden="true"></i> _lang_get_message('global_audios')_</div>
+                                                        <div class="col-xs-6">%%count_audio%%</div>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xs-24 col-sm-12">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><i class="fas fa-user-edit" aria-hidden="true"></i> _lang_get_message('dashboard_art_x_author')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <!-- Nav tabs -->
+                                        <ul class="nav nav-tabs" role="tablist">
+                                            <li role="presentation" class="active"><a href="#art_total" aria-controls="art_total" role="tab" data-toggle="tab">_lang_get_message('dashboard_beginning')_</a></li>
+                                            <li role="presentation"><a href="#art_30" aria-controls="art_30" role="tab" data-toggle="tab">_lang_get_message('dashboard_last_days')_</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-content">
+                                        <div role="tabpanel" class="tab-pane active" id="art_total">
+                                            <div class="row">
+                                                <div class="col-xs-24">
+                                                    <ul class="list-group">
+                                                        <li class="nobg noradius noborder bbordergray2 list-group-item">
+                                                            <div class="row txtnextgray2 pad-bot8">
+                                                                <div class="col-xs-18">_lang_get_message('global_author')_</div>
+                                                                <div class="col-xs-6">_lang_get_message('global_total')_</div>
+                                                            </div>
+                                                        </li>
+                                                        <!--AUTHOR_LOOP-->
+                                                        <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                            <div class="row txtnextgray2">
+                                                                <div class="col-xs-18">%%art_author%%</div>
+                                                                <div class="col-xs-6">%%art_count%%</div>
+                                                            </div>
+                                                        </li>
+                                                        <!--/AUTHOR_LOOP-->
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div role="tabpanel" class="tab-pane" id="art_30">
+                                            <div class="row">
+                                                <div class="col-xs-24">
+                                                    <ul class="list-group">
+                                                        <li class="nobg noradius noborder bbordergray2 list-group-item">
+                                                            <div class="row txtnextgray2 pad-bot8">
+                                                                <div class="col-xs-18">_lang_get_message('global_author')_</div>
+                                                                <div class="col-xs-6">_lang_get_message('global_total')_</div>
+                                                            </div>
+                                                        </li>
+                                                        <!--AUTHOR_LOOP_30-->
+                                                        <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                            <div class="row txtnextgray2">
+                                                                <div class="col-xs-18">%%art_author%%</div>
+                                                                <div class="col-xs-6">%%art_count%%</div>
+                                                            </div>
+                                                        </li>
+                                                        <!--/AUTHOR_LOOP_30-->
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xs-24 col-sm-12">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><i class="far fa-file-alt" aria-hidden="true"></i> _lang_get_message('dashboard_art_x_type')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <ul class="list-group">
+                                                <li class="nobg noradius noborder bbordergray2 list-group-item">
+                                                    <div class="row txtnextgray2 pad-bot8">
+                                                        <div class="col-xs-18">_lang_get_message('global_col_type')_</div>
+                                                        <div class="col-xs-6">_lang_get_message('global_quantity')_</div>
+                                                    </div>
+                                                </li>
+                                                <!--TYPE_LOOP-->
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-18">%%art_fid%%</div>
+                                                        <div class="col-xs-6">%%art_count%%</div>
+                                                    </div>
+                                                </li>
+                                                <!--/TYPE_LOOP-->
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--10_RECENT-->
+                    <div class="%%last_10_arts_cols%%">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><i class="far fa-clock" aria-hidden="true"></i> _lang_get_message('dashboard_last_art_created')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <ul class="list-group">
+                                                <li class="nobg noradius noborder bbordergray2 list-group-item active">
+                                                    <div class="row txtnextgray2 pad-bot8">
+                                                        <div class="col-xs-12 col-sm-10 col-md-10 col-lg-12">_lang_get_message('global_title_case')_</div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2">_lang_get_message('global_size')_</div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-3 col-lg-2">_lang_get_message('global_col_type')_</div>
+                                                        <div class="col-xs-3 col-sm-3 col-md-4 col-lg-3">_lang_get_message('global_section')_</div>
+                                                        <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4">_lang_get_message('dashboard_date_pub')_</div>
+                                                        <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1"></div>
+                                                    </div>
+                                                </li>
+                                                <!--ITEM_LOOP-->
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-12 col-sm-10 col-md-10 col-lg-12 over-hidden-x"><a href="%%artic_url%%" target="_blank">%%art_titu%%</a></div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2"><span title="%%disk_size%%%%s3%% | %%s3_size%%%%/s3%%">%%art_total_size%%</span></div>
+                                                        <div class="col-xs-2 col-sm-3 col-md-3 col-lg-2">%%art_tipoficha%%</div>
+                                                        <div class="col-xs-3 col-sm-4 col-md-4 col-lg-3">%%seccion1%%</div>
+                                                        <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4">%%fechahorap%%</div>
+                                                        <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 pull-right">
+                                                            <a href="%%edit_url%%" title="_lang_get_message('dashboard_edit_art')_" class="mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius int-txtnextwhite txtnextwhite pad-top3 pad-bot4 icon-btn btn-xs" target="%%_target%%">
+                                                                <span class="fas fa-pencil-alt"></span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                                <!--/ITEM_LOOP-->
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--/10_RECENT-->
+                    <!--10_SIZE-->
+                    <div class="%%last_10_arts_cols%%">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><span class="glyphicon glyphicon-hdd" aria-hidden="true"></span> _lang_get_message('dashboard_larger_arts')_</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <ul class="list-group">
+                                                <li class="nobg noradius noborder bbordergray2 list-group-item active">
+                                                    <div class="row txtnextgray2 pad-bot8">
+                                                        <div class="col-xs-12 col-sm-10 col-md-10 col-lg-12">_lang_get_message('global_title_case')_</div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2">_lang_get_message('global_size')_</div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-3 col-lg-2">_lang_get_message('global_col_type')_</div>
+                                                        <div class="col-xs-3 col-sm-3 col-md-4 col-lg-3">_lang_get_message('global_section')_</div>
+                                                        <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4">_lang_get_message('dashboard_date_pub')_</div>
+                                                        <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1"></div>
+                                                    </div>
+                                                </li>
+                                                <!--ITEM_LOOP-->
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-12 col-sm-10 col-md-10 col-lg-12 over-hidden-x"><a href="%%artic_url%%" target="_blank">%%art_titu%%</a></div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2"><span title="%%disk_size%%%%s3%% | %%s3_size%%%%/s3%%">%%art_total_size%%</span></div>
+                                                        <div class="col-xs-2 col-sm-3 col-md-3 col-lg-2">%%art_tipoficha%%</div>
+                                                        <div class="col-xs-3 col-sm-4 col-md-4 col-lg-3">%%seccion1%%</div>
+                                                        <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4">%%fechahorap%%</div>
+                                                        <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 pull-right">
+                                                            <a href="%%edit_url%%" title="_lang_get_message('dashboard_edit_art')_" class="mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius int-txtnextwhite txtnextwhite pad-top3 pad-bot4 icon-btn btn-xs" target="%%_target%%">
+                                                                <span class="fas fa-pencil-alt"></span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                                <!--/ITEM_LOOP-->
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--/10_SIZE-->
+                    <!--10_SIZE_S3-->
+                    <div class="%%last_10_arts_cols%%">
+                        <div class="bordergray2 shadow panel mar-bot25 panel-primary noradius noborder">
+                            <div class="pad-top-bot10 pad-lef-rig15 txtnextgray2 noradius noborder nextgray2">
+                                <div class="panel-title" aria-expanded="true"><span class="fas fa-cloud" aria-hidden="true"></span> 10 artículos de mayor tamaño en S3</div>
+                            </div>
+                            <div class="panel-collapse collapse in pad-top-bot10 pad-lef-rig10">
+                                <div class="pad-top-bot5 pad-lef-rig5 panel-body">
+                                    <div class="row">
+                                        <div class="col-xs-24">
+                                            <ul class="list-group">
+                                                <li class="nobg noradius noborder bbordergray2 list-group-item active">
+                                                    <div class="row txtnextgray2 pad-bot8">
+                                                        <div class="col-xs-12 col-sm-10 col-md-10 col-lg-12">_lang_get_message('global_title_case')_</div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2">_lang_get_message('global_size_s3')_</div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-3 col-lg-2">_lang_get_message('global_col_type')_</div>
+                                                        <div class="col-xs-3 col-sm-3 col-md-4 col-lg-3">_lang_get_message('global_section')_</div>
+                                                        <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4">_lang_get_message('dashboard_date_pub')_</div>
+                                                        <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1"></div>
+                                                    </div>
+                                                </li>
+                                                <!--ITEM_LOOP-->
+                                                <li class="nobg noradius noborder list-group-item bbordergray2">
+                                                    <div class="row txtnextgray2">
+                                                        <div class="col-xs-12 col-sm-10 col-md-10 col-lg-12 over-hidden-x"><a href="%%artic_url%%" target="_blank">%%art_titu%%</a></div>
+                                                        <div class="col-xs-2 col-sm-2 col-md-2 col-lg-2"><span title="%%s3_size%%">%%s3_size%%</span></div>
+                                                        <div class="col-xs-2 col-sm-3 col-md-3 col-lg-2">%%art_tipoficha%%</div>
+                                                        <div class="col-xs-3 col-sm-4 col-md-4 col-lg-3">%%seccion1%%</div>
+                                                        <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4">%%fechahorap%%</div>
+                                                        <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 pull-right">
+                                                            <a href="%%edit_url%%" title="Editar artículo" class="mar-lef-rig0 w25px h25px noborder cen nextgray4 int-nextgray4 hovwhite circleradius int-txtnextwhite txtnextwhite pad-top3 pad-bot4 icon-btn btn-xs" target="%%_target%%">
+                                                                <span class="fas fa-pencil-alt"></span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                                <!--/ITEM_LOOP-->
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--/10_SIZE_S3-->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/prontus/cpan/js-local/Dashboard.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script>
+        $(document).ready(function () {
+            Dashboard.init({
+                media_size: %%media_size%%,
+                asset_size: %%asset_size%%,
+                imag_size: %%imag_size%%,
+                other_size: %%other_size%%,
+                s3_media_size: %%s3_media_size%%,
+                s3_asset_size: %%s3_asset_size%%
+            });
+        });
+    </script>>
+  </body>
+</html>

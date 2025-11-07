@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_var_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/EventosVar.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_var_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-VAR" id="frmCFG-VAR" method="post">
+                                    <input type="hidden" name="_cfg" value="var">
+                                    <input type="hidden" name="_prontus_id" value="%%_prontus_id%%">
+                                    <input type="hidden" name="MULTIVISTA" value="">
+                                    <input type="hidden" name="UPDATE_SERVER" value="%%update_server%%">
+                                    <input type="hidden" name="FRIENDLY_EXCLUDE_FID" value="">
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">_lang_get_message('conf_admin_var_updates_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>_lang_get_message('conf_admin_var_updates_namevar')_</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_updates')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="ACTUALIZACIONES" id="ACTUALIZACIONES_SI" value="SI" %%actualizaciones_si%%>
+                                                    <label for="ACTUALIZACIONES_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="ACTUALIZACIONES" id="ACTUALIZACIONES_NO" value="NO" %%actualizaciones_no%%>
+                                                    <label for="ACTUALIZACIONES_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>UPDATE_SERVER</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_update_server')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <select class="h30px noradius pad-top-bot4 form-control" id="UPDATE_SERVER_SELECT">
+                                                        <option value="https://www.prontus.cl">ESTABLE</option>
+                                                        <option value="https://develop.prontus.cl">BETA</option>
+                                                        <option value="custom">CUSTOM</option>
+                                                    </select>
+                                                    <div class="input-group hide-element" id="UPDATE_SERVER_GROUP">
+                                                        <span class="input-group-addon" id="server-custom-label">_lang_get_message('conf_admin_var_update_server_title')_</span>
+                                                        <input type="text" id="UPDATE_SERVER_INPUT" class="h30px noradius pad-top-bot4 form-control" aria-describedby="server-custom-label" placeholder="https://www.servidor.cl">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24">_lang_get_message('conf_admin_var_protocol_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PUBLIC_SERVER_NAME</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_public_server_name')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="PUBLIC_SERVER_NAME" class="h30px noradius pad-top-bot4 form-control" value="%%public_server_name%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SERVER_PROTOCOLO_FRONTEND</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_server_protocol_frontend')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="SERVER_PROTOCOLO_FRONTEND" id="SERVER_PROTOCOLO_FRONTEND_HTTPS" value="https" %%server_protocolo_frontend_https%%>
+                                                    <label for="SERVER_PROTOCOLO_FRONTEND_HTTPS">_lang_get_message('conf_admin_global_use_https')_</label><br>
+                                                    <input type="radio" name="SERVER_PROTOCOLO_FRONTEND" id="SERVER_PROTOCOLO_FRONTEND_HTTP" value="http" %%server_protocolo_frontend_http%%>
+                                                    <label for="SERVER_PROTOCOLO_FRONTEND_HTTP">_lang_get_message('conf_admin_global_use_http')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>USAR_PUBLIC_SERVER_NAME_VER_ARTIC</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_use_public_server_name_ver_artic_1')_</span>
+                                                    <span>https://%%public_server_name%%/%%_prontus_id%%/site/artic/...</span>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_use_public_server_name_ver_artic_2')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="USAR_PUBLIC_SERVER_NAME_VER_ARTIC" id="USAR_PUBLIC_SERVER_NAME_VER_ARTIC_SI" value="SI" %%usar_public_server_name_ver_artic_si%%>
+                                                    <label for="USAR_PUBLIC_SERVER_NAME_VER_ARTIC_SI">_lang_get_message('conf_admin_global_use_public_domain')_</label><br>
+                                                    <input type="radio" name="USAR_PUBLIC_SERVER_NAME_VER_ARTIC" id="USAR_PUBLIC_SERVER_NAME_VER_ARTIC_NO" value="NO" %%usar_public_server_name_ver_artic_no%%>
+                                                    <label for="USAR_PUBLIC_SERVER_NAME_VER_ARTIC_NO">_lang_get_message('conf_admin_global_use_prontus_domain')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CPAN_SERVER_NAME</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_cpan_server_name')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="CPAN_SERVER_NAME" class="h30px noradius pad-top-bot4 form-control" value="%%cpan_server_name%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SERVER_PROTOCOLO_CPAN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_server_protocolo_cpan')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="SERVER_PROTOCOLO_CPAN" id="SERVER_PROTOCOLO_CPAN_HTTPS" value="https" %%server_protocolo_cpan_https%%>
+                                                    <label for="SERVER_PROTOCOLO_CPAN_HTTPS">_lang_get_message('conf_admin_global_use_https')_</label><br>
+
+                                                    <input type="radio" name="SERVER_PROTOCOLO_CPAN" id="SERVER_PROTOCOLO_CPAN_HTTP" value="http" %%server_protocolo_cpan_http%%>
+                                                    <label for="SERVER_PROTOCOLO_CPAN_HTTP">_lang_get_message('conf_admin_global_use_http')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24">_lang_get_message('conf_admin_var_language_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>DEFAULT_LANGUAGE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_default_language')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <select name="DEFAULT_LANGUAGE" class="h30px noradius pad-top-bot4 form-control">
+                                                        %%idiomas_options%%
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24">_lang_get_message('conf_admin_var_server_smtp_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SERVER_SMTP</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_server_smtp')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SERVER_SMTP" class="h30px noradius pad-top-bot4 form-control" value="%%server_smtp%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PRONTUS_MAIL_DOMAIN</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_mail_domain')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="PRONTUS_MAIL_DOMAIN" class="h30px noradius pad-top-bot4 form-control" value="%%prontus_mail_domain%%">
+                                                </div>
+                                            </div>
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24">_lang_get_message('conf_admin_var_multivistas_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>MULTIVISTA</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_multivistas')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-14">_lang_get_message('global_col_name')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-10">_lang_get_message('global_checkbox_remove')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10" id="multivista_listado">
+                                                            <!--LOOP_MULTIVISTA-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                                    <input type="text" name="INPUT_MULTIVISTA[]" value="%%mv_valor%%" class="h30px noradius pad-top-bot4 form-control" id="mv_%%num%%">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                                    <input type="checkbox" name="QUITAR_MV[]" value="%%mv_valor%%" class="quitar_mv" data-mv-num="%%num%%">
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_MULTIVISTA-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                                    <input type="text" name="INPUT_MULTIVISTA[]" value="" class="h30px noradius pad-top-bot4 form-control">
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-10"></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="boton-gris3 aleft">
+                                                        <a href="#" class="button agregar_mv">
+                                                            <span class="btn btn-sm button-options mar-lef-rig0 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2">+ _lang_get_message('global_button_add')_</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24">_lang_get_message('conf_admin_var_script_quota_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SCRIPT_QUOTA</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_script_quota')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="SCRIPT_QUOTA" value="%%script_quota%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24">_lang_get_message('conf_admin_var_player_embed_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PLAYER_EMBED_VIDEO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_player_embed_video')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="PLAYER_EMBED_VIDEO" value="%%player_embed_video%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>PLAYER_EMBED_AUDIO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_player_embed_audio')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="PLAYER_EMBED_AUDIO" value="%%player_embed_audio%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">_lang_get_message('conf_admin_var_arts_public_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CONTROL_FECHA</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_control_fecha')_
+                                                    </span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="CONTROL_FECHA" id="CONTROL_FECHA_SI" value="SI" %%control_fecha_si%%>
+                                                    <label for="CONTROL_FECHA_SI">_lang_get_message('global_radio_enable')_</label><br>
+                                                    <input type="radio" name="CONTROL_FECHA" id="CONTROL_FECHA_NO" value="NO" %%control_fecha_no%%>
+                                                    <label for="CONTROL_FECHA_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ARTIC_ACTUALIZA_PORTS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_artic_actualiza_ports')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="ARTIC_ACTUALIZA_PORTS" id="ARTIC_ACTUALIZA_PORTS_SI" value="SI" %%artic_actualiza_ports_si%%>
+                                                    <label for="ARTIC_ACTUALIZA_PORTS_SI">_lang_get_message('conf_admin_var_artic_actualiza_ports_on')_</label><br>
+
+                                                    <input type="radio" name="ARTIC_ACTUALIZA_PORTS" id="ARTIC_ACTUALIZA_PORTS_NO" value="NO" %%artic_actualiza_ports_no%%>
+                                                    <label for="ARTIC_ACTUALIZA_PORTS_NO">_lang_get_message('conf_admin_var_artic_actualiza_ports_off')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ABRIR_FIDS_NEW_TAB</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_open_fids_new_tab')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="ABRIR_FIDS_NEW_TAB" id="ABRIR_FIDS_NEW_TAB_SI" value="SI" %%abrir_fids_new_tab_si%%>
+                                                    <label for="ABRIR_FIDS_NEW_TAB_SI">_lang_get_message('conf_admin_var_open_fids_new_tab_on')_</label><br>
+
+                                                    <input type="radio" name="ABRIR_FIDS_NEW_TAB" id="ABRIR_FIDS_NEW_TAB_NO" value="NO" %%abrir_fids_new_tab_no%%>
+                                                    <label for="ABRIR_FIDS_NEW_TAB_NO">_lang_get_message('conf_admin_var_open_fids_new_tab_off')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>BLOQUEO_EDICION</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_edit_lock')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="BLOQUEO_EDICION" id="BLOQUEO_EDICION_V0" value="0" %%bloqueo_edicion_v0%%>
+                                                    <label for="BLOQUEO_EDICION_V0">_lang_get_message('conf_admin_var_edit_lock_mod1')_</label>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_edit_lock_mod1_help')_</span>
+                                                    <input type="radio" name="BLOQUEO_EDICION" id="BLOQUEO_EDICION_V1" value="1" %%bloqueo_edicion_v1%%>
+                                                    <label for="BLOQUEO_EDICION_V1">_lang_get_message('conf_admin_var_edit_lock_mod2')_</label>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_edit_lock_mod2_help')_</span>
+                                                    <input type="radio" name="BLOQUEO_EDICION" id="BLOQUEO_EDICION_V2" value="2" %%bloqueo_edicion_v2%%>
+                                                    <label for="BLOQUEO_EDICION_V2">_lang_get_message('conf_admin_var_edit_lock_mod3')_</label>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_edit_lock_mod3_help')_</span>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>VTXT_RELPATH_LINK</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_vtxt_relpath_link')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="VTXT_RELPATH_LINK" id="VTXT_RELPATH_LINK_SI" value="SI"%%vtxt_relpath_link_si%%>
+                                                    <label for="VTXT_RELPATH_LINK_SI">_lang_get_message('conf_admin_var_vtxt_relpath_link_relative')_</label>
+                                                    <br>
+                                                    <input type="radio" name="VTXT_RELPATH_LINK" id="VTXT_RELPATH_LINK_NO" value="NO"%%vtxt_relpath_link_no%%>
+                                                    <label for="VTXT_RELPATH_LINK_NO">_lang_get_message('conf_admin_var_vtxt_relpath_link_same')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>VTXT_IMAGE_SIZE_LIMIT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_vtxt_image_size_limit')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="VTXT_IMAGE_SIZE_LIMIT" value="%%vtxt_image_size_limit%%" class="h30px noradius pad-top-bot4 form-control">
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_vtxt_image_size_limit_measure')_</span>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>_lang_get_message('conf_admin_var_post_proceso_title')_</h5>
+                                                    <span class="help-block">
+                                                        _lang_get_message('conf_admin_var_post_proceso')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="POST_PROCESO" value="%%post_proceso%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FORMATO_HTML_VTXT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_format_html_vtxt')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <select name="FORMATO_HTML_VTXT" class="h30px noradius pad-top-bot4 form-control">
+                                                        <option value="HTML" %%formato_html_vtxt_h%%>HTML (_lang_get_message('conf_admin_var_format_html_vtxt_html5')_)</option>
+                                                        <option value="XHTML" %%formato_html_vtxt_x%%>XHTML</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>VTXT_ENCODE_CHARS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_vtxt_encode_chars')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="VTXT_ENCODE_CHARS" id="VTXT_ENCODE_CHARS_SI" value="SI" %%vtxt_encode_chars_si%%>
+                                                    <label for="VTXT_ENCODE_CHARS_SI">_lang_get_message('global_encode')_</label><br>
+
+                                                    <input type="radio" name="VTXT_ENCODE_CHARS" id="VTXT_ENCODE_CHARS_NO" value="NO" %%vtxt_encode_chars_no%%>
+                                                    <label for="VTXT_ENCODE_CHARS_NO">_lang_get_message('global_no_encode')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>VTXT_PRONTUS_CARDS</h5>
+                                                    <span class="help-block">Habilita o deshabilita las Prontus Cards en el VTXT.</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="VTXT_PRONTUS_CARDS" id="VTXT_PRONTUS_CARDS_SI" value="SI" %%vtxt_prontus_cards_si%%>
+                                                    <label for="VTXT_PRONTUS_CARDS_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="VTXT_PRONTUS_CARDS" id="VTXT_PRONTUS_CARDS_NO" value="NO" %%vtxt_prontus_cards_no%%>
+                                                    <label for="VTXT_PRONTUS_CARDS_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>ENABLE_SPELL_CHECKER</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_enable_spell_checker')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="ENABLE_SPELL_CHECKER" id="ENABLE_SPELL_CHECKER_SI" value="SI" %%enable_spell_checker_si%%>
+                                                    <label for="ENABLE_SPELL_CHECKER_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="ENABLE_SPELL_CHECKER" id="ENABLE_SPELL_CHECKER_NO" value="NO" %%enable_spell_checker_no%%>
+                                                    <label for="ENABLE_SPELL_CHECKER_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">_lang_get_message('conf_admin_var_tax_tag_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>REGENERACION_TAX_TAG</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_regenera_tax_tag')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="REGENERACION_TAX_TAG" id="REGENERACION_TAX_TAG_SI" value="SI" %%regeneracion_tax_tag_si%%>
+                                                    <label for="REGENERACION_TAX_TAG_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="REGENERACION_TAX_TAG" id="REGENERACION_TAX_TAG_NO" value="NO" %%regeneracion_tax_tag_no%%>
+                                                    <label for="REGENERACION_TAX_TAG_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">_lang_get_message('conf_admin_var_captcha_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CAPTCHA_OBLIGATORIO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_captcha_required')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="CAPTCHA_OBLIGATORIO" id="CAPTCHA_OBLIGATORIO_SI" value="SI" %%captcha_obligatorio_si%%>
+                                                    <label for="CAPTCHA_OBLIGATORIO_SI">_lang_get_message('global_radio_enable')_</label><br>
+
+                                                    <input type="radio" name="CAPTCHA_OBLIGATORIO" id="CAPTCHA_OBLIGATORIO_NO" value="NO" %%captcha_obligatorio_no%%>
+                                                    <label for="CAPTCHA_OBLIGATORIO_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RECAPTCHA_API_URL</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_recaptcha_api_url')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="RECAPTCHA_API_URL" class="h30px noradius pad-top-bot4 form-control" value="%%recaptcha_api_url%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RECAPTCHA_SECRET_CODE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_recaptcha_secret_code')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="RECAPTCHA_SECRET_CODE" class="h30px noradius pad-top-bot4 form-control" value="%%recaptcha_secret_code%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RECAPTCHA_SITEKEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_recaptcha_sitekey')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="RECAPTCHA_SITEKEY" class="h30px noradius pad-top-bot4 form-control" value="%%recaptcha_sitekey%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>RECAPTCHA_V3_SCORE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_recaptcha_v3_score')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="RECAPTCHA_V3_SCORE" class="h30px noradius pad-top-bot4 form-control" value="%%recaptcha_v3_score%%">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">_lang_get_message('conf_admin_var_uploads_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>UPLOADS_PERMITIDOS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_uploads_allowed')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    %%uploads_permitidos%%
+                                                    <div class="boton-gris3 aleft">
+                                                        <a href="#" class="button mostrar_permitidos">
+                                                            <span>_lang_get_message('global_change')_</span>
+                                                        </a>
+                                                    </div>
+                                                    <input type="text" name="UPLOADS_PERMITIDOS" class="h30px noradius pad-top-bot4 form-control hide-element" value="%%uploads_permitidos%%">
+                                                </div>
+                                            </div>
+                                            <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                <div class="pad-top-bot5 row rowfix">
+                                                    <div class="col-xs-24">_lang_get_message('conf_admin_var_imag_title')_</div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FOTO_MAX_PIXEL</h5>
+                                                    <span class="help-block">
+                                                        _lang_get_message('conf_admin_var_foto_max_pixel')_
+                                                    </span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="FOTO_MAX_PIXEL" value="%%foto_max_pixel%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>REDUCIR_CALIDAD_JPEGS</h5>
+                                                    <span class="help-block">
+                                                        _lang_get_message('conf_admin_var_reduce_quality_jpegs')_
+                                                    </span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="REDUCIR_CALIDAD_JPEGS" id="REDUCIR_CALIDAD_JPEGS_SI" value="SI" %%reducir_calidad_jpegs_si%%>
+                                                    <label for="REDUCIR_CALIDAD_JPEGS_SI">_lang_get_message('conf_admin_var_reduce_quality_jpegs_reduce')_</label><br>
+
+                                                    <input type="radio" name="REDUCIR_CALIDAD_JPEGS" id="REDUCIR_CALIDAD_JPEGS_NO" value="NO" %%reducir_calidad_jpegs_no%%>
+                                                    <label for="REDUCIR_CALIDAD_JPEGS_NO">_lang_get_message('conf_admin_var_reduce_quality_jpegs_keep')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>NIVEL_OPTIMIZACION_JPG</h5>
+                                                    <span class="help-block">
+                                                        _lang_get_message('conf_admin_var_level_optimization_jpg')_
+                                                    </span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="NIVEL_OPTIMIZACION_JPG" value="%%nivel_optimizacion_jpg%%" class="h30px noradius pad-top-bot4 form-control">
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">_lang_get_message('conf_admin_var_friendly_urls_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_friendly_urls_msg')_
+                                                    </span>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FRIENDLY_URLS_ENABLE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_friendly_urls_version')_</span>
+                                                    <div class="alert alert-warning">
+                                                        _lang_get_message('conf_admin_var_friendly_urls_help')_
+                                                    </div>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="FRIENDLY_URLS_ENABLE" id="FRIENDLY_URLS_V5" value="5" %%friendly_urls_v5%%>
+                                                    <label for="FRIENDLY_URLS_V5">_lang_get_message('global_radio_enable')_</label>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_friendly_urls_enable_help')_</span>
+                                                    <input type="radio" name="FRIENDLY_URLS_ENABLE" id="FRIENDLY_URLS_VN" value="N" %%friendly_urls_vn%%>
+                                                    <label for="FRIENDLY_URLS_VN">_lang_get_message('global_radio_disable')_</label>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_friendly_urls_disable_help')_</span>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FRIENDLY_EXCLUDE_FID</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_friendly_exclude_fid')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_exclude')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_col_name')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_col_fid')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                            <!--LOOP_FRIENDLY_EXCLUDE_FID-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <input type="checkbox" name="FRIENDLY_EXCLUDE_FID_ARR[]" id="FRIENDLY_EXCLUDE_FID%%num%%" value="%%archivofid%%" %%checked%%>
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8 over-hidden-x">
+                                                                    <label for="FRIENDLY_EXCLUDE_FID%%num%%">%%nombrefid%%</label>
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8 over-hidden-x">
+                                                                    <label for="FRIENDLY_EXCLUDE_FID%%num%%">%%archivofid%%</label>
+                                                                </div>
+                                                            </div>
+                                                            <!--/LOOP_FRIENDLY_EXCLUDE_FID-->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FRIENDLY_INCLUDE_VIEW_NAME</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_friendly_include_view_name')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="FRIENDLY_INCLUDE_VIEW_NAME" id="FRIENDLY_INCLUDE_VIEW_NAME_SI" value="SI" %%friendly_include_view_name_si%%>
+                                                    <label for="FRIENDLY_INCLUDE_VIEW_NAME_SI">_lang_get_message('conf_admin_var_friendly_include_view_name_yes')_</label>
+                                                    <br>
+                                                    <input type="radio" name="FRIENDLY_INCLUDE_VIEW_NAME" id="FRIENDLY_INCLUDE_VIEW_NAME_NO" value="NO" %%friendly_include_view_name_no%%>
+                                                    <label for="FRIENDLY_INCLUDE_VIEW_NAME_NO">_lang_get_message('conf_admin_var_friendly_include_view_name_no')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FRIENDLY_URL_PREFIX</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_friendly_url_prefix')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="FRIENDLY_URL_PREFIX" class="h30px noradius pad-top-bot4 form-control" value="%%friendly_v5_url_prefix%%" maxlength="20">
+                                                </div>
+                                            </div>
+
+                                            <div class="row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FRIENDLY_URLS_LARGO_TITULAR</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_friendly_urls_long_title')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="FRIENDLY_URLS_LARGO_TITULAR" class="h30px noradius pad-top-bot4 form-control" value="%%friendly_urls_largo_titular%%" maxlength="3">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24">_lang_get_message('conf_admin_var_url_tags_title')_ </div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>INCLUIR_PRONTUS_ID_URL</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_include_prontus_id_url')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="INCLUIR_PRONTUS_ID_URL" id="INCLUIR_PRONTUS_ID_URL_SI" value="SI" %%incluir_prontus_id_url_si%%>
+                                                    <label for="INCLUIR_PRONTUS_ID_URL_SI">_lang_get_message('conf_admin_var_include_prontus_id_url_yes')_</label><br>
+
+                                                    <input type="radio" name="INCLUIR_PRONTUS_ID_URL" id="INCLUIR_PRONTUS_ID_URL_NO" value="NO" %%incluir_prontus_id_url_no%%>
+                                                    <label for="INCLUIR_PRONTUS_ID_URL_NO">_lang_get_message('conf_admin_var_include_prontus_id_url_no')_</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">_lang_get_message('conf_admin_var_prontusform_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FORM_CSV_CHARSET</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_form_csv_charset')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <select name="FORM_CSV_CHARSET" class="h30px noradius pad-top-bot4 form-control">
+                                                        <option value="utf-8" %%form_csv_charset_1%%>UTF-8</option>
+                                                        <option value="iso-8859-1" %%form_csv_charset_2%%>ISO-8859-1</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>FORM_INCLUIR_ADJUNTO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_form_include_attach')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="FORM_INCLUIR_ADJUNTO" id="FORM_INCLUIR_ADJUNTO_SI" value="SI" %%form_incluir_adjunto_si%%>
+                                                    <label for="FORM_INCLUIR_ADJUNTO_SI">_lang_get_message('conf_admin_var_form_include_attach_yes')_</label>
+                                                    <br>
+                                                    <input type="radio" name="FORM_INCLUIR_ADJUNTO" id="FORM_INCLUIR_ADJUNTO_NO" value="NO" %%form_incluir_adjunto_no%%>
+                                                    <label for="FORM_INCLUIR_ADJUNTO_NO">_lang_get_message('conf_admin_var_form_include_attach_no')_</label>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">_lang_get_message('conf_admin_var_s3_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>S3_HABILITAR</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_s3_enable')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="S3_HABILITAR" id="S3_HABILITAR_SI" value="SI" %%s3_habilitar_si%%>
+                                                    <label for="S3_HABILITAR_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="S3_HABILITAR" id="S3_HABILITAR_NO" value="NO" %%s3_habilitar_no%%>
+                                                    <label for="S3_HABILITAR_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>S3_ENDPOINT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_s3_endpoint')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="S3_ENDPOINT" class="h30px noradius pad-top-bot4 form-control" value="%%s3_endpoint%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>S3_ACCESS_KEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_s3_access_key')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="S3_ACCESS_KEY" class="h30px noradius pad-top-bot4 form-control" value="%%s3_access_key%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>S3_SECRET_KEY</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_s3_secret_key')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="S3_SECRET_KEY" class="h30px noradius pad-top-bot4 form-control" value="%%s3_secret_key%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>S3_BUCKET_NAME</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_s3_bucket_name')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="text" name="S3_BUCKET_NAME" class="h30px noradius pad-top-bot4 form-control" value="%%s3_bucket_name%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>S3_ANTIGUEDAD_MINIMA</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_s3_age_min')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="number" min=1 name="S3_ANTIGUEDAD_MINIMA" class="h30px noradius pad-top-bot4 form-control" value="%%s3_antiguedad_minima%%">
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>S3_BUCKET_SIZE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_s3_bucket_size')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="number" min=1 name="S3_BUCKET_SIZE" class="h30px noradius pad-top-bot4 form-control" value="%%s3_bucket_size%%">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">_lang_get_message('conf_admin_var_seo_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_ACTIVO</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_seo_active')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="SEO_ACTIVO" id="SEO_ACTIVO_SI" value="SI" %%seo_activo_si%%>
+                                                    <label for="SEO_ACTIVO_SI">_lang_get_message('conf_admin_var_seo_active_yes')_</label>
+                                                    <br>
+                                                    <input type="radio" name="SEO_ACTIVO" id="SEO_ACTIVO_NO" value="NO" %%seo_activo_no%%>
+                                                    <label for="SEO_ACTIVO_NO">_lang_get_message('conf_admin_var_seo_active_no')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>SEO_MV</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_seo_extra_mv_active')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="SEO_MV" id="SEO_MV_SI" value="SI" %%seo_mv_si%%>
+                                                    <label for="SEO_MV_SI">_lang_get_message('conf_admin_var_seo_extra_mv_active_yes')_</label>
+                                                    <br>
+                                                    <input type="radio" name="SEO_MV" id="SEO_MV_NO" value="NO" %%seo_mv_no%%>
+                                                    <label for="SEO_MV_NO">_lang_get_message('conf_admin_var_seo_extra_mv_active_no')_</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="nextwhite">
+                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">_lang_get_message('conf_admin_var_plugin_title')_</div>
+                                            </div>
+                                        </div>
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>HABILITAR_PLUGINS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_var_plugin_enable')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="HABILITAR_PLUGINS" id="HABILITAR_PLUGINS_SI" value="SI" %%habilitar_plugins_si%%>
+                                                    <label for="HABILITAR_PLUGINS_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="HABILITAR_PLUGINS" id="HABILITAR_PLUGINS_NO" value="NO" %%habilitar_plugins_no%%>
+                                                    <label for="HABILITAR_PLUGINS_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm  descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                       <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                       <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                           <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                                        </div>
+                                    </div>
+                    </div>
+                </div>
+            </div>
+            <!-- FIN CONTENIDO PRINCIPAL -->
+        </div>
+        <!-- /CONTENIDO .ADMIN-PORT -->
+    <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

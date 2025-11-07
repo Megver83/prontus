@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>_lang_get_message('conf_admin_cache_title')_ | %%_prontus_id%%</title>
+    %%macro(common/head.html)%%
+    <!-- JS PRONTUS -->
+    <script src="/prontus/cpan/js-local/Opciones.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Utiles.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/Cfgedit.class.js?ver=%%_prontus_version_corta%%"></script>
+    <script src="/prontus/cpan/js-local/EventosCache.class.js?ver=%%_prontus_version_corta%%"></script>
+</head>
+<body class="bodysite full-height-width nextgray monlight pt10" data-prontus-id="%%_prontus_id%%">
+    <!-- NAVBAR -->
+    %%macro(common/navbar.html)%%
+    <!-- /NAVBAR -->
+    <!-- CONTAINER-FLUID -->
+    <div class="full-height pad-rig15 pad-top50 pad-bot0 container-fluid padding-5 over-hidden-x">
+        <div class="full-height row">
+            <!-- SIDEBAR -->
+            %%macro(common/sidebar.html)%%
+            <!-- /SIDEBAR -->
+            <!-- CONTENIDO -->
+            <div class="full-height inshadowleft pad-lef-rig25 nextgray col-xs-24 col-sm-20 col-md-20 col-lg-21 admin-port">
+                <div class="row rowfix fixed-position">
+                    <div class="col-xs-24 nextwhite">
+                        <h3 class="pull-left margin-top-30">_lang_get_message('conf_admin_cache_title')_</h3>
+                    </div>
+                    <div class="col-xs-24 nopadding nextwhite">
+                        <div class="pad-top-bot10 pad-lef-rig10">
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                            <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- INICIO CONTENIDO PRINCIPAL -->
+                <div class="pad-top-bot5 row rowfix">
+                    <div class="pad-lef-rig0 col-xs-24 margin-top-conf">
+                        <div class="content">
+                            <div class="pad-top-bot10">
+                                <form name="frmCFG-CACHE" id="frmCFG-CACHE" method="post">
+                                    <div class="nextwhite">
+                                        <input type="hidden" name="_cfg" value="cache" >
+                                        <input type="hidden" name="_prontus_id" value="%%_prontus_id%%" >
+                                        <input type="hidden" name="CACHE_PURGE_EXCLUDE_FID" value="" >
+                                        <input type="hidden" name="CACHE_SERVER_NAME" value="">
+                                        <input type="hidden" name="CACHE_PURGE_SUBDOMAINS" value="">
+                                        <div class="pad-top-bot10">
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_SERVER_NAME</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_server_name')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div id="cache_list">
+                                                        <!--LOOP_CACHE-->
+                                                        <input type="text" name="INPUT_CACHE_SERVER_NAME[]" value="%%cache_valor%%" class="h30px noradius pad-top-bot4 form-control">
+                                                        <!--/LOOP_CACHE-->
+                                                        <input type="text" name="INPUT_CACHE_SERVER_NAME[]" value="" class="h30px noradius pad-top-bot4 form-control">
+                                                    </div>
+                                                    <div class="boton-gris3 aleft">
+                                                        <a href="#" class="button agregar_cache_server">
+                                                            <span class=“btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2”>+ _lang_get_message('global_button_add')_</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_GLOBAL_PURGE</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_global_purge')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <textarea name="CACHE_GLOBAL_PURGE" cols="80" rows="8" class="h30px noradius pad-top-bot4 form-control">%%cache_global_purge%%</textarea>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_PURGE_SUBDOMAINS</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_global_subdomains')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div id="cache_purge_subdomains_list">
+                                                        <!--LOOP_SUBDOMAINS-->
+                                                        <input type="text" name="INPUT_CACHE_PURGE_SUBDOMAINS[]" value="%%subdomain_valor%%" class="h30px noradius pad-top-bot4 form-control">
+                                                        <!--/LOOP_SUBDOMAINS-->
+                                                        <input type="text" name="INPUT_CACHE_PURGE_SUBDOMAINS[]" value="" class="h30px noradius pad-top-bot4 form-control">
+                                                    </div>
+                                                    <div class="boton-gris3 aleft">
+                                                        <a href="#" class="button agregar_subdomain">
+                                                            <span class=“btn btn-sm  button-options mar-lef-rig5 hovgray radius15 noborder txtnextgray2 pad-top-bot4 pad-lef-rig20 int-nextgray2 nextgray2”>+ _lang_get_message('global_button_add')_</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_PURGE_TAGPORT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_purge_tagport')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="CACHE_PURGE_TAGPORT" id="CACHE_PURGE_TAGPORT_SI" value="SI" %%cache_purge_tagport_si%%>
+                                                    <label for="CACHE_PURGE_TAGPORT_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="CACHE_PURGE_TAGPORT" id="CACHE_PURGE_TAGPORT_NO" value="NO" %%cache_purge_tagport_no%%>
+                                                    <label for="CACHE_PURGE_TAGPORT_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_PURGE_TAGPORT_MV</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_purge_tagport_mv')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="CACHE_PURGE_TAGPORT_MV" id="CACHE_PURGE_TAGPORT_MV_SI" value="SI" %%cache_purge_tagport_mv_si%%>
+                                                    <label for="CACHE_PURGE_TAGPORT_MV_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="CACHE_PURGE_TAGPORT_MV" id="CACHE_PURGE_TAGPORT_MV_NO" value="NO" %%cache_purge_tagport_mv_no%%>
+                                                    <label for="CACHE_PURGE_TAGPORT_MV_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_PURGE_TAXPORT</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_purge_taxport')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="CACHE_PURGE_TAXPORT" id="CACHE_PURGE_TAXPORT_SI" value="SI" %%cache_purge_taxport_si%%>
+                                                    <label for="CACHE_PURGE_TAXPORT_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="CACHE_PURGE_TAXPORT" id="CACHE_PURGE_TAXPORT_NO" value="NO" %%cache_purge_taxport_no%%>
+                                                    <label for="CACHE_PURGE_TAXPORT_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_PURGE_TAXPORT_MV</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_purge_taxport_mv')_
+                                                    </span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="CACHE_PURGE_TAXPORT_MV" id="CACHE_PURGE_TAXPORT_MV_SI" value="SI" %%cache_purge_taxport_mv_si%%>
+                                                    <label for="CACHE_PURGE_TAXPORT_MV_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="CACHE_PURGE_TAXPORT_MV" id="CACHE_PURGE_TAXPORT_MV_NO" value="NO" %%cache_purge_taxport_mv_no%%>
+                                                    <label for="CACHE_PURGE_TAXPORT_MV_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_PURGE_MAPA</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_purge_mapa')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="CACHE_PURGE_MAPA" id="CACHE_PURGE_MAPA_SI" value="SI" %%cache_purge_mapa_si%%>
+                                                    <label for="CACHE_PURGE_MAPA_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="CACHE_PURGE_MAPA" id="CACHE_PURGE_MAPA_NO" value="NO" %%cache_purge_mapa_no%%>
+                                                    <label for="CACHE_PURGE_MAPA_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_PURGE_ART_RELAC</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_purge_art_relac')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <input type="radio" name="CACHE_PURGE_ART_RELAC" id="CACHE_PURGE_ART_RELAC_SI" value="SI" %%cache_purge_art_relac_si%%>
+                                                    <label for="CACHE_PURGE_ART_RELAC_SI">_lang_get_message('global_radio_enable')_</label>
+                                                    <br>
+                                                    <input type="radio" name="CACHE_PURGE_ART_RELAC" id="CACHE_PURGE_ART_RELAC_NO" value="NO" %%cache_purge_art_relac_no%%>
+                                                    <label for="CACHE_PURGE_ART_RELAC_NO">_lang_get_message('global_radio_disable')_</label>
+                                                </div>
+                                            </div>
+                                            <div class="pad-top-bot5 row rowfix">
+                                                <div class="col-xs-24 col-sm-16 col-md-14">
+                                                    <h5>CACHE_PURGE_EXCLUDE_FID</h5>
+                                                    <span class="help-block">_lang_get_message('conf_admin_cache_purge_exclude_fid')_</span>
+                                                </div>
+                                                <div class="col-xs-24 col-sm-8 col-md-10">
+                                                    <div class="nextwhite">
+                                                        <div class="nextgray2 pad-lef-rig10 pad-top-bot7">
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_checkbox_exclude')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_col_name')_</div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">_lang_get_message('global_col_fid')_</div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="pad-top-bot10">
+                                                                <!--LOOP_CACHE_PURGE_FID-->
+                                                            <div class="pad-top-bot5 row rowfix">
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                <input type="checkbox" class="pad-top-bot0 shadownone noradius form-control-check" name="CACHE_PURGE_EXCLUDE_FID_ARR[]" id="CACHE_PURGE_EXCLUDE_FID%%num%%" value="%%archivofid%%" %%checked%%>
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <label for="CACHE_PURGE_EXCLUDE_FID%%num%%">%%nombrefid%%</label>
+                                                                </div>
+                                                                <div class="col-xs-24 col-sm-8 col-md-8">
+                                                                    <label for="CACHE_PURGE_EXCLUDE_FID%%num%%">%%archivofid%%</label>
+                                                                </div>
+                                                            </div>
+                                                                <!--/LOOP_CACHE_PURGE_FID-->
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="pad-top-bot10">
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgray4 nextgray4 btn btn-sm descartar_cambios" name="cancelar" title="_lang_get_message('global_cancel')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-remove"></span> _lang_get_message('global_cancel')_</button>
+                                <button class="mar-lef-rig5 hovwhite radius15 noborder txtnextwhite pad-top-bot7 pad-lef-rig20 int-nextgreen nextgreen btn btn-sm guardar_cambios" name="guardar" title="_lang_get_message('global_save')_">
+                                    <span class="txtnextwhite glyphicon glyphicon-floppy-disk"></span> _lang_get_message('global_save')_</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN CONTENIDO PRINCIPAL -->
+            </div>
+            <!-- /CONTENIDO .ADMIN-PORT -->
+        </div>
+        <!-- /.ROW -->
+    </div>
+    <!-- /CONTAINER-FLUID -->
+    <!-- TEMPLATES -->
+    %%macro(common/footer_prontus.html)%%
+</body>
+</html>

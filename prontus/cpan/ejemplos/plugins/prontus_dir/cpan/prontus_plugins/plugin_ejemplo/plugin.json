@@ -1,0 +1,11 @@
+{
+    "profiles": [2],
+    "plugin": "ejemplo.html",
+    "nombre": "Plugin de Ejemplo",
+    "version": "0.2",
+    "habilitado": true,
+    "embebido": false,
+    "css": ["plugin_ejemplo.css", "plugin_ejemplo_2.css"],
+    "js": ["Plugin_ejemplo.class.js"],
+    "descripcion": "Un plugin de ejemplo para servir como base de nuevos desarrollos. El HTML de este plugin se usará como plantilla completa."
+}
